@@ -6359,13 +6359,13 @@ const toeicReadingData = [
       {
         "question": "Some team members preferred the first design, while ______ voted for the second option.",
         "options": {
-          "A": "others",
+          "A": "the others",
           "B": "other",
           "C": "another",
-          "D": "the other"
+          "D": "others"
         },
         "answer": "A",
-        "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. others</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng một mình làm chủ ngữ của mệnh đề phía sau → cần một đại từ số nhiều đại diện cho <code>other team members</code>.<br>- Chọn đại từ <strong class=\"hl-vocab\">others</strong> (những người khác).<br>- Loại <strong class=\"hl-vocab\">other</strong> vì là từ hạn định, bắt buộc phải có danh từ số nhiều theo sau.<br>- Loại <strong class=\"hl-vocab\">another</strong> vì chỉ một người/cái khác số ít.<br><br><strong>Dịch câu:</strong><br><em>Một số thành viên trong nhóm thích thiết kế đầu tiên hơn, trong khi những người khác đã bỏ phiếu cho lựa chọn thứ hai.</em>"
+        "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. the others</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Phân biệt <strong>others</strong> và <strong>the others</strong>:<br>  + <code>others</code>: Những người/vật khác nói chung, không thuộc nhóm xác định.<br>  + <code>the others</code>: Những người/vật còn lại cuối cùng trong một nhóm xác định.<br>- Ngữ cảnh câu: Trong nhóm các thành viên <em>(team members)</em>, một số người đã chọn thiết kế thứ nhất, và <strong>những thành viên còn lại</strong> trong nhóm đã bỏ phiếu cho phương án thứ hai → bắt buộc dùng đại từ xác định số nhiều: chọn <strong class=\"hl-vocab\">the others</strong>.<br>- Loại <strong class=\"hl-vocab\">other</strong> vì là từ hạn định, bắt buộc có danh từ theo sau.<br>- Loại <strong class=\"hl-vocab\">another</strong> vì chỉ một người/vật khác (số ít).<br><br><strong>Dịch câu:</strong><br><em>Một số thành viên trong nhóm thích thiết kế đầu tiên hơn, trong khi những người còn lại đã bỏ phiếu cho phương án thứ hai.</em>"
       },
       {
         "question": "Please ensure that ______ department submits its budget proposal by Friday.",
