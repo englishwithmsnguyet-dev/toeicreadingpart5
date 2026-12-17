@@ -121,9 +121,174 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });;
 
+    // --- Unified 3-Part Reading Progress Manager (Part 05, Part 06, Part 07) ---
+    const ReadingProgressManager = {
+        STORAGE_KEY: 'toeic_reading_progress_v1',
+        data: {
+            system: 'TOEIC_READING_MASTERCLASS',
+            version: '2026.1',
+            studentName: '',
+            studentClass: '',
+            lastSaved: '',
+            lastSavedFormatted: 'Chưa có',
+            part5: {},
+            part6: {},
+            part7: {}
+        },
+
+        formatDate(date) {
+            const d = date instanceof Date ? date : new Date(date);
+            const p = (n) => String(n).padStart(2, '0');
+            return `${p(d.getHours())}:${p(d.getMinutes())} - ${p(d.getDate())}/${p(d.getMonth() + 1)}/${d.getFullYear()}`;
+        },
+
+        load() {
+            try {
+                const raw = localStorage.getItem(this.STORAGE_KEY);
+                if (!raw) return;
+                const parsed = JSON.parse(raw);
+                if (!parsed || typeof parsed !== 'object') return;
+                this.data = {
+                    system: 'TOEIC_READING_MASTERCLASS',
+                    version: parsed.version || '2026.1',
+                    studentName: parsed.studentName || '',
+                    studentClass: parsed.studentClass || '',
+                    lastSaved: parsed.lastSaved || '',
+                    lastSavedFormatted: parsed.lastSavedFormatted || 'Chưa có',
+                    part5: parsed.part5 && typeof parsed.part5 === 'object' ? parsed.part5 : {},
+                    part6: parsed.part6 && typeof parsed.part6 === 'object' ? parsed.part6 : {},
+                    part7: parsed.part7 && typeof parsed.part7 === 'object' ? parsed.part7 : {}
+                };
+            } catch (e) {
+                console.warn('ReadingProgressManager load error:', e);
+            }
+        },
+
+        save() {
+            try {
+                const now = new Date();
+                this.data.lastSaved = now.toISOString();
+                this.data.lastSavedFormatted = this.formatDate(now);
+                this.data.studentName = localStorage.getItem('studentName') || this.data.studentName || '';
+                this.data.studentClass = localStorage.getItem('studentClass') || this.data.studentClass || '';
+                localStorage.setItem(this.STORAGE_KEY, JSON.stringify(this.data));
+                this.updateUI();
+            } catch (e) {
+                console.warn('ReadingProgressManager save error:', e);
+            }
+        },
+
+        getEntry(partKey, itemKey) {
+            const bucket = this.data[partKey];
+            return bucket && bucket[itemKey] ? bucket[itemKey] : null;
+        },
+
+        setEntry(partKey, itemKey, entry) {
+            if (!this.data[partKey]) this.data[partKey] = {};
+            this.data[partKey][itemKey] = Object.assign({}, entry, { updatedAt: Date.now() });
+            this.save();
+        },
+
+        getStats() {
+            const countBucket = (bucket) => Object.values(bucket || {}).filter(e => e && e.answers && Object.keys(e.answers).length > 0);
+            const p5 = countBucket(this.data.part5);
+            const p6 = countBucket(this.data.part6);
+            const p7 = countBucket(this.data.part7);
+            const all = [...p5, ...p6, ...p7];
+            const totalAnswered = all.reduce((sum, e) => sum + Object.keys(e.answers || {}).length, 0);
+            return { p5Count: p5.length, p6Count: p6.length, p7Count: p7.length, totalItems: all.length, totalAnswered };
+        },
+
+        updateUI() {
+            const stats = this.getStats();
+            const badge = document.getElementById('sidebarProgressCount');
+            if (badge) badge.textContent = `${stats.totalItems} bài`;
+
+            const mName = document.getElementById('progressModalStudentName');
+            if (mName) mName.textContent = localStorage.getItem('studentName') || this.data.studentName || 'Học viên';
+            const mSaved = document.getElementById('progressModalLastSaved');
+            if (mSaved) mSaved.textContent = this.data.lastSavedFormatted || 'Chưa có';
+
+            const el5 = document.getElementById('statPart5Count');
+            const el6 = document.getElementById('statPart6Count');
+            const el7 = document.getElementById('statPart7Count');
+            const elA = document.getElementById('statTotalAnswered');
+            if (el5) el5.textContent = stats.p5Count;
+            if (el6) el6.textContent = stats.p6Count;
+            if (el7) el7.textContent = stats.p7Count;
+            if (elA) elA.textContent = stats.totalAnswered;
+
+            const sumCount = document.getElementById('readingSavedSummaryCount');
+            if (sumCount) sumCount.textContent = `${stats.totalItems} bài đã lưu`;
+
+            const listEl = document.getElementById('recentReadingProgressList');
+            if (!listEl) return;
+
+            const rows = [];
+            [['PART 05', this.data.part5], ['PART 06', this.data.part6], ['PART 07', this.data.part7]].forEach(([label, bucket]) => {
+                Object.values(bucket || {}).forEach(item => {
+                    const ansCount = item && item.answers ? Object.keys(item.answers).length : 0;
+                    if (!ansCount) return;
+                    rows.push({
+                        part: label,
+                        title: item.title || 'Bài luyện tập',
+                        score: item.score || 0,
+                        total: item.total || ansCount,
+                        answered: ansCount,
+                        completed: !!item.completed,
+                        updatedAt: item.updatedAt || 0
+                    });
+                });
+            });
+            rows.sort((a, b) => b.updatedAt - a.updatedAt);
+
+            if (!rows.length) {
+                listEl.innerHTML = `<div style="text-align:center;color:var(--text-muted);padding:14px 0;font-size:0.86rem;">Chưa có bài làm nào được lưu. Tiến độ Part 05, 06 &amp; 07 sẽ tự động lưu ngay khi bạn chọn đáp án!</div>`;
+                return;
+            }
+            listEl.innerHTML = rows.slice(0, 15).map(r => `
+                <div class="progress-list-row">
+                    <div style="overflow:hidden;">
+                        <span style="font-size:0.7rem;font-weight:800;color:var(--color-cyan);display:block;">${r.part}</span>
+                        <div style="font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${r.title}</div>
+                    </div>
+                    <span style="flex-shrink:0;padding:2px 9px;border-radius:999px;font-weight:700;font-size:0.78rem;background:${r.completed ? 'rgba(16,185,129,0.16)' : 'rgba(245,158,11,0.16)'};color:${r.completed ? '#10b981' : '#f59e0b'};">
+                        ${r.completed ? `✓ ${r.score}/${r.total}` : `${r.answered}/${r.total} câu`}
+                    </span>
+                </div>
+            `).join('');
+        },
+
+        resetAll() {
+            this.data.part5 = {};
+            this.data.part6 = {};
+            this.data.part7 = {};
+            this.save();
+        }
+    };
+    ReadingProgressManager.load();
+    window.ReadingProgressManager = ReadingProgressManager;
+
+    function getCurrentQuizMeta() {
+        if (activePart6Topic !== null && typeof toeicPart6Data !== 'undefined') {
+            const topic = toeicPart6Data.topics[activePart6Topic];
+            return { part: 'part6', key: `topic_${topic ? topic.id : activePart6Topic + 1}_${quizMode}`, title: `Part 06 • ${topic ? topic.title : 'Chuyên đề'}` };
+        }
+        if (quizMode === 'test' && currentTestIndex !== null) {
+            const test = toeicTestsData[currentTestIndex];
+            return { part: 'part5', key: `test_${currentTestIndex + 1}`, title: test ? test.title : `Test ${currentTestIndex + 1}` };
+        }
+        if (currentChapter !== null) {
+            const ch = toeicReadingData[currentChapter];
+            const suffix = quizMode === 'homework' ? 'BTVN' : 'Luyện tập';
+            return { part: 'part5', key: `ch_${currentChapter + 1}_${quizMode}`, title: `${ch ? ch.title : 'Chủ điểm'} (${suffix})` };
+        }
+        return null;
+    }
+
     // State Variables
     let currentChapter = null; // null represents Home view, 0-12 represents Part 5 chapters
-    let activePart6Topic = null; // 0-5 represents Part 6 knowledge topics
+    let activePart6Topic = null; // 0-7 represents Part 6 knowledge topics
     let currentTestIndex = null;
     let currentSlideIndex = 0;
     let currentQuestionIndex = 0;
@@ -131,6 +296,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let quizActive = false;
     let selectedOption = null;
     let quizMode = 'practice'; // 'practice' or 'homework'
+    let quizAnswers = {};
 
     // Confetti Canvas Particle System
     const canvas = document.getElementById('confettiCanvas');
@@ -515,8 +681,30 @@ document.addEventListener('DOMContentLoaded', () => {
             item.classList.toggle('active', parseInt(item.getAttribute('data-p6-test')) === testId);
         });
 
-        const state = { passageIdx: 0, answers: {}, reported: false };
+        const p6Key = `test_${testId}`;
+        const savedP6 = ReadingProgressManager.getEntry('part6', p6Key);
+        const state = {
+            passageIdx: savedP6 && typeof savedP6.passageIdx === 'number' ? Math.min(savedP6.passageIdx, testData.passages.length - 1) : 0,
+            answers: savedP6 && savedP6.answers ? Object.assign({}, savedP6.answers) : {},
+            reported: Boolean(savedP6 && savedP6.reported)
+        };
         const totalQuestions = testData.passages.reduce((acc, p) => acc + p.questions.length, 0);
+
+        function persistPart6State() {
+            const scoreNow = Object.values(state.answers).filter(v => v.isCorrect).length;
+            const doneNow = Object.keys(state.answers).length === totalQuestions;
+            const prev = ReadingProgressManager.getEntry('part6', p6Key);
+            ReadingProgressManager.setEntry('part6', p6Key, {
+                title: testData.title,
+                passageIdx: state.passageIdx,
+                answers: Object.assign({}, state.answers),
+                reported: state.reported,
+                score: scoreNow,
+                total: totalQuestions,
+                completed: doneNow,
+                bestScore: Math.max((prev && prev.bestScore) || 0, doneNow ? scoreNow : 0)
+            });
+        }
 
         function renderPart6Passage(preserveScroll = false) {
             const prevQScroll = preserveScroll ? (partInfoContent.querySelector('.p6-questions-col')?.scrollTop || 0) : 0;
@@ -636,6 +824,7 @@ document.addEventListener('DOMContentLoaded', () => {
             partInfoContent.querySelectorAll('.p6-passage-tab').forEach(btn => {
                 btn.addEventListener('click', () => {
                     state.passageIdx = parseInt(btn.getAttribute('data-pidx'));
+                    if (Object.keys(state.answers).length > 0) persistPart6State();
                     renderPart6Passage();
                 });
             });
@@ -643,6 +832,7 @@ document.addEventListener('DOMContentLoaded', () => {
             document.getElementById('p6PrevPassage').addEventListener('click', () => {
                 if (state.passageIdx > 0) {
                     state.passageIdx--;
+                    if (Object.keys(state.answers).length > 0) persistPart6State();
                     renderPart6Passage();
                 }
             });
@@ -650,6 +840,7 @@ document.addEventListener('DOMContentLoaded', () => {
             document.getElementById('p6NextPassage').addEventListener('click', () => {
                 if (state.passageIdx < testData.passages.length - 1) {
                     state.passageIdx++;
+                    if (Object.keys(state.answers).length > 0) persistPart6State();
                     renderPart6Passage();
                 }
             });
@@ -658,6 +849,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 state.answers = {};
                 state.reported = false;
                 state.passageIdx = 0;
+                persistPart6State();
                 renderPart6Passage();
             });
 
@@ -678,18 +870,18 @@ document.addEventListener('DOMContentLoaded', () => {
                         playSound('incorrect');
                     }
 
-                    renderPart6Passage(true);
-
                     if (Object.keys(state.answers).length === totalQuestions && !state.reported) {
                         state.reported = true;
                         const finalScore = Object.values(state.answers).filter(v => v.isCorrect).length;
-                        if (typeof sendScoreToGoogleForm === 'function') {
-                            sendScoreToGoogleForm(`PART 06 - ${testData.title}`, 'Luyện đề Part 06', finalScore, totalQuestions);
-                        }
+                        const studentName = localStorage.getItem('studentName') || 'Ẩn danh';
+                        submitToGoogleForm(studentName, `PART 06 - ${testData.title}`, 'Luyện đề Part 06', finalScore, totalQuestions);
                         if (finalScore / totalQuestions >= 0.75) {
                             spawnConfetti(90, true);
                         }
                     }
+
+                    persistPart6State();
+                    renderPart6Passage(true);
                 });
             });
         }
@@ -1265,7 +1457,23 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // --- 5. Practice Quiz Logic ---
-    function initQuiz() {
+    function persistCurrentQuiz(total, completed = false) {
+        const meta = getCurrentQuizMeta();
+        if (!meta) return;
+        const prev = ReadingProgressManager.getEntry(meta.part, meta.key);
+        ReadingProgressManager.setEntry(meta.part, meta.key, {
+            title: meta.title,
+            quizMode: quizMode,
+            answers: Object.assign({}, quizAnswers),
+            currentQuestionIndex: currentQuestionIndex,
+            score: quizScore,
+            total: total,
+            completed: completed,
+            bestScore: Math.max((prev && prev.bestScore) || 0, completed ? quizScore : 0)
+        });
+    }
+
+    function initQuiz(forceReset = false) {
         let db = [];
         if (quizMode === 'test') {
             const test = toeicTestsData[currentTestIndex];
@@ -1276,6 +1484,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         currentQuestionIndex = 0;
         quizScore = 0;
+        quizAnswers = {};
         
         if (db.length === 0) {
             quizActiveArea.style.display = 'none';
@@ -1292,6 +1501,21 @@ document.addEventListener('DOMContentLoaded', () => {
                 pText.textContent = "Hệ thống bài tập tự luyện cho chủ điểm này đang được biên soạn bởi Miss Nguyệt và sẽ được cập nhật trong thời gian sớm nhất! Vui lòng ôn tập kỹ lý thuyết trong phần Bài học.";
             }
             return;
+        }
+
+        const meta = getCurrentQuizMeta();
+        const saved = (!forceReset && meta) ? ReadingProgressManager.getEntry(meta.part, meta.key) : null;
+        if (forceReset && meta) {
+            persistCurrentQuiz(db.length, false);
+        } else if (saved && saved.answers && Object.keys(saved.answers).length > 0) {
+            quizAnswers = Object.assign({}, saved.answers);
+            quizScore = Object.values(quizAnswers).filter(a => a && a.isCorrect).length;
+            if (saved.completed) {
+                quizPlaceholderArea.style.display = 'none';
+                showQuizSummary(true);
+                return;
+            }
+            currentQuestionIndex = Math.min(saved.currentQuestionIndex || 0, db.length - 1);
         }
 
         quizActiveArea.style.display = 'block';
@@ -1334,6 +1558,9 @@ document.addEventListener('DOMContentLoaded', () => {
         questionText.innerHTML = formattedQ;
 
         // Render Options
+        const savedAns = quizAnswers[currentQuestionIndex] || null;
+        quizScoreText.textContent = `${quizScore} / ${Object.keys(quizAnswers).length}`;
+
         optionsList.innerHTML = '';
         Object.keys(question.options).forEach(key => {
             const val = question.options[key];
@@ -1343,9 +1570,25 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="option-badge">${key}</div>
                 <div class="option-text-val">${val}</div>
             `;
-            optBtn.addEventListener('click', () => selectOption(key, optBtn));
+            if (savedAns) {
+                optBtn.classList.add('disabled');
+                if (key === question.answer) optBtn.classList.add('correct');
+                else if (key === savedAns.choice) optBtn.classList.add('incorrect');
+            } else {
+                optBtn.addEventListener('click', () => selectOption(key, optBtn));
+            }
             optionsList.appendChild(optBtn);
         });
+
+        if (savedAns) {
+            selectedOption = savedAns.choice;
+            explanationText.innerHTML = question.explanation;
+            explanationPanel.classList.add('active');
+            nextQuestionBtn.style.display = 'inline-flex';
+            nextQuestionBtn.innerHTML = currentQuestionIndex === db.length - 1
+                ? 'Xem kết quả <i class="fa-solid fa-circle-check"></i>'
+                : 'Câu tiếp theo <i class="fa-solid fa-arrow-right"></i>';
+        }
     }
 
     function selectOption(choice, element) {
@@ -1363,6 +1606,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const question = db[currentQuestionIndex];
         const isCorrect = choice === question.answer;
         const quizCard = document.querySelector('.quiz-card');
+
+        quizAnswers[currentQuestionIndex] = { choice, isCorrect };
 
         // Visual feedback
         if (isCorrect) {
@@ -1392,8 +1637,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const optionBtns = optionsList.querySelectorAll('.option-item');
         optionBtns.forEach(btn => btn.classList.add('disabled'));
 
-        // Update Score counters
-        quizScoreText.textContent = `${quizScore} / ${currentQuestionIndex + 1}`;
+        // Update Score counters & auto-save progress
+        quizScoreText.textContent = `${quizScore} / ${Object.keys(quizAnswers).length}`;
+        persistCurrentQuiz(db.length, false);
 
         // Reveal grammar explanation
         explanationText.innerHTML = question.explanation;
@@ -1419,13 +1665,14 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (currentQuestionIndex < db.length - 1) {
             currentQuestionIndex++;
+            persistCurrentQuiz(db.length, false);
             renderQuestion();
         } else {
-            showQuizSummary();
+            showQuizSummary(false);
         }
     });
 
-    function showQuizSummary() {
+    function showQuizSummary(fromRestore = false) {
         let db = [];
         let titleLabel = "";
         if (quizMode === 'test') {
@@ -1443,10 +1690,12 @@ document.addEventListener('DOMContentLoaded', () => {
         summaryScore.textContent = quizScore;
         summaryTotal.textContent = db.length;
 
-        // Auto-report quiz score to Google Form in the background
         const studentName = localStorage.getItem('studentName') || 'Ẩn danh';
         const quizTypeLabel = quizMode === 'test' ? 'Đề thi thử Part 5' : (quizMode === 'homework' ? 'Bài tập về nhà' : 'Luyện tập');
-        submitToGoogleForm(studentName, titleLabel, quizTypeLabel, quizScore, db.length);
+        if (!fromRestore) {
+            persistCurrentQuiz(db.length, true);
+            submitToGoogleForm(studentName, titleLabel, quizTypeLabel, quizScore, db.length);
+        }
 
         // Populate report fields for screenshots
         const reportStudentName = document.getElementById('reportStudentName');
@@ -1577,11 +1826,12 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    retryQuizBtn.addEventListener('click', initQuiz);
+    retryQuizBtn.addEventListener('click', () => initQuiz(true));
     backToLessonBtn.addEventListener('click', () => switchTab('lesson'));
 
     // --- Google Form Auto-reporting Submitter ---
     function submitToGoogleForm(studentName, chapterTitle, quizType, score, total) {
+        if ((localStorage.getItem('studentClass') || '').toUpperCase() === 'GV') return;
         const formUrl = "https://docs.google.com/forms/d/e/1FAIpQLSfDHLX7j91RApmGiu7OT83fJ7r5outpA6-pDtrdDO_Us7x7WA/formResponse";
         const entryId = "entry.388968236";
         const reportValue = `${studentName} - ${chapterTitle} - ${quizType} - ${score}/${total}`;
@@ -1606,9 +1856,161 @@ document.addEventListener('DOMContentLoaded', () => {
         form.submit();
         
         setTimeout(() => {
-            document.body.removeChild(form);
-            document.body.removeChild(iframe);
+            if (form.parentNode) document.body.removeChild(form);
+            if (iframe.parentNode) document.body.removeChild(iframe);
         }, 1000);
+    }
+
+    // --- Progress Backup Modal Actions (Export / Import / Reset) ---
+    function buildReadingBackupPayload() {
+        const payload = Object.assign({}, ReadingProgressManager.data, {
+            studentName: localStorage.getItem('studentName') || ReadingProgressManager.data.studentName || 'HocVien',
+            studentClass: localStorage.getItem('studentClass') || ReadingProgressManager.data.studentClass || '',
+            lastSaved: new Date().toISOString(),
+            lastSavedFormatted: ReadingProgressManager.formatDate(new Date())
+        });
+        try {
+            const g = localStorage.getItem('flower_garden_data_v1') || localStorage.getItem('flower_garden_toeic_v1');
+            if (g) payload.flowerGarden = JSON.parse(g);
+        } catch (_) {}
+        return payload;
+    }
+
+    function applyRestoredReadingProgress(parsed) {
+        if (!parsed || typeof parsed !== 'object' || (!parsed.part5 && !parsed.part6 && !parsed.part7)) {
+            alert('⚠️ Dữ liệu sao lưu TOEIC Reading không hợp lệ!');
+            return;
+        }
+        const p5 = parsed.part5 && typeof parsed.part5 === 'object' ? parsed.part5 : {};
+        const p6 = parsed.part6 && typeof parsed.part6 === 'object' ? parsed.part6 : {};
+        const p7 = parsed.part7 && typeof parsed.part7 === 'object' ? parsed.part7 : {};
+        const countDone = (b) => Object.values(b).filter(e => e && e.answers && Object.keys(e.answers).length > 0).length;
+        const msg = `XÁC NHẬN KHÔI PHỤC TIẾN ĐỘ TOEIC READING:\n\n` +
+            `• Học viên: ${parsed.studentName || 'Học viên'}\n` +
+            `• Part 05: ${countDone(p5)} bài | Part 06: ${countDone(p6)} bài | Part 07: ${countDone(p7)} bài\n` +
+            `• Thời gian sao lưu: ${parsed.lastSavedFormatted || 'Không rõ'}\n\n` +
+            `Nạp dữ liệu này vào trình duyệt?`;
+        if (!confirm(msg)) return;
+
+        ReadingProgressManager.data.part5 = p5;
+        ReadingProgressManager.data.part6 = p6;
+        ReadingProgressManager.data.part7 = p7;
+        if (parsed.studentName) ReadingProgressManager.data.studentName = parsed.studentName;
+        if (parsed.studentClass) ReadingProgressManager.data.studentClass = parsed.studentClass;
+        if (parsed.flowerGarden) {
+            try {
+                const rawG = JSON.stringify(parsed.flowerGarden);
+                localStorage.setItem('flower_garden_data_v1', rawG);
+                localStorage.setItem('flower_garden_toeic_v1', rawG);
+            } catch (_) {}
+        }
+        ReadingProgressManager.save();
+        alert('✅ Đã khôi phục tiến độ TOEIC Reading thành công!');
+    }
+
+    window.openReadingProgressModal = function() {
+        ReadingProgressManager.updateUI();
+        const ov = document.getElementById('progressBackupOverlay');
+        if (ov) ov.style.display = 'flex';
+    };
+
+    window.closeReadingProgressModal = function() {
+        const ov = document.getElementById('progressBackupOverlay');
+        if (ov) ov.style.display = 'none';
+    };
+
+    window.exportReadingProgressJSON = function() {
+        try {
+            const payload = buildReadingBackupPayload();
+            const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' });
+            const slug = (payload.studentName || 'HocVien').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-zA-Z0-9]/g, '_');
+            const now = new Date();
+            const p = (n) => String(n).padStart(2, '0');
+            const fileName = `TOEIC_Reading_TienDo_${slug}_${now.getFullYear()}${p(now.getMonth() + 1)}${p(now.getDate())}_${p(now.getHours())}${p(now.getMinutes())}.json`;
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = fileName;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(a.href);
+        } catch (e) {
+            alert('⚠️ Không thể tạo file sao lưu: ' + e.message);
+        }
+    };
+
+    window.copyReadingProgressCode = function() {
+        try {
+            const payload = buildReadingBackupPayload();
+            const code = 'TOEIC_READING_BACKUP::' + btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(code)
+                    .then(() => alert('📋 Đã sao chép mã sao lưu TOEIC Reading!'))
+                    .catch(() => prompt('Sao chép mã sao lưu này:', code));
+            } else {
+                prompt('Sao chép mã sao lưu này:', code);
+            }
+        } catch (e) {
+            alert('⚠️ Không thể tạo mã sao lưu: ' + e.message);
+        }
+    };
+
+    window.toggleReadingPasteCode = function() {
+        const sec = document.getElementById('readingPasteCodeSection');
+        if (!sec) return;
+        sec.style.display = sec.style.display === 'none' ? 'block' : 'none';
+        if (sec.style.display === 'block') {
+            const ta = document.getElementById('readingProgressCodeTextarea');
+            if (ta) ta.focus();
+        }
+    };
+
+    window.handleReadingProgressFile = function(event) {
+        const file = event.target.files && event.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (e) => {
+            try {
+                applyRestoredReadingProgress(JSON.parse(e.target.result));
+                event.target.value = '';
+            } catch (err) {
+                alert('⚠️ File sao lưu không đúng định dạng JSON.');
+            }
+        };
+        reader.readAsText(file);
+    };
+
+    window.importReadingProgressFromCode = function() {
+        const ta = document.getElementById('readingProgressCodeTextarea');
+        const raw = ta ? ta.value.trim() : '';
+        if (!raw) {
+            alert('Vui lòng dán mã sao lưu vào ô nhập!');
+            return;
+        }
+        try {
+            const jsonStr = raw.startsWith('TOEIC_READING_BACKUP::')
+                ? decodeURIComponent(escape(atob(raw.slice('TOEIC_READING_BACKUP::'.length))))
+                : raw;
+            applyRestoredReadingProgress(JSON.parse(jsonStr));
+            ta.value = '';
+            window.toggleReadingPasteCode();
+        } catch (_) {
+            alert('⚠️ Mã sao lưu không hợp lệ!');
+        }
+    };
+
+    window.confirmResetReadingProgress = function() {
+        if (!confirm('⚠️ Bạn có chắc muốn xóa toàn bộ tiến độ Part 05, 06 & 07 trên trình duyệt này không?')) return;
+        if (!confirm('Xác nhận lần 2: Toàn bộ kết quả đã lưu sẽ về 0. Tiếp tục?')) return;
+        ReadingProgressManager.resetAll();
+        alert('🔄 Đã đặt lại toàn bộ tiến độ TOEIC Reading.');
+    };
+
+    const readingBackupOv = document.getElementById('progressBackupOverlay');
+    if (readingBackupOv) {
+        readingBackupOv.addEventListener('click', (e) => {
+            if (e.target === readingBackupOv) window.closeReadingProgressModal();
+        });
     }
 
     // --- Name & Class Entry Overlay Handling ---
@@ -1842,7 +2244,8 @@ document.addEventListener('DOMContentLoaded', () => {
         sessionStorage.removeItem('studentClass');
     } catch (_) {}
 
-    // Run name checking and sidebar locks on initialize
+    // Run name checking, progress UI and sidebar locks on initialize
     checkStudentName();
+    ReadingProgressManager.updateUI();
     updateLockStatusInSidebar();
 });

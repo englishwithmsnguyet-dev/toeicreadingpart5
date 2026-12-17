@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Custom Style Sheet -->
-    <link rel="stylesheet" href="css/style.css?v=34">
+    <link rel="stylesheet" href="css/style.css?v=35">
     <link rel="stylesheet" href="flower_garden.css?v=34">
 </head>
 <body>
@@ -55,6 +55,14 @@
                     <span id="sidebarStudentName" style="font-weight: 600; font-size: 0.9rem; color: var(--text-primary); text-overflow: ellipsis; overflow: hidden; white-space: nowrap; line-height: 1.3;">Nguyễn Văn A</span>
                 </div>
                 <button id="changeNameBtn" title="Đổi tên học viên" style="background: none; border: none; color: var(--text-muted); cursor: pointer; font-size: 0.95rem; padding: 4px; border-radius: 6px; transition: all 0.2s; flex-shrink: 0;"><i class="fa-solid fa-user-pen"></i></button>
+            </div>
+
+            <div class="sidebar-backup-wrap" id="sidebarBackupWrap">
+                <button type="button" class="sidebar-backup-btn" id="sidebarBackupBtn" onclick="openReadingProgressModal()" title="Sao lưu & Phục hồi tiến độ 3 Parts">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span class="sidebar-backup-text">Sao lưu tiến độ</span>
+                    <span id="sidebarProgressCount" class="sidebar-backup-badge">0 bài</span>
+                </button>
             </div>
             
             <nav class="sidebar-nav">
@@ -480,6 +488,95 @@
         </main>
     </div>
 
+    <!-- Progress Backup Modal (TOEIC Reading — Part 05, Part 06, Part 07) -->
+    <div class="progress-backup-overlay" id="progressBackupOverlay">
+        <div class="progress-backup-modal">
+            <div class="progress-modal-header">
+                <div>
+                    <div class="progress-modal-title">
+                        <i class="fa-solid fa-cloud-arrow-up"></i> SAO LƯU &amp; QUẢN LÝ TIẾN ĐỘ — TOEIC READING
+                    </div>
+                    <div class="progress-modal-subtitle">
+                        Học viên: <strong id="progressModalStudentName" style="color: var(--color-cyan);">Học viên</strong> •
+                        Tự động lưu 3 Parts (Part 05 • 06 • 07) •
+                        Lưu gần nhất: <span id="progressModalLastSaved">Chưa có</span>
+                    </div>
+                </div>
+                <button type="button" class="progress-modal-close" onclick="closeReadingProgressModal()" aria-label="Đóng">&times;</button>
+            </div>
+
+            <div class="progress-stats-grid">
+                <div class="progress-stat-card">
+                    <div class="stat-card-title">PART 05</div>
+                    <div class="stat-card-value" id="statPart5Count">0</div>
+                    <div class="stat-card-desc">chủ điểm &amp; đề</div>
+                </div>
+                <div class="progress-stat-card">
+                    <div class="stat-card-title">PART 06</div>
+                    <div class="stat-card-value" id="statPart6Count">0</div>
+                    <div class="stat-card-desc">chuyên đề &amp; đề ETS</div>
+                </div>
+                <div class="progress-stat-card">
+                    <div class="stat-card-title">PART 07</div>
+                    <div class="stat-card-value" id="statPart7Count">0</div>
+                    <div class="stat-card-desc">bài đọc hiểu</div>
+                </div>
+                <div class="progress-stat-card">
+                    <div class="stat-card-title">TỔNG CÂU ĐÃ LÀM</div>
+                    <div class="stat-card-value" id="statTotalAnswered">0</div>
+                    <div class="stat-card-desc">đáp án đã lưu</div>
+                </div>
+            </div>
+
+            <div class="progress-actions-grid">
+                <div class="progress-action-box">
+                    <div>
+                        <div class="action-box-title"><i class="fa-solid fa-file-arrow-down"></i> 1. XUẤT &amp; SAO LƯU TIẾN ĐỘ</div>
+                        <p class="action-box-desc">Tải tệp <code>.json</code> hoặc copy mã sao lưu để giữ toàn bộ tiến độ Part 05–07 và Chậu hoa khi đổi máy.</p>
+                    </div>
+                    <div class="action-box-buttons">
+                        <button type="button" class="pb-btn pb-btn-primary" onclick="exportReadingProgressJSON()"><i class="fa-solid fa-download"></i> Tải file sao lưu (.JSON)</button>
+                        <button type="button" class="pb-btn" onclick="copyReadingProgressCode()"><i class="fa-solid fa-copy"></i> Sao chép mã sao lưu</button>
+                    </div>
+                </div>
+
+                <div class="progress-action-box">
+                    <div>
+                        <div class="action-box-title"><i class="fa-solid fa-file-arrow-up"></i> 2. PHỤC HỒI TIẾN ĐỘ</div>
+                        <p class="action-box-desc">Chọn tệp <code>.json</code> đã lưu hoặc dán mã sao lưu để khôi phục ngay bài làm trên trình duyệt.</p>
+                    </div>
+                    <div class="action-box-buttons">
+                        <input type="file" id="readingProgressFileInput" accept=".json,application/json" style="display:none;" onchange="handleReadingProgressFile(event)">
+                        <button type="button" class="pb-btn pb-btn-accent" onclick="document.getElementById('readingProgressFileInput').click()"><i class="fa-solid fa-folder-open"></i> Chọn file .JSON để phục hồi</button>
+                        <button type="button" class="pb-btn" onclick="toggleReadingPasteCode()"><i class="fa-solid fa-paste"></i> Dán mã sao lưu thủ công...</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="readingPasteCodeSection" class="paste-code-section" style="display: none;">
+                <div style="font-size: 0.84rem; font-weight: 700;">Dán chuỗi mã sao lưu vào ô dưới đây:</div>
+                <textarea id="readingProgressCodeTextarea" rows="3" placeholder="TOEIC_READING_BACKUP::..."></textarea>
+                <div style="display: flex; gap: 8px; justify-content: flex-end;">
+                    <button type="button" class="pb-btn" style="width: auto;" onclick="toggleReadingPasteCode()">Hủy</button>
+                    <button type="button" class="pb-btn pb-btn-primary" style="width: auto;" onclick="importReadingProgressFromCode()">Xác nhận phục hồi</button>
+                </div>
+            </div>
+
+            <div class="progress-list-panel">
+                <div class="progress-list-head">
+                    <span><i class="fa-solid fa-list-check"></i> TIẾN ĐỘ ĐÃ LƯU GẦN ĐÂY</span>
+                    <span id="readingSavedSummaryCount">0 mục</span>
+                </div>
+                <div class="progress-list-items" id="recentReadingProgressList"></div>
+            </div>
+
+            <div class="progress-modal-footer">
+                <button type="button" class="pb-btn pb-btn-danger" onclick="confirmResetReadingProgress()"><i class="fa-solid fa-trash-can"></i> Đặt lại tiến độ</button>
+                <button type="button" class="pb-btn" style="width: auto; padding: 9px 18px;" onclick="closeReadingProgressModal()">Đóng</button>
+            </div>
+        </div>
+    </div>
+
     <!-- Name Entry Screen overlay -->
     <div id="nameEntryOverlay" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(6, 68, 105, 0.68); z-index: 9999; display: flex; align-items: center; justify-content: center; opacity: 1; transition: opacity 0.4s ease; padding: 16px; box-sizing: border-box;">
         <div class="glass-panel" style="max-width: 440px; width: 100%; padding: 34px 28px; background: #ffffff; border-radius: 26px !important; border: 1.5px solid #D0D7E1; box-shadow: 0 25px 60px rgba(7, 45, 68, 0.35); text-align: center; box-sizing: border-box;">
@@ -557,7 +654,7 @@
     <script src="js/part6_data.js?v=34"></script>
     
     <!-- Application Logic JS -->
-    <script src="js/app.js?v=34"></script>
+    <script src="js/app.js?v=35"></script>
     <!-- Flower Garden for TOEIC -->
     <script src="flower_definitions.js"></script>
     <script src="flower_garden.js?v=34"></script>
