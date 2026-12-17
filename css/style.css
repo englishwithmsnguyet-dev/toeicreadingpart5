@@ -1,15 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,700&display=swap');
 
 :root {
-    --bg-dark: #051d2d;
-    --bg-card: rgba(7, 45, 68, 0.94);
-    --bg-sidebar: rgba(5, 31, 48, 0.98);
-    --border-color: rgba(156, 205, 219, 0.16);
-    --border-hover: rgba(156, 205, 219, 0.34);
+    --bg-dark: #0e324a;
+    --bg-card: #133f5c;
+    --bg-sidebar: #103852;
+    --border-color: rgba(156, 205, 219, 0.22);
+    --border-hover: rgba(156, 205, 219, 0.42);
     
-    --text-primary: #f4f7fa;
-    --text-secondary: #D0D7E1;
-    --text-muted: #8aa6b8;
+    --text-primary: #f6f9fc;
+    --text-secondary: #dbe4ed;
+    --text-muted: #9cc0d6;
     
     --color-cyan: #9CCDDB;
     --color-purple: #5790AB;
@@ -31,9 +31,9 @@
 
 /* Light Theme Variables Override (Ocean Navy & Steel Blue) */
 body.light-theme {
-    --bg-dark: #eef2f6;
+    --bg-dark: #f4f7fb;
     --bg-card: #ffffff;
-    --bg-sidebar: #f6f9fc;
+    --bg-sidebar: #ffffff;
     --border-color: #D0D7E1;
     --border-hover: #9CCDDB;
     
@@ -444,7 +444,7 @@ body.light-theme .part-group.open > .part-group-header {
 }
 
 body.light-theme .part-badge {
-    background: #072D44;
+    background: #064469;
     color: #ffffff;
 }
 
@@ -546,7 +546,7 @@ body.light-theme .part-subgroup-header:hover {
 .top-navbar {
     height: 90px;
     border-bottom: 1px solid var(--border-color);
-    background-color: rgba(7, 45, 68, 0.96);
+    background-color: rgba(16, 56, 82, 0.96);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -779,9 +779,9 @@ body.light-theme .stat-value {
 }
 
 body.light-theme .btn-primary {
-    background: linear-gradient(135deg, #072D44 0%, #064469 100%);
+    background: linear-gradient(135deg, #064469 0%, #5790AB 100%);
     color: #ffffff;
-    box-shadow: 0 6px 16px rgba(7, 45, 68, 0.22);
+    box-shadow: 0 6px 16px rgba(6, 68, 105, 0.2);
 }
 
 .btn-primary:hover {
@@ -916,9 +916,9 @@ body:not(.light-theme) .tab-btn:hover {
 }
 
 body.light-theme .tab-btn.active {
-    background: linear-gradient(135deg, #072D44, #064469) !important;
+    background: linear-gradient(135deg, #064469, #5790AB) !important;
     color: #ffffff !important;
-    box-shadow: 0 4px 14px rgba(7, 45, 68, 0.28) !important;
+    box-shadow: 0 4px 14px rgba(6, 68, 105, 0.24) !important;
 }
 
 /* Slide Slideshow Player Layout */
@@ -929,7 +929,7 @@ body.light-theme .tab-btn.active {
 }
 
 .slide-canvas {
-    background: rgba(5, 29, 45, 0.78);
+    background: #174969;
     border: 1px solid var(--border-color);
     border-radius: 20px;
     min-height: 420px;
@@ -939,13 +939,13 @@ body.light-theme .tab-btn.active {
     justify-content: center;
     position: relative;
     overflow: hidden;
-    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.28);
+    box-shadow: inset 0 0 16px rgba(7, 45, 68, 0.16);
     transition: background-color 0.5s ease, border-color 0.5s ease;
 }
 
 body.light-theme .slide-canvas {
-    background: #f8fafc;
-    box-shadow: inset 0 0 12px rgba(7, 45, 68, 0.03);
+    background: #f9fbfd;
+    box-shadow: inset 0 0 10px rgba(7, 45, 68, 0.02);
 }
 
 .slide-content-area {
@@ -1083,17 +1083,17 @@ body.light-theme .quiz-score-badge {
 }
 
 .quiz-card {
-    background: rgba(5, 29, 45, 0.65);
+    background: #174969;
     border: 1px solid var(--border-color);
     border-radius: 20px;
     padding: 36px;
-    box-shadow: inset 0 0 16px rgba(0, 0, 0, 0.22);
+    box-shadow: inset 0 0 14px rgba(7, 45, 68, 0.14);
     transition: border-color 0.2s, background-color 0.5s ease;
 }
 
 body.light-theme .quiz-card {
-    background: #f8fafc;
-    box-shadow: inset 0 0 12px rgba(7, 45, 68, 0.03);
+    background: #f9fbfd;
+    box-shadow: inset 0 0 10px rgba(7, 45, 68, 0.02);
 }
 
 /* Shake animation on incorrect choice or validation error */
@@ -2391,10 +2391,10 @@ body.light-theme .tense-card {
     font-family: var(--font-heading);
     font-weight: 700;
     font-size: 1.02rem;
-    background: rgba(0, 0, 0, 0.22);
+    background: rgba(156, 205, 219, 0.14);
     padding: 4px 12px;
     border-radius: 8px;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(156, 205, 219, 0.25);
     color: #fbbf24;
 }
 body.light-theme .tense-formula {
@@ -2439,7 +2439,7 @@ body.light-theme .p6-passage-tab {
 }
 
 .p6-passage-tab.active {
-    background: linear-gradient(135deg, #072D44, #064469);
+    background: linear-gradient(135deg, #064469, #5790AB);
     color: #ffffff;
     border-color: #064469;
 }
@@ -2455,7 +2455,7 @@ body.light-theme .p6-passage-tab {
 }
 
 .p6-doc-card {
-    background: rgba(5, 29, 45, 0.72);
+    background: #174969;
     border: 1px solid var(--border-color);
     border-top: 4px solid #5790AB;
     border-radius: 18px;
@@ -2614,14 +2614,14 @@ body.light-theme .p6-doc-card::-webkit-scrollbar-thumb {
 }
 
 .p6-q-card {
-    background: rgba(5, 29, 45, 0.55);
+    background: #174969;
     border: 1px solid var(--border-color);
     border-radius: 16px;
     padding: 18px 20px;
 }
 
 body.light-theme .p6-q-card {
-    background: #f8fafc;
+    background: #f9fbfd;
 }
 
 .p6-q-header {

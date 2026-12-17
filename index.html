@@ -9,8 +9,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Custom Style Sheet -->
-    <link rel="stylesheet" href="css/style.css?v=31">
-    <link rel="stylesheet" href="flower_garden.css?v=31">
+    <link rel="stylesheet" href="css/style.css?v=32">
+    <link rel="stylesheet" href="flower_garden.css?v=32">
 </head>
 <body>
 
@@ -438,7 +438,7 @@
                                          </div>
                                      </div>
                                      
-                                     <div style="margin: 10px 0; background: rgba(0, 0, 0, 0.2); padding: 15px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.05);">
+                                     <div style="margin: 10px 0; background: rgba(87, 144, 171, 0.12); padding: 15px; border-radius: 12px; border: 1px solid var(--border-color);">
                                          <div style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px;">ĐIỂM SỐ ĐẠT ĐƯỢC</div>
                                          <div class="summary-score-value" style="margin-bottom: 0; font-size: 3.2rem;"><span id="summaryScore">0</span> / <span id="summaryTotal">0</span></div>
                                      </div>
@@ -481,7 +481,7 @@
     </div>
 
     <!-- Name Entry Screen overlay -->
-    <div id="nameEntryOverlay" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(7, 45, 68, 0.88); z-index: 9999; display: flex; align-items: center; justify-content: center; opacity: 1; transition: opacity 0.4s ease; padding: 16px; box-sizing: border-box;">
+    <div id="nameEntryOverlay" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(6, 68, 105, 0.68); z-index: 9999; display: flex; align-items: center; justify-content: center; opacity: 1; transition: opacity 0.4s ease; padding: 16px; box-sizing: border-box;">
         <div class="glass-panel" style="max-width: 440px; width: 100%; padding: 34px 28px; background: #ffffff; border-radius: 26px !important; border: 1.5px solid #D0D7E1; box-shadow: 0 25px 60px rgba(7, 45, 68, 0.35); text-align: center; box-sizing: border-box;">
             <!-- Miss Nguyet Avatar Brand Ring -->
             <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; margin-bottom: 1rem; position: relative;">
@@ -523,14 +523,14 @@
                 <div id="classInputError" style="color: #ef4444; font-size: 0.82rem; font-weight: 600; margin-top: 6px; text-align: left; display: none;">Vui lòng nhập đúng mã lớp học!</div>
             </div>
 
-            <button class="btn btn-primary" id="startLearningBtn" style="width: 100%; padding: 13px; font-size: 1.02rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 12px !important; background: linear-gradient(135deg, #072D44 0%, #064469 100%) !important; color: white !important; border: none !important; cursor: pointer; box-shadow: 0 6px 18px rgba(7, 45, 68, 0.3) !important; transition: transform 0.2s ease;">
+            <button class="btn btn-primary" id="startLearningBtn" style="width: 100%; padding: 13px; font-size: 1.02rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 12px !important; background: linear-gradient(135deg, #064469 0%, #5790AB 100%) !important; color: white !important; border: none !important; cursor: pointer; box-shadow: 0 6px 18px rgba(6, 68, 105, 0.28) !important; transition: transform 0.2s ease;">
                 BẮT ĐẦU HỌC NGAY 🚀
             </button>
         </div>
     </div>
 
     <!-- Password Unlock Modal for Chapter 11 -->
-    <div id="passwordModal" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(7, 45, 68, 0.82); z-index: 9998; display: none; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease;">
+    <div id="passwordModal" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(6, 68, 105, 0.65); z-index: 9998; display: none; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease;">
         <div class="glass-panel" style="max-width: 420px; width: 90%; padding: 35px; border-radius: 24px; text-align: center; border: 1px solid var(--border-color); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);">
             <div style="width: 60px; height: 60px; border-radius: 50%; background: rgba(245, 158, 11, 0.15); border: 1px solid rgba(245, 158, 11, 0.3); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto; font-size: 1.6rem; color: var(--color-gold);">
                 <i class="fa-solid fa-lock"></i>
@@ -540,7 +540,7 @@
             
             <div style="position: relative; margin-bottom: 20px;">
                 <i class="fa-solid fa-key" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 1rem;"></i>
-                <input type="password" id="chapterPasswordInput" placeholder="Nhập mật khẩu..." style="width: 100%; padding: 12px 16px 12px 42px; border-radius: 12px; background: rgba(0, 0, 0, 0.2); border: 1px solid var(--border-color); color: var(--text-primary); font-size: 1rem; outline: none; transition: border-color 0.2s;" />
+                <input type="password" id="chapterPasswordInput" placeholder="Nhập mật khẩu..." style="width: 100%; padding: 12px 16px 12px 42px; border-radius: 12px; background: rgba(87, 144, 171, 0.12); border: 1px solid var(--border-color); color: var(--text-primary); font-size: 1rem; outline: none; transition: border-color 0.2s;" />
                 <div id="passwordError" style="color: var(--color-error); font-size: 0.85rem; margin-top: 6px; text-align: left; display: none;">Mật khẩu không đúng!</div>
             </div>
             
@@ -552,15 +552,15 @@
     </div>
 
     <!-- Data JS file -->
-    <script src="js/data.js?v=31"></script>
-    <script src="js/tests_data.js?v=31"></script>
-    <script src="js/part6_data.js?v=31"></script>
+    <script src="js/data.js?v=32"></script>
+    <script src="js/tests_data.js?v=32"></script>
+    <script src="js/part6_data.js?v=32"></script>
     
     <!-- Application Logic JS -->
-    <script src="js/app.js?v=31"></script>
+    <script src="js/app.js?v=32"></script>
     <!-- Flower Garden for TOEIC -->
     <script src="flower_definitions.js"></script>
-    <script src="flower_garden.js?v=31"></script>
+    <script src="flower_garden.js?v=32"></script>
     <script src="vstep_access_tracker.js?v=20261214_exp1" data-site-id="toeicreadingpart5" data-site-name="TOEIC READING PART 5"></script>
 </body>
 </html>

@@ -1049,7 +1049,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         <i class="fa-solid fa-gears"></i> ${trimmed}
                     </div>`;
                 } else if (trimmed.includes('to Vo') || trimmed.includes('Ving') || trimmed.includes('to V-ing') || trimmed.includes(' Vo ')) {
-                    html += `<div style="font-family: var(--font-heading); font-weight: 700; font-size: 1.15rem; color: var(--color-cyan); background: rgba(0,0,0,0.25); padding: 8px 16px; border-radius: 10px; display: inline-block; margin-bottom: 12px; border: 1px solid rgba(255,255,255,0.05);">${trimmed}</div><br>`;
+                    html += `<div style="font-family: var(--font-heading); font-weight: 700; font-size: 1.05rem; color: var(--color-cyan); background: rgba(87, 144, 171, 0.14); padding: 8px 16px; border-radius: 10px; display: inline-block; margin-bottom: 12px; border: 1px solid var(--border-color);">${trimmed}</div><br>`;
                 } else {
                     html += `<p style="margin-bottom: 16px; font-size: 1.1rem; color: var(--text-primary); line-height: 1.7; font-weight: 500;">${trimmed}</p>`;
                 }
