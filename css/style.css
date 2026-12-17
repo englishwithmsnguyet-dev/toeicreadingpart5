@@ -625,8 +625,8 @@ body.light-theme .galaxy-brand {
 /* Content Container */
 .content-wrapper {
     flex: 1;
-    padding: 40px;
-    max-width: 1100px;
+    padding: 28px 24px;
+    max-width: 1380px;
     width: 100%;
     margin: 0 auto;
 }
@@ -636,7 +636,7 @@ body.light-theme .galaxy-brand {
     background: var(--bg-card);
     border: 1px solid var(--border-color);
     border-radius: 24px;
-    padding: 40px;
+    padding: 32px 34px;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
     transition: transform var(--transition-speed), border-color var(--transition-speed), background-color 0.5s ease;
 }
@@ -2421,12 +2421,12 @@ body.light-theme .p6-passage-tab {
 
 .p6-split-grid {
     display: grid;
-    grid-template-columns: 1.05fr 1fr;
-    gap: 22px;
+    grid-template-columns: 1.08fr 1fr;
+    gap: 24px;
     align-items: stretch;
-    height: calc(100vh - 285px);
-    min-height: 460px;
-    max-height: 760px;
+    height: calc(100vh - 255px);
+    min-height: 480px;
+    max-height: 820px;
 }
 
 .p6-doc-card {
