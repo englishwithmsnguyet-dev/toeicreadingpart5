@@ -1,9 +1,9 @@
-// TOEIC READING PART 06 - Knowledge Topics & ETS 2024 Practice Data (Tests 01-10)
+// TOEIC READING PART 06 - Knowledge Topics (8 topics) & ETS 2024 Practice Data (Tests 01-10)
 const toeicPart6Data = {
   "overview": {
     "sub": "PART 06 • TEXT COMPLETION",
     "title": "TỔNG QUAN TOEIC PART 06",
-    "html": "\n      <div class=\"slide-callout\">\n        <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-circle-info\"></i> Cấu trúc chuẩn IIG Việt Nam / ETS (Format hiện hành)</span>\n        <div style=\"margin-top: 8px; font-size: 1.05rem; line-height: 1.8;\">\n          <strong>Part 6 (Text Completion – Hoàn thành đoạn văn)</strong> gồm <strong>16 câu hỏi</strong> (từ câu <strong>131 đến 146</strong>), chia thành <strong>4 đoạn văn ngắn</strong> (mỗi đoạn có 4 chỗ trống). Đây là cầu nối giữa câu đơn (Part 5) và bài đọc dài (Part 7): ngoài ngữ pháp – từ vựng, thí sinh phải bám <strong>ngữ cảnh xuyên câu</strong> và xử lý <strong>4 câu điền nguyên câu hoàn chỉnh</strong>.\n        </div>\n      </div>\n\n      <div class=\"welcome-stats\" style=\"margin: 22px 0;\">\n        <div class=\"stat-card\"><div class=\"stat-value\">16</div><div class=\"stat-label\">Câu hỏi (131–146)</div></div>\n        <div class=\"stat-card\"><div class=\"stat-value\">4 × 4</div><div class=\"stat-label\">4 đoạn × 4 chỗ trống</div></div>\n        <div class=\"stat-card\"><div class=\"stat-value\">7–8'</div><div class=\"stat-label\">Thời gian mục tiêu</div></div>\n      </div>\n\n      <div class=\"slide-callout callout-purple\" style=\"margin-top: 16px;\">\n        <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-layer-group\"></i> 4 Dạng câu hỏi cốt lõi trong 16 câu Part 6</span>\n        <div class=\"verb-pattern-grid\" style=\"margin-top: 12px;\">\n          <div class=\"verb-pattern-item\">\n            <div class=\"verb-phrase\"><span class=\"hl-core\">1. Ngữ pháp & Từ loại (~4–5 câu)</span></div>\n            <div class=\"verb-meaning\">Xử lý nhanh 10–15s giống Part 5</div>\n          </div>\n          <div class=\"verb-pattern-item theme-purple\">\n            <div class=\"verb-phrase\"><span class=\"hl-core-purple\">2. Thì & Mốc thời gian chéo (~2–3 câu)</span></div>\n            <div class=\"verb-meaning\">Soi mốc thời gian ở câu trước / sau</div>\n          </div>\n          <div class=\"verb-pattern-item theme-orange\">\n            <div class=\"verb-phrase\"><span class=\"hl-vocab\">3. Từ vựng, Collocations & Từ nối (~5–6 câu)</span></div>\n            <div class=\"verb-meaning\">Dựa ngữ cảnh, sắc thái & logic đoạn</div>\n          </div>\n          <div class=\"verb-pattern-item theme-pink\">\n            <div class=\"verb-phrase\"><span class=\"hl-core-pink\">4. Điền câu hoàn chỉnh (Đúng 4 câu)</span></div>\n            <div class=\"verb-meaning\">1 câu/đoạn • Bắt mạch liên kết câu</div>\n          </div>\n        </div>\n      </div>\n\n      <div class=\"slide-callout callout-gold\" style=\"margin-top: 16px;\">\n        <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-file-lines\"></i> 7 Dạng văn bản công sở hay gặp nhất</span>\n        <div class=\"pos-tag-group\" style=\"margin-top: 10px;\">\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-envelope-open-text\"></i> Letters (Thư tín)</span>\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-at\"></i> E-mails (Thư điện tử)</span>\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-note-sticky\"></i> Memos (Thông báo nội bộ)</span>\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-bullhorn\"></i> Notices / Announcements</span>\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-rectangle-ad\"></i> Ads (Quảng cáo)</span>\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-list-check\"></i> Instructions (Hướng dẫn)</span>\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-newspaper\"></i> Articles (Bài báo)</span>\n        </div>\n      </div>\n\n      \n      <div class=\"slide-callout\" style=\"margin-top: 16px;\">\n        <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-graduation-cap\"></i> 8 Nhóm ngữ pháp cốt lõi từ Part 5 cần ôn cho Part 6</span>\n        <div class=\"pos-tag-group\" style=\"margin-top: 10px;\">\n          <span class=\"pos-tag\">1. Từ loại (Word Forms)</span>\n          <span class=\"pos-tag\">2. Dạng động từ (V-ing / To V)</span>\n          <span class=\"pos-tag\">3. Các thì (Tenses)</span>\n          <span class=\"pos-tag\">4. Câu bị động (Passive)</span>\n          <span class=\"pos-tag\">5. Giới từ (Prepositions)</span>\n          <span class=\"pos-tag\">6. Liên từ (Conjunctions)</span>\n          <span class=\"pos-tag\">7. Đại từ & Từ hạn định</span>\n          <span class=\"pos-tag\">8. Mệnh đề quan hệ & Điều kiện</span>\n        </div>\n      </div>\n\n      <div class=\"slide-callout callout-green\" style=\"margin-top: 16px;\">\n        <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-bolt\"></i> Quy trình 3 bước làm Part 6 chuẩn phòng thi</span>\n        <div style=\"margin-top: 8px; line-height: 1.85;\">\n          <strong>Bước 1 (5 giây):</strong> Đọc tiêu đề / dòng <code>To – From – Subject</code> để biết ngay loại văn bản & chủ đề chính.<br>\n          <strong>Bước 2 (Câu dễ làm trước):</strong> Xử lý nhanh 3 câu điền từ (Từ loại, Ngữ pháp, Thì, Từ vựng/Từ nối) của đoạn trước.<br>\n          <strong>Bước 3 (Chốt câu điền cả câu):</strong> Khi đã hiểu sơ ý cả đoạn từ Bước 2, đọc kỹ <strong>câu liền trước & liền sau</strong> chỗ trống, bắt đại từ (<code>it, they, this, these</code>) và mạch logic để chọn đáp án đúng trong 20–30 giây.\n        </div>\n      </div>\n\n      <div style=\"margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;\">\n        <button class=\"btn btn-primary\" onclick=\"document.querySelector('.part6-topic-item[data-p6-topic=&quot;1&quot;]').click()\"><i class=\"fa-solid fa-book-open\"></i> HỌC CHUYÊN ĐỀ 01</button>\n        <button class=\"btn btn-secondary\" onclick=\"document.querySelector('.part6-test-item[data-p6-test=&quot;1&quot;]').click()\"><i class=\"fa-solid fa-file-signature\"></i> LÀM ĐỀ MẪU ETS 2024 – TEST 01</button>\n      </div>\n    "
+    "html": "\n      <div class=\"slide-callout\">\n        <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-circle-info\"></i> Cấu trúc chuẩn IIG Việt Nam / ETS (Format hiện hành)</span>\n        <div style=\"margin-top: 8px; font-size: 1.05rem; line-height: 1.8;\">\n          <strong>Part 6 (Text Completion – Hoàn thành đoạn văn)</strong> gồm <strong>16 câu hỏi</strong> (từ câu <strong>131 đến 146</strong>), chia thành <strong>4 đoạn văn ngắn</strong> (mỗi đoạn có 4 chỗ trống). Đây là cầu nối giữa câu đơn (Part 5) và bài đọc dài (Part 7): ngoài ngữ pháp – từ vựng, thí sinh phải bám <strong>ngữ cảnh xuyên câu</strong> và xử lý <strong>4 câu điền nguyên câu hoàn chỉnh</strong>.\n        </div>\n      </div>\n\n      <div class=\"welcome-stats\" style=\"margin: 22px 0;\">\n        <div class=\"stat-card\"><div class=\"stat-value\">16</div><div class=\"stat-label\">Câu hỏi (131–146)</div></div>\n        <div class=\"stat-card\"><div class=\"stat-value\">4 × 4</div><div class=\"stat-label\">4 đoạn × 4 chỗ trống</div></div>\n        <div class=\"stat-card\"><div class=\"stat-value\">7–8'</div><div class=\"stat-label\">Thời gian mục tiêu</div></div>\n      </div>\n\n      <div class=\"slide-callout callout-purple\" style=\"margin-top: 16px;\">\n        <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-layer-group\"></i> 4 Dạng câu hỏi cốt lõi trong 16 câu Part 6</span>\n        <div class=\"verb-pattern-grid\" style=\"margin-top: 12px;\">\n          <div class=\"verb-pattern-item\">\n            <div class=\"verb-phrase\"><span class=\"hl-core\">1. Ngữ pháp & Từ loại (~4–5 câu)</span></div>\n            <div class=\"verb-meaning\">Xử lý nhanh 10–15s giống Part 5</div>\n          </div>\n          <div class=\"verb-pattern-item theme-purple\">\n            <div class=\"verb-phrase\"><span class=\"hl-core-purple\">2. Thì & Mốc thời gian chéo (~2–3 câu)</span></div>\n            <div class=\"verb-meaning\">Soi mốc thời gian ở câu trước / sau</div>\n          </div>\n          <div class=\"verb-pattern-item theme-orange\">\n            <div class=\"verb-phrase\"><span class=\"hl-vocab\">3. Từ vựng, Collocations & Từ nối (~5–6 câu)</span></div>\n            <div class=\"verb-meaning\">Dựa ngữ cảnh, sắc thái & logic đoạn</div>\n          </div>\n          <div class=\"verb-pattern-item theme-pink\">\n            <div class=\"verb-phrase\"><span class=\"hl-core-pink\">4. Điền câu hoàn chỉnh (Đúng 4 câu)</span></div>\n            <div class=\"verb-meaning\">1 câu/đoạn • Bắt mạch liên kết câu</div>\n          </div>\n        </div>\n      </div>\n\n      <div class=\"slide-callout callout-gold\" style=\"margin-top: 16px;\">\n        <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-file-lines\"></i> 7 Dạng văn bản công sở hay gặp nhất</span>\n        <div class=\"pos-tag-group\" style=\"margin-top: 10px;\">\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-envelope-open-text\"></i> Letters (Thư tín)</span>\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-at\"></i> E-mails (Thư điện tử)</span>\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-note-sticky\"></i> Memos (Thông báo nội bộ)</span>\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-bullhorn\"></i> Notices / Announcements</span>\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-rectangle-ad\"></i> Ads (Quảng cáo)</span>\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-list-check\"></i> Instructions (Hướng dẫn)</span>\n          <span class=\"pos-tag\"><i class=\"fa-solid fa-newspaper\"></i> Articles (Bài báo)</span>\n        </div>\n      </div>\n\n      <div class=\"slide-callout callout-green\" style=\"margin-top: 16px;\">\n        <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-bolt\"></i> Quy trình 3 bước làm Part 6 chuẩn phòng thi</span>\n        <div style=\"margin-top: 8px; line-height: 1.85;\">\n          <strong>Bước 1 (5 giây):</strong> Đọc tiêu đề / dòng <code>To – From – Subject</code> để biết ngay loại văn bản & chủ đề chính.<br>\n          <strong>Bước 2 (Câu dễ làm trước):</strong> Xử lý nhanh 3 câu điền từ (Từ loại, Ngữ pháp, Thì, Từ vựng/Từ nối) của đoạn trước.<br>\n          <strong>Bước 3 (Chốt câu điền cả câu):</strong> Khi đã hiểu sơ ý cả đoạn từ Bước 2, đọc kỹ <strong>câu liền trước & liền sau</strong> chỗ trống, bắt đại từ (<code>it, they, this, these</code>) và mạch logic để chọn đáp án đúng trong 20–30 giây.\n        </div>\n      </div>\n\n      <div style=\"margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;\">\n        <button class=\"btn btn-primary\" onclick=\"document.querySelector('.part6-topic-item[data-p6-topic=&quot;1&quot;]').click()\"><i class=\"fa-solid fa-book-open\"></i> HỌC CHUYÊN ĐỀ 01</button>\n        <button class=\"btn btn-secondary\" onclick=\"document.querySelector('.part6-test-item[data-p6-test=&quot;1&quot;]').click()\"><i class=\"fa-solid fa-file-signature\"></i> LÀM ĐỀ MẪU ETS 2024 – TEST 01</button>\n      </div>\n    "
   },
   "topics": [
     {
@@ -579,6 +579,197 @@ const toeicPart6Data = {
           },
           "answer": "B",
           "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Vị trí chỗ trống là <strong>câu kết của thư mời sự kiện</strong> → cần lời kêu gọi hành động (Call to Action: đăng ký giữ chỗ trước hạn) → chọn <strong>B</strong>."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "ĐẠI TỪ & TỪ THAM CHIẾU XUYÊN CÂU (PRONOUNS & REFERENCE)",
+      "slides": [
+        {
+          "slide_index": 1,
+          "title": "CHUYÊN ĐỀ 07: ĐẠI TỪ & TỪ THAM CHIẾU (CHƯA CÓ Ở PART 5)",
+          "is_html": true,
+          "html_content": "<div style=\"text-align: center; margin-top: 12px; padding: 20px 16px;\">\n        <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 16px;\">\n          <i class=\"fa-solid fa-people-arrows\"></i>\n        </div>\n        <h2 class=\"hl-cyan\" style=\"font-size: 2rem; font-family: var(--font-heading); margin-bottom: 12px;\">ĐẠI TỪ & TỪ THAM CHIẾU</h2>\n        <p style=\"font-size: 1.08rem; color: var(--text-secondary); max-width: 650px; margin: 0 auto 20px auto; line-height: 1.75; text-align: center !important;\">\n          Trong đề thi <strong>ETS 2024 Part 6</strong>, câu hỏi Đại từ xuất hiện xuyên suốt để kiểm tra khả năng <strong>quy chiếu về danh từ ở câu liền trước</strong> (số ít / số nhiều, người / vật) và phân biệt 5 dạng đại từ trong câu.\n        </p>\n        <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n          <span class=\"pos-tag\">5 Dạng Đại từ cơ bản</span>\n          <span class=\"pos-tag tag-gold\">Đại từ sở hữu vs Tính từ sở hữu</span>\n          <span class=\"pos-tag\">Từ tham chiếu (this / those / one / ones)</span>\n        </div>\n      </div>"
+        },
+        {
+          "slide_index": 2,
+          "title": "I. BẢNG 5 DẠNG ĐẠI TỪ & VỊ TRÍ VÀNG TRONG CÂU",
+          "is_html": true,
+          "html_content": "<div class=\"suffix-header-badge\"><i class=\"fa-solid fa-table\" style=\"margin-right: 6px;\"></i> Phân biệt nhanh 5 chức năng của Đại từ</div>\n      <div class=\"verb-pattern-grid\">\n        <div class=\"verb-pattern-item\">\n          <div class=\"verb-phrase\"><span class=\"hl-core\">1. Đại từ Chủ ngữ (S)</span></div>\n          <div class=\"verb-meaning\"><code>I / you / he / she / it / we / they</code> + V</div>\n        </div>\n        <div class=\"verb-pattern-item\">\n          <div class=\"verb-phrase\"><span class=\"hl-core\">2. Đại từ Tân ngữ (O)</span></div>\n          <div class=\"verb-meaning\">Sau V / Giới từ: <code>me / him / her / it / us / them</code></div>\n        </div>\n        <div class=\"verb-pattern-item theme-orange\">\n          <div class=\"verb-phrase\"><span class=\"hl-vocab\">3. Tính từ Sở hữu</span></div>\n          <div class=\"verb-meaning\"><code>my / your / his / her / its / our / their</code> + <strong>Danh từ</strong></div>\n        </div>\n        <div class=\"verb-pattern-item theme-orange\">\n          <div class=\"verb-phrase\"><span class=\"hl-vocab\">4. Đại từ Sở hữu</span></div>\n          <div class=\"verb-meaning\">Đứng 1 mình (không + N): <code>mine / yours / his / hers / ours / theirs</code></div>\n        </div>\n        <div class=\"verb-pattern-item theme-purple\">\n          <div class=\"verb-phrase\"><span class=\"hl-core-purple\">5. Đại từ Phản thân</span></div>\n          <div class=\"verb-meaning\"><code>myself / himself / itself / themselves</code> (tự làm / nhấn mạnh)</div>\n        </div>\n      </div>\n      <div class=\"slide-callout callout-gold\" style=\"margin-top: 14px;\">\n        <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-bolt\"></i> Bẫy hay gặp nhất trong Part 6</span>\n        <div style=\"margin-top: 6px; line-height: 1.75;\">\n          • <code>their</code> (Tính từ sở hữu) <strong>bắt buộc có danh từ phía sau</strong> (<em>their proposal</em>).<br>\n          • <code>theirs / ours</code> (Đại từ sở hữu) <strong>đứng độc lập = Tính từ sở hữu + Danh từ đã nhắc trước đó</strong> (<em>similar to <strong>ours</strong></em> = <em>our company / our design</em>).<br>\n          • <code>by + Đại từ phản thân</code> = tự mình làm (<em>by himself / by themselves</em>).\n        </div>\n      </div>"
+        },
+        {
+          "slide_index": 3,
+          "title": "II. TỪ THAM CHIẾU XUYÊN CÂU (REFERENCE WORDS)",
+          "is_html": true,
+          "html_content": "<div class=\"suffix-grid\">\n        <div class=\"suffix-card\">\n          <div class=\"suffix-word-row\"><span class=\"suffix-word\">It / They / Them</span><span class=\"suffix-ipa\">Quy chiếu số ít / nhiều</span></div>\n          <div class=\"suffix-meaning\">Luôn dò ngược về câu trước xem danh từ gốc là <strong>số ít</strong> (<code>library card → It</code>) hay <strong>số nhiều</strong> (<code>rain gardens → They</code>).</div>\n        </div>\n        <div class=\"suffix-card card-gold\">\n          <div class=\"suffix-word-row\"><span class=\"suffix-word\">This / That / These / Those</span><span class=\"suffix-ipa\">Chỉ định</span></div>\n          <div class=\"suffix-meaning\"><code>This/That</code> (+ N số ít hoặc cả ý câu trước); <code>These/Those</code> (+ N số nhiều). Đặc biệt: <code>Those who + V</code> = <em>Những người mà...</em></div>\n        </div>\n        <div class=\"suffix-card card-green\">\n          <div class=\"suffix-word-row\"><span class=\"suffix-word\">One / Ones</span><span class=\"suffix-ipa\">Thay danh từ đếm được</span></div>\n          <div class=\"suffix-meaning\">Thay cho danh từ đếm được đã nhắc trước để tránh lặp: <code>a new one</code> (số ít), <code>the old ones</code> (số nhiều).</div>\n        </div>\n        <div class=\"suffix-card\">\n          <div class=\"suffix-word-row\"><span class=\"suffix-word\">Such (+ a/an) + N</span><span class=\"suffix-ipa\">Tóm ý câu trước</span></div>\n          <div class=\"suffix-meaning\">Nghĩa là <em>như vậy / như thế</em>: <code>such changes</code>, <code>such an event</code> — luôn ám chỉ sự việc vừa nêu ở câu liền trước.</div>\n        </div>\n      </div>"
+        },
+        {
+          "slide_index": 4,
+          "title": "VÍ DỤ THỰC HÀNH (TRÍCH ETS 2024 – TEST 01, CÂU 134)",
+          "is_example": true,
+          "is_multi": false,
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 14px 18px;\">\n        <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-people-arrows\"></i> Quy chiếu đại từ chủ ngữ về danh từ số nhiều câu trước</span>\n      </div>\n      <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n        <div style=\"font-size: 1.15rem; font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n          Best of all, <span class=\"hl-cyan\">rain gardens</span> are always beneficial to the local environment. Among other things, <span class=\"blank-space\">_ _ _ _</span> improve drainage and protect rivers and streams.\n        </div>\n      </div>",
+          "options": {
+            "A": "we",
+            "B": "they",
+            "C": "both",
+            "D": "yours"
+          },
+          "correct_answer": "B",
+          "explanation_html": "• Chỗ trống là chủ ngữ cho động từ số nhiều <code>improve</code>.<br>• Đối tượng đang được nói đến ở câu trước là <code>rain gardens</code> (những khu vườn mưa – danh từ số nhiều) ➔ dùng đại từ chủ ngữ ngôi thứ 3 số nhiều <strong class=\"hl-green\">B. they</strong>."
+        },
+        {
+          "slide_index": 5,
+          "title": "VÍ DỤ THỰC HÀNH 02: ĐẠI TỪ SỞ HỮU ĐỨNG ĐỘC LẬP",
+          "is_example": true,
+          "is_multi": false,
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 14px 18px;\">\n        <span class=\"slide-badge-purple\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-scale-balanced\"></i> So sánh giữa 2 đối tượng — tránh lặp danh từ</span>\n      </div>\n      <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n        <div style=\"font-size: 1.15rem; font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n          Our competitor's warranty covers parts for only one year, whereas <span class=\"blank-space\">_ _ _ _</span> provides full coverage for three years.\n        </div>\n      </div>",
+          "options": {
+            "A": "we",
+            "B": "our",
+            "C": "ours",
+            "D": "ourselves"
+          },
+          "correct_answer": "C",
+          "explanation_html": "• Sau chỗ trống là động từ số ít <code>provides</code> (không có danh từ đi kèm) ➔ loại <code>our</code> (tính từ sở hữu cần + N) và <code>we</code> (đi với động từ số nhiều).<br>• Cần đại từ sở hữu <strong>ours</strong> (= <em>our warranty</em>: chế độ bảo hành của chúng tôi) ➔ chọn <strong class=\"hl-green\">C. ours</strong>."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Please be advised that your library card will expire next month. ______ must be renewed before the deadline to keep your privileges active.",
+          "options": {
+            "A": "They",
+            "B": "It",
+            "C": "Our",
+            "D": "Itself"
+          },
+          "answer": "B",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. It</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Chỗ trống làm chủ ngữ thay thế cho danh từ số ít <code>your library card</code> ở câu liền trước → chọn <strong class=\"hl-vocab\">It</strong>.<br>• Loại A (số nhiều), C (tính từ sở hữu cần danh từ), D (đại từ phản thân không làm chủ ngữ)."
+        },
+        {
+          "question": "______ who wish to attend the afternoon workshop should sign up at the reception desk by noon.",
+          "options": {
+            "A": "Those",
+            "B": "That",
+            "C": "They",
+            "D": "Them"
+          },
+          "answer": "A",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. Those</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cấu trúc kinh điển của ETS: <code>Those who + V (số nhiều)</code> = <em>Những người mà...</em> → chọn <strong class=\"hl-vocab\">Those</strong>.<br>• Không dùng <code>They who</code> hay <code>Them who</code> trong tiếng Anh chuẩn."
+        },
+        {
+          "question": "The marketing team designed the entire promotional website by ______ without hiring an external agency.",
+          "options": {
+            "A": "them",
+            "B": "their",
+            "C": "theirs",
+            "D": "themselves"
+          },
+          "answer": "D",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. themselves</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cấu trúc <code>by + đại từ phản thân</code> mang nghĩa <em>tự mình làm</em> (không cần ai giúp) → chủ ngữ <code>the marketing team</code> (nhóm nhân viên) dùng <strong class=\"hl-vocab\">themselves</strong>."
+        },
+        {
+          "question": "If the printer on the second floor is out of service, staff members may use the ______ located in the east wing.",
+          "options": {
+            "A": "ones",
+            "B": "it",
+            "C": "one",
+            "D": "them"
+          },
+          "answer": "C",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. one</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Thay thế cho danh từ đếm được số ít <code>the printer</code> đã nhắc ở vế trước sau mạo từ <code>the</code> → chọn <strong class=\"hl-vocab\">one</strong> (chiếc máy in ở khu cánh đông). Loại A vì số nhiều."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "CÂU ĐIỀU KIỆN, ĐẢO NGỮ & THỨC GIẢ ĐỊNH (CONDITIONALS & SUBJUNCTIVE)",
+      "slides": [
+        {
+          "slide_index": 1,
+          "title": "CHUYÊN ĐỀ 08: ĐIỀU KIỆN, ĐẢO NGỮ & GIẢ ĐỊNH (CHƯA CÓ Ở PART 5)",
+          "is_html": true,
+          "html_content": "<div style=\"text-align: center; margin-top: 12px; padding: 20px 16px;\">\n        <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 16px;\">\n          <i class=\"fa-solid fa-code-branch\"></i>\n        </div>\n        <h2 class=\"hl-cyan\" style=\"font-size: 2rem; font-family: var(--font-heading); margin-bottom: 12px;\">ĐIỀU KIỆN • ĐẢO NGỮ • GIẢ ĐỊNH</h2>\n        <p style=\"font-size: 1.08rem; color: var(--text-secondary); max-width: 650px; margin: 0 auto 20px auto; line-height: 1.75; text-align: center !important;\">\n          Ba cấu trúc ngữ pháp trang trọng cực hay xuất hiện trong <strong>Email, Thông báo & Thư thương mại Part 6</strong> nhưng chưa được học ở Part 5 — nắm chắc công thức giúp ăn trọn điểm trong 5 giây!\n        </p>\n        <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n          <span class=\"pos-tag\">3 Loại Câu Điều Kiện</span>\n          <span class=\"pos-tag tag-gold\">Đảo ngữ Should / Were / Had</span>\n          <span class=\"pos-tag\">Thức Giả Định (that + S + V0)</span>\n        </div>\n      </div>"
+        },
+        {
+          "slide_index": 2,
+          "title": "I. 3 LOẠI CÂU ĐIỀU KIỆN & TỪ NỐI ĐIỀU KIỆN",
+          "is_html": true,
+          "html_content": "<div class=\"slide-grid-3\">\n        <div class=\"tense-card\">\n          <div class=\"tense-header\"><span class=\"tense-name\">Loại 1 (Có thể xảy ra)</span></div>\n          <div class=\"tense-formula\">If + Hiện tại đơn, will/can/V0</div>\n          <div style=\"font-size: 0.93rem; line-height: 1.65; margin-top: 4px;\">\n            <em>If you have any questions, please contact us.</em>\n          </div>\n        </div>\n        <div class=\"tense-card tense-gold\">\n          <div class=\"tense-header\"><span class=\"tense-name\">Loại 2 (Trái hiện tại)</span></div>\n          <div class=\"tense-formula\">If + Quá khứ đơn (were), would + V0</div>\n          <div style=\"font-size: 0.93rem; line-height: 1.65; margin-top: 4px;\">\n            <em>If we had a larger budget, we would expand faster.</em>\n          </div>\n        </div>\n        <div class=\"tense-card tense-green\">\n          <div class=\"tense-header\"><span class=\"tense-name\">Loại 3 (Trái quá khứ)</span></div>\n          <div class=\"tense-formula\">If + had V3, would have V3</div>\n          <div style=\"font-size: 0.93rem; line-height: 1.65; margin-top: 4px;\">\n            <em>If they had ordered earlier, the items would have arrived.</em>\n          </div>\n        </div>\n      </div>\n      <div class=\"slide-callout\" style=\"margin-top: 14px;\">\n        <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-tags\"></i> Từ nối điều kiện hay thay thế cho IF trong Part 6</span>\n        <div class=\"pos-tag-group\" style=\"margin-top: 8px;\">\n          <span class=\"pos-tag\">Unless (= If... not: Trừ khi)</span>\n          <span class=\"pos-tag\">Provided (that) / As long as (Miễn là)</span>\n          <span class=\"pos-tag tag-gold\">In case (Phòng khi)</span>\n          <span class=\"pos-tag tag-gold\">Once (Một khi)</span>\n        </div>\n      </div>"
+        },
+        {
+          "slide_index": 3,
+          "title": "II. ĐẢO NGỮ CÂU ĐIỀU KIỆN (ĐẶC SẢN EMAIL TOEIC)",
+          "is_html": true,
+          "html_content": "<div class=\"slide-callout callout-gold\" style=\"margin-bottom: 14px;\">\n        <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-star\"></i> Bỏ \"IF\" – Đưa trợ động từ lên đầu câu cho trang trọng</span>\n        <div style=\"margin-top: 6px;\">Khi thấy đầu câu là chỗ trống theo sau bởi <code>S + V0</code> (chủ ngữ + động từ nguyên mẫu không chia), hãy nghĩ ngay tới <strong>Should</strong>!</div>\n      </div>\n      <div class=\"verb-pattern-grid\">\n        <div class=\"verb-pattern-item\">\n          <div class=\"verb-phrase\"><span class=\"hl-core\">Đảo ngữ Loại 1 (Ra thi nhiều nhất!)</span></div>\n          <div class=\"verb-meaning\"><code>Should + S + V0, ...</code></div>\n        </div>\n        <div class=\"verb-pattern-item theme-orange\">\n          <div class=\"verb-phrase\"><span class=\"hl-vocab\">Đảo ngữ Loại 2</span></div>\n          <div class=\"verb-meaning\"><code>Were + S + (to V0 / N / Adj), S + would V0</code></div>\n        </div>\n        <div class=\"verb-pattern-item theme-purple\">\n          <div class=\"verb-phrase\"><span class=\"hl-core-purple\">Đảo ngữ Loại 3</span></div>\n          <div class=\"verb-meaning\"><code>Had + S + V3/ed, S + would have V3/ed</code></div>\n        </div>\n      </div>\n      <div class=\"slide-callout\" style=\"margin-top: 14px;\">\n        <strong>Ví dụ kinh điển:</strong> <code>Should</code> you need further assistance, please do not hesitate to contact us. <em>(= If you need further assistance...)</em>\n      </div>"
+        },
+        {
+          "slide_index": 4,
+          "title": "III. THỨC GIẢ ĐỊNH (SUBJUNCTIVE MOOD – V0 KHÔNG CHIA)",
+          "is_html": true,
+          "html_content": "<div class=\"slide-callout\">\n        <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-gavel\"></i> Công thức Thức Giả Định trong văn bản chính thức</span>\n        <div style=\"margin-top: 8px; line-height: 1.8;\">\n          Sau các <strong>động từ / tính từ mang tính đề xuất, yêu cầu, bắt buộc</strong> + <code>that</code>, động từ phía sau <strong>LUÔN Ở DẠNG NGUYÊN MẪU KHÔNG CHIA (V0 / be + V3)</strong> bất kể chủ ngữ là <em>he / she / it</em> hay câu ở thì quá khứ!\n        </div>\n        <div style=\"margin-top: 10px;\"><span class=\"hl-box\">V / Adj (yêu cầu, đề xuất) + that + S + (should) + V0 / be V3</span></div>\n      </div>\n      <div class=\"slide-grid-2\" style=\"margin-top: 12px;\">\n        <div class=\"slide-callout\" style=\"margin: 0;\">\n          <span class=\"slide-badge-cyan\">Động từ hay gặp</span>\n          <div class=\"pos-tag-group\" style=\"margin-top: 8px;\">\n            <span class=\"pos-tag\">ask / request</span>\n            <span class=\"pos-tag\">recommend / suggest</span>\n            <span class=\"pos-tag\">require / demand</span>\n            <span class=\"pos-tag\">insist / propose</span>\n          </div>\n        </div>\n        <div class=\"slide-callout callout-gold\" style=\"margin: 0;\">\n          <span class=\"slide-badge-purple\">Tính từ hay gặp</span>\n          <div class=\"pos-tag-group\" style=\"margin-top: 8px;\">\n            <span class=\"pos-tag\">imperative / essential</span>\n            <span class=\"pos-tag\">vital / crucial</span>\n            <span class=\"pos-tag\">important / necessary</span>\n            <span class=\"pos-tag\">advisable</span>\n          </div>\n        </div>\n      </div>\n      <div style=\"margin-top: 12px; font-style: italic; color: var(--text-secondary);\">\n        <strong>Ví dụ (trích Collins tr. 139):</strong> It is <strong>imperative that</strong> he <strong>call</strong> me immediately. <em>(Không chia calls!)</em>\n      </div>"
+        },
+        {
+          "slide_index": 5,
+          "title": "VÍ DỤ THỰC HÀNH (TRÍCH ETS 2024 – TEST 01, CÂU 141)",
+          "is_example": true,
+          "is_multi": false,
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 14px 18px;\">\n        <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-code-branch\"></i> Nhận diện Đảo ngữ Câu điều kiện loại 1 trong Email thực tế</span>\n      </div>\n      <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n        <div style=\"font-size: 1.15rem; font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n          <span class=\"blank-space\">_ _ _ _</span> you decide to close your account, no action is necessary.\n        </div>\n      </div>",
+          "options": {
+            "A": "Also",
+            "B": "Should",
+            "C": "Because",
+            "D": "Although"
+          },
+          "correct_answer": "B",
+          "explanation_html": "• Cấu trúc đảo ngữ điều kiện loại 1: <code>Should + S + V0, mệnh đề chính</code> (= <em>If you decide to close your account...</em>).<br>• Loại A (trạng từ), C & D (sai nghĩa: không phải vì/mặc dù quyết định đóng tài khoản) ➔ chọn <strong class=\"hl-green\">B. Should</strong>."
+        }
+      ],
+      "questions": [
+        {
+          "question": "______ you require any modifications to your hotel reservation, please notify our front desk at least 24 hours in advance.",
+          "options": {
+            "A": "Should",
+            "B": "Had",
+            "C": "Were",
+            "D": "Unless"
+          },
+          "answer": "A",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. Should</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Phía sau là <code>you require</code> (S + V0) và mệnh đề chính là câu mệnh lệnh hiện tại (<code>please notify</code>) → đảo ngữ Câu điều kiện loại 1: <code>Should + S + V0</code> → chọn <strong class=\"hl-vocab\">Should</strong>.<br>• Loại B (cần + V3), C (cần + to V/N/Adj), D (trừ khi – ngược nghĩa)."
+        },
+        {
+          "question": "The safety committee strongly recommends that every technician ______ protective eyewear while operating the laser cutter.",
+          "options": {
+            "A": "wears",
+            "B": "wore",
+            "C": "wear",
+            "D": "wearing"
+          },
+          "answer": "C",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. wear</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cấu trúc Thức giả định (Subjunctive): <code>recommend + that + S + V0</code>.<br>• Dù chủ ngữ <code>every technician</code> là số ít, động từ vẫn giữ nguyên mẫu không chia <code>s/es</code> → chọn <strong class=\"hl-vocab\">wear</strong>."
+        },
+        {
+          "question": "______ the shipment arrived on schedule yesterday, the assembly line would not have experienced a four-hour delay.",
+          "options": {
+            "A": "Should",
+            "B": "Had",
+            "C": "Were",
+            "D": "If"
+          },
+          "answer": "B",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. Had</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Mệnh đề chính dùng <code>would not have experienced</code> (Điều kiện loại 3) và vế đầu có <code>the shipment arrived</code> (S + V3) → đảo ngữ Câu điều kiện loại 3: <code>Had + S + V3</code> → chọn <strong class=\"hl-vocab\">Had</strong>."
+        },
+        {
+          "question": "It is essential that the revised contract ______ by both parties prior to Friday afternoon.",
+          "options": {
+            "A": "is signed",
+            "B": "signed",
+            "C": "signs",
+            "D": "be signed"
+          },
+          "answer": "D",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. be signed</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cấu trúc Thức giả định ở thể bị động: <code>It is essential that + S + be + V3/ed</code>.<br>• Hợp đồng <em>được ký</em> bởi hai bên → chọn <strong class=\"hl-vocab\">be signed</strong> (không dùng <code>is signed</code>)."
         }
       ]
     }
