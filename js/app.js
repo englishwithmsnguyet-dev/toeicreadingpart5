@@ -1608,27 +1608,69 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 1000);
     }
 
-    // --- Name Entry Overlay Handling ---
+    // --- Name & Class Entry Overlay Handling ---
+    const ALLOWED_STUDENT_CLASSES = ['TOEIC2026'];
     const nameEntryOverlay = document.getElementById('nameEntryOverlay');
     const studentNameInput = document.getElementById('studentNameInput');
     const nameInputError = document.getElementById('nameInputError');
+    const studentClassInput = document.getElementById('studentClassInput');
+    const classInputError = document.getElementById('classInputError');
     const startLearningBtn = document.getElementById('startLearningBtn');
     const sidebarProfileBox = document.getElementById('sidebarProfileBox');
+    const sidebarStudentRole = document.getElementById('sidebarStudentRole');
     const sidebarStudentName = document.getElementById('sidebarStudentName');
     const profileAvatar = document.getElementById('profileAvatar');
     const changeNameBtn = document.getElementById('changeNameBtn');
 
+    function isTeacherAccountName(name) {
+        const norm = normalizeVietnameseName(name);
+        if (!norm) return false;
+        return norm === 'ptmn' ||
+            norm === 'gv' ||
+            norm === 'giao vien' ||
+            norm === 'teacher' ||
+            norm === 'co nguyet' ||
+            norm === 'miss nguyet' ||
+            norm === 'ms nguyet' ||
+            norm === 'nguyet pham' ||
+            norm === 'pham thi minh nguyet' ||
+            norm === 'pham minh nguyet' ||
+            norm === 'minh nguyet' ||
+            norm === 'missnguyet2026' ||
+            norm === 'ptmn2026' ||
+            norm === 'que anh' ||
+            norm.includes('ptmn');
+    }
+
+    function validateClassCode(name, rawClass) {
+        const cls = String(rawClass || '').replace(/\s+/g, '').trim().toUpperCase();
+        if (!cls) return { ok: false, classCode: '', isTeacher: false, error: 'Vui lòng nhập mã lớp học!' };
+        const isTeacher = isTeacherAccountName(name);
+        if (isTeacher && cls === 'GV') return { ok: true, classCode: 'GV', isTeacher: true, error: '' };
+        if (!isTeacher && ALLOWED_STUDENT_CLASSES.includes(cls)) return { ok: true, classCode: cls, isTeacher: false, error: '' };
+        return { ok: false, classCode: cls, isTeacher: false, error: 'Mã lớp không đúng! Vui lòng kiểm tra và nhập đúng mã lớp Miss Nguyệt đã cấp.' };
+    }
+
+    function updateSidebarProfile(name, classCode, isTeacher) {
+        sidebarProfileBox.style.display = 'flex';
+        sidebarStudentName.textContent = name;
+        if (sidebarStudentRole) {
+            sidebarStudentRole.textContent = isTeacher ? 'Giáo viên • GV' : `Học viên • ${classCode}`;
+        }
+        profileAvatar.textContent = name.trim().charAt(0).toUpperCase();
+    }
+
     function checkStudentName() {
         const name = localStorage.getItem('studentName');
-        if (!name) {
+        const cls = localStorage.getItem('studentClass');
+        const check = name ? validateClassCode(name, cls) : { ok: false };
+        if (!name || !check.ok) {
             nameEntryOverlay.style.display = 'flex';
             nameEntryOverlay.style.opacity = '1';
             sidebarProfileBox.style.display = 'none';
         } else {
             nameEntryOverlay.style.display = 'none';
-            sidebarProfileBox.style.display = 'flex';
-            sidebarStudentName.textContent = name;
-            profileAvatar.textContent = name.trim().charAt(0).toUpperCase();
+            updateSidebarProfile(name, check.classCode, check.isTeacher);
         }
     }
 
@@ -1640,35 +1682,79 @@ document.addEventListener('DOMContentLoaded', () => {
             setTimeout(() => {
                 studentNameInput.classList.remove('shake');
             }, 400);
-        } else {
-            localStorage.setItem('studentName', name);
-            updateLockStatusInSidebar();
-            if (window.FlowerGarden && typeof window.FlowerGarden.checkAccountChange === 'function') {
-                window.FlowerGarden.checkAccountChange();
-            }
-
-            nameInputError.style.display = 'none';
-            nameEntryOverlay.style.opacity = '0';
-            setTimeout(() => {
-                nameEntryOverlay.style.display = 'none';
-            }, 500);
-            
-            sidebarProfileBox.style.display = 'flex';
-            sidebarStudentName.textContent = name;
-            profileAvatar.textContent = name.charAt(0).toUpperCase();
+            studentNameInput.focus();
+            return;
         }
+        nameInputError.style.display = 'none';
+
+        const classCheck = validateClassCode(name, studentClassInput ? studentClassInput.value : '');
+        if (!classCheck.ok) {
+            if (classInputError) {
+                classInputError.textContent = classCheck.error;
+                classInputError.style.display = 'block';
+            }
+            if (studentClassInput) {
+                studentClassInput.classList.add('shake');
+                setTimeout(() => {
+                    studentClassInput.classList.remove('shake');
+                }, 400);
+                studentClassInput.focus();
+            }
+            return;
+        }
+
+        localStorage.setItem('studentName', name);
+        localStorage.setItem('studentClass', classCheck.classCode);
+        try {
+            sessionStorage.setItem('studentName', name);
+            sessionStorage.setItem('studentClass', classCheck.classCode);
+        } catch (_) {}
+        updateLockStatusInSidebar();
+        if (window.FlowerGarden && typeof window.FlowerGarden.checkAccountChange === 'function') {
+            window.FlowerGarden.checkAccountChange();
+        }
+
+        if (classInputError) classInputError.style.display = 'none';
+        nameEntryOverlay.style.opacity = '0';
+        setTimeout(() => {
+            nameEntryOverlay.style.display = 'none';
+        }, 500);
+
+        updateSidebarProfile(name, classCheck.classCode, classCheck.isTeacher);
     });
 
     studentNameInput.addEventListener('keydown', (e) => {
         if (e.key === 'Enter') {
-            startLearningBtn.click();
+            if (studentClassInput && !studentClassInput.value.trim()) {
+                studentClassInput.focus();
+            } else {
+                startLearningBtn.click();
+            }
         }
     });
 
+    studentNameInput.addEventListener('input', () => {
+        if (studentNameInput.value.trim()) nameInputError.style.display = 'none';
+    });
+
+    if (studentClassInput) {
+        studentClassInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                startLearningBtn.click();
+            }
+        });
+        studentClassInput.addEventListener('input', () => {
+            if (classInputError) classInputError.style.display = 'none';
+        });
+    }
+
     changeNameBtn.addEventListener('click', () => {
         const currentName = localStorage.getItem('studentName') || '';
+        const currentClass = localStorage.getItem('studentClass') || '';
         studentNameInput.value = currentName;
+        if (studentClassInput) studentClassInput.value = currentClass;
         nameInputError.style.display = 'none';
+        if (classInputError) classInputError.style.display = 'none';
         nameEntryOverlay.style.display = 'flex';
         setTimeout(() => {
             nameEntryOverlay.style.opacity = '1';
@@ -1745,8 +1831,13 @@ document.addEventListener('DOMContentLoaded', () => {
         pendingTestId = null;
     });
 
-    // Clear student name on reload to force re-entry (F5)
+    // Clear student name & class on reload to force re-entry (F5)
     localStorage.removeItem('studentName');
+    localStorage.removeItem('studentClass');
+    try {
+        sessionStorage.removeItem('studentName');
+        sessionStorage.removeItem('studentClass');
+    } catch (_) {}
 
     // Run name checking and sidebar locks on initialize
     checkStudentName();
