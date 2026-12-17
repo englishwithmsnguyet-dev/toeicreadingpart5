@@ -1843,72 +1843,81 @@ body.light-theme .prep-category-card:hover {
 /* Premium Verb Pattern Grid & Card Styling */
 .verb-pattern-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 12px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
     margin-top: 14px;
+}
+
+@media (max-width: 768px) {
+    .verb-pattern-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .verb-pattern-item {
     background: rgba(255, 255, 255, 0.03);
     border: 1px solid var(--border-color);
-    border-radius: 10px;
-    padding: 10px 14px;
+    border-radius: 12px;
+    padding: 14px 18px;
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    transition: all 0.25s ease-in-out;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 6px;
+    min-width: 0;
+    transition: all 0.22s ease;
     position: relative;
-    border-left: 3.5px solid var(--color-cyan);
+    border-left: 4px solid #5790AB;
 }
 
 .verb-pattern-item:hover {
     transform: translateY(-2px);
-    background: rgba(255, 255, 255, 0.06);
-    border-color: var(--color-cyan);
-    box-shadow: 0 4px 14px rgba(0, 242, 254, 0.12);
+    background: rgba(156, 205, 219, 0.08);
+    border-color: #9CCDDB;
+    box-shadow: 0 6px 16px rgba(7, 45, 68, 0.14);
 }
 
 body.light-theme .verb-pattern-item {
-    background: rgba(255, 255, 255, 0.9);
-    border-color: rgba(0, 0, 0, 0.08);
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    background: #ffffff;
+    border-color: #D0D7E1;
+    border-left-color: #064469;
+    box-shadow: 0 2px 8px rgba(7, 45, 68, 0.04);
 }
 
 body.light-theme .verb-pattern-item:hover {
     background: #ffffff;
-    border-color: var(--color-blue);
-    box-shadow: 0 6px 16px rgba(17, 85, 204, 0.1);
+    border-color: #5790AB;
+    box-shadow: 0 6px 18px rgba(7, 45, 68, 0.09);
 }
 
 .verb-pattern-item.theme-purple {
-    border-left-color: var(--color-purple);
+    border-left-color: #9CCDDB;
 }
 .verb-pattern-item.theme-purple:hover {
-    border-color: var(--color-purple);
-    box-shadow: 0 4px 14px rgba(168, 85, 247, 0.15);
+    border-color: #9CCDDB;
+    box-shadow: 0 6px 16px rgba(7, 45, 68, 0.14);
 }
 body.light-theme .verb-pattern-item.theme-purple {
-    border-left-color: #7030a0;
+    border-left-color: #072D44;
 }
 body.light-theme .verb-pattern-item.theme-purple:hover {
-    border-color: #7030a0;
-    box-shadow: 0 6px 16px rgba(112, 48, 160, 0.12);
+    border-color: #072D44;
+    box-shadow: 0 6px 18px rgba(7, 45, 68, 0.1);
 }
 
 .verb-pattern-item.theme-pink {
-    border-left-color: var(--color-pink);
+    border-left-color: #5790AB;
 }
 .verb-pattern-item.theme-pink:hover {
-    border-color: var(--color-pink);
-    box-shadow: 0 4px 14px rgba(236, 72, 153, 0.15);
+    border-color: #9CCDDB;
+    box-shadow: 0 6px 16px rgba(7, 45, 68, 0.14);
 }
 body.light-theme .verb-pattern-item.theme-pink {
-    border-left-color: #be185d;
+    border-left-color: #5790AB;
 }
 body.light-theme .verb-pattern-item.theme-pink:hover {
-    border-color: #be185d;
-    box-shadow: 0 6px 16px rgba(190, 24, 93, 0.12);
+    border-color: #064469;
+    box-shadow: 0 6px 18px rgba(7, 45, 68, 0.1);
 }
 
 .verb-pattern-item.theme-orange {
@@ -1916,7 +1925,7 @@ body.light-theme .verb-pattern-item.theme-pink:hover {
 }
 .verb-pattern-item.theme-orange:hover {
     border-color: var(--color-gold);
-    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.15);
+    box-shadow: 0 6px 16px rgba(245, 158, 11, 0.14);
 }
 body.light-theme .verb-pattern-item.theme-orange {
     border-left-color: #b45309;
@@ -1928,51 +1937,67 @@ body.light-theme .verb-pattern-item.theme-orange:hover {
 
 .verb-phrase {
     font-weight: 700;
-    font-size: 0.98rem;
+    font-size: 1.02rem;
+    line-height: 1.45;
     color: var(--text-primary);
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 6px;
 }
 
 .verb-phrase .hl-core {
-    color: var(--color-cyan);
+    color: #9CCDDB;
 }
 body.light-theme .verb-phrase .hl-core {
-    color: #1155cc;
+    color: #064469;
 }
 
 .verb-phrase .hl-core-purple {
-    color: #d946ef;
+    color: #9CCDDB;
 }
 body.light-theme .verb-phrase .hl-core-purple {
-    color: #7030a0;
+    color: #072D44;
 }
 
 .verb-phrase .hl-core-pink {
-    color: #ec4899;
+    color: #9CCDDB;
 }
 body.light-theme .verb-phrase .hl-core-pink {
-    color: #be185d;
+    color: #5790AB;
 }
 
 .verb-meaning {
     color: var(--text-secondary);
-    font-size: 0.92rem;
+    font-size: 0.94rem;
+    line-height: 1.55;
     font-style: italic;
-    text-align: right;
-    white-space: nowrap;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: break-word;
 }
 body.light-theme .verb-meaning {
-    color: #475569;
+    color: #3b596f;
 }
 
 /* Suffix & Word Family Vocabulary Grid */
 .suffix-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 10px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
     margin-top: 12px;
+}
+
+@media (max-width: 960px) {
+    .suffix-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .suffix-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .suffix-card {
@@ -2206,12 +2231,12 @@ body.light-theme .slide-callout {
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
 }
 .slide-callout.callout-purple {
-    border-left-color: #a855f7;
-    background: rgba(168, 85, 247, 0.04);
+    border-left-color: #5790AB;
+    background: rgba(87, 144, 171, 0.08);
 }
 body.light-theme .slide-callout.callout-purple {
-    border-left-color: #7030a0;
-    background: rgba(112, 48, 160, 0.04);
+    border-left-color: #072D44;
+    background: #f4f8fb;
 }
 .slide-callout.callout-gold {
     border-left-color: #f59e0b;
