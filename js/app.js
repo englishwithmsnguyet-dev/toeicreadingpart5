@@ -597,15 +597,18 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
             `;
 
-            // Update blank badges inside passage text with saved answers
+            // Update blank badges inside passage text (number + blank line, or filled answer)
             p.questions.forEach(q => {
                 const blankEl = partInfoContent.querySelector(`.p6-blank[data-q="${q.num}"]`);
                 if (!blankEl) return;
                 const saved = state.answers[q.num];
                 if (saved) {
                     const correctText = q.options[q.answer];
-                    blankEl.textContent = correctText.length > 28 ? `[${q.num}: ${q.answer}]` : `[${q.num}: ${correctText}]`;
+                    const fillText = correctText.length > 28 ? `Đáp án ${q.answer}` : correctText;
+                    blankEl.innerHTML = `<span class="p6-blank-num">${q.num}</span><span class="p6-blank-fill">${fillText}</span>`;
                     blankEl.classList.add(saved.isCorrect ? 'p6-blank-correct' : 'p6-blank-wrong');
+                } else {
+                    blankEl.innerHTML = `<span class="p6-blank-num">${q.num}</span><span class="p6-blank-dashes">_ _ _ _</span>`;
                 }
                 blankEl.addEventListener('click', () => {
                     const targetCard = document.getElementById(`p6-q-card-${q.num}`);
