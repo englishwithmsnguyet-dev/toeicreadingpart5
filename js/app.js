@@ -122,7 +122,8 @@ document.addEventListener('DOMContentLoaded', () => {
     });;
 
     // State Variables
-    let currentChapter = null; // null represents Home view, 0-7 represents chapters
+    let currentChapter = null; // null represents Home view, 0-12 represents Part 5 chapters
+    let activePart6Topic = null; // 0-5 represents Part 6 knowledge topics
     let currentTestIndex = null;
     let currentSlideIndex = 0;
     let currentQuestionIndex = 0;
@@ -326,8 +327,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // --- 2. Navigation Control ---
+    function getActiveChapterObj() {
+        if (activePart6Topic !== null && typeof toeicPart6Data !== 'undefined') {
+            return toeicPart6Data.topics[activePart6Topic];
+        }
+        return toeicReadingData[currentChapter];
+    }
+
     function showHomeView() {
         currentChapter = null;
+        activePart6Topic = null;
         currentTestIndex = null;
         welcomeView.classList.add('active');
         partInfoView.classList.remove('active');
@@ -373,49 +382,10 @@ document.addEventListener('DOMContentLoaded', () => {
                     <button class="btn btn-secondary" onclick="document.querySelector('.test-item[data-test-id=&quot;1&quot;]').click()"><i class="fa-solid fa-pen-to-square"></i> LÀM BÀI ÔN TẬP 01</button>
                 </div>`
         },
-        'part6-overview': {
+        'part6-overview': (typeof toeicPart6Data !== 'undefined' && toeicPart6Data.overview) ? toeicPart6Data.overview : {
             sub: 'PART 06 • TEXT COMPLETION',
             title: 'TỔNG QUAN PART 06',
-            html: `
-                <div class="slide-callout">
-                    <span class="slide-badge-cyan"><i class="fa-solid fa-circle-info"></i> Cấu trúc đề thi</span>
-                    <div style="margin-top: 8px; font-size: 1.06rem; line-height: 1.8;">
-                        <strong>Part 6 (Text Completion)</strong> gồm <strong>16 câu hỏi</strong> (câu 131 – 146) chia thành <strong>4 đoạn văn ngắn</strong> (email, thông báo, thư, bài báo...), mỗi đoạn có 4 chỗ trống — bao gồm cả câu hỏi <strong>điền nguyên một câu hoàn chỉnh</strong> vào đoạn văn.
-                    </div>
-                </div>
-                <div class="welcome-stats" style="margin: 24px 0;">
-                    <div class="stat-card"><div class="stat-value">16</div><div class="stat-label">Câu hỏi thi thật</div></div>
-                    <div class="stat-card"><div class="stat-value">4</div><div class="stat-label">Đoạn văn ngắn</div></div>
-                    <div class="stat-card"><div class="stat-value">8–10'</div><div class="stat-label">Thời gian mục tiêu</div></div>
-                </div>
-                <div class="slide-callout callout-gold">
-                    <span class="slide-badge-purple"><i class="fa-solid fa-bolt"></i> Các dạng câu hỏi chính</span>
-                    <div style="margin-top: 8px; line-height: 1.8;">
-                        • <strong>Từ loại & Ngữ pháp trong ngữ cảnh</strong> (đặc biệt là thì động từ & liên từ nối giữa các câu).<br>
-                        • <strong>Từ vựng theo ngữ cảnh đoạn văn</strong>.<br>
-                        • <strong>Điền câu hoàn chỉnh (Sentence Insertion):</strong> Đọc kỹ câu liền trước và liền sau chỗ trống để bắt mạch liên kết.
-                    </div>
-                </div>`
-        },
-        'part6-knowledge': {
-            sub: 'PART 06 • NỘI DUNG KIẾN THỨC',
-            title: 'KIẾN THỨC TRỌNG TÂM PART 06',
-            html: `
-                <div class="quiz-summary-card" style="padding: 36px 20px;">
-                    <div class="summary-icon" style="color: var(--color-cyan); filter: none; animation: none;"><i class="fa-solid fa-book-open-reader"></i></div>
-                    <h3 class="welcome-title" style="font-size: 1.9rem; margin-bottom: 14px;">Đang cập nhật nội dung Part 06</h3>
-                    <p class="summary-text" style="margin-bottom: 0;">Các bài giảng kiến thức trọng tâm và chiến thuật xử lý Part 06 đang được Miss Nguyệt biên soạn và sẽ sớm cập nhật tại đây.</p>
-                </div>`
-        },
-        'part6-practice': {
-            sub: 'PART 06 • LUYỆN TẬP',
-            title: 'LUYỆN TẬP PART 06',
-            html: `
-                <div class="quiz-summary-card" style="padding: 36px 20px;">
-                    <div class="summary-icon" style="color: var(--color-cyan); filter: none; animation: none;"><i class="fa-solid fa-pen-to-square"></i></div>
-                    <h3 class="welcome-title" style="font-size: 1.9rem; margin-bottom: 14px;">Đang cập nhật bài tập Part 06</h3>
-                    <p class="summary-text" style="margin-bottom: 0;">Hệ thống đoạn văn luyện tập tương tác Part 06 đang được Miss Nguyệt biên soạn và sẽ sớm cập nhật tại đây.</p>
-                </div>`
+            html: '<p>Đang tải nội dung tổng quan Part 06...</p>'
         },
         'part7-overview': {
             sub: 'PART 07 • READING COMPREHENSION',
@@ -467,6 +437,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const info = PART_SECTIONS[sectionKey];
         if (!info) return;
         currentChapter = null;
+        activePart6Topic = null;
         currentTestIndex = null;
 
         welcomeView.classList.remove('active');
@@ -488,6 +459,225 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="slide-body">${info.html}</div>
         `;
 
+        if (window.innerWidth <= 992) {
+            sidebar.classList.remove('open');
+        }
+    }
+
+    function showPart6TopicView(topicId) {
+        if (typeof toeicPart6Data === 'undefined') return;
+        const topicIdx = toeicPart6Data.topics.findIndex(t => t.id === topicId);
+        if (topicIdx === -1) return;
+
+        currentChapter = null;
+        activePart6Topic = topicIdx;
+        currentTestIndex = null;
+
+        welcomeView.classList.remove('active');
+        partInfoView.classList.remove('active');
+        chapterView.classList.add('active');
+
+        navHomeBtn.classList.remove('active');
+        submenuItems.forEach(item => {
+            item.classList.toggle('active', parseInt(item.getAttribute('data-p6-topic')) === topicId);
+        });
+
+        const topicData = toeicPart6Data.topics[topicIdx];
+        chapterSub.textContent = `PART 06 • NỘI DUNG KIẾN THỨC - Chuyên đề 0${topicId}`;
+        chapterTitle.textContent = topicData.title;
+
+        document.querySelector('.tab-switcher').style.display = 'flex';
+        tabHomeworkBtn.style.display = 'none';
+        switchTab('lesson');
+        currentSlideIndex = 0;
+        renderSlide();
+
+        if (window.innerWidth <= 992) {
+            sidebar.classList.remove('open');
+        }
+    }
+
+    function showPart6TestView(testId) {
+        if (typeof toeicPart6Data === 'undefined') return;
+        const testData = toeicPart6Data.tests.find(t => t.id === testId);
+        if (!testData) return;
+
+        currentChapter = null;
+        activePart6Topic = null;
+        currentTestIndex = null;
+
+        welcomeView.classList.remove('active');
+        chapterView.classList.remove('active');
+        partInfoView.classList.add('active');
+
+        navHomeBtn.classList.remove('active');
+        submenuItems.forEach(item => {
+            item.classList.toggle('active', parseInt(item.getAttribute('data-p6-test')) === testId);
+        });
+
+        const state = { passageIdx: 0, answers: {}, reported: false };
+        const totalQuestions = testData.passages.reduce((acc, p) => acc + p.questions.length, 0);
+
+        function renderPart6Passage() {
+            const p = testData.passages[state.passageIdx];
+            const answeredCount = Object.keys(state.answers).length;
+            const correctCount = Object.values(state.answers).filter(v => v.isCorrect).length;
+
+            const tabsHtml = testData.passages.map((ps, idx) => {
+                const doneInP = ps.questions.filter(q => state.answers[q.num]).length;
+                const badge = doneInP === ps.questions.length ? ' ✓' : '';
+                return `<button type="button" class="p6-passage-tab ${idx === state.passageIdx ? 'active' : ''}" data-pidx="${idx}">Đoạn ${idx + 1} (${ps.questions[0].num}–${ps.questions[ps.questions.length - 1].num})${badge}</button>`;
+            }).join('');
+
+            const questionsHtml = p.questions.map(q => {
+                const saved = state.answers[q.num];
+                const optsHtml = Object.entries(q.options).map(([letter, text]) => {
+                    let cls = '';
+                    if (saved) {
+                        if (letter === q.answer) cls = 'correct';
+                        else if (letter === saved.choice) cls = 'incorrect';
+                    }
+                    return `
+                        <button type="button" class="p6-opt-btn ${cls}" data-qnum="${q.num}" data-opt="${letter}" ${saved ? 'disabled' : ''}>
+                            <span class="p6-opt-letter">${letter}</span>
+                            <span>${text}</span>
+                        </button>`;
+                }).join('');
+
+                return `
+                    <div class="p6-q-card" id="p6-q-card-${q.num}">
+                        <div class="p6-q-header">
+                            <span class="p6-q-num">Câu ${q.num}</span>
+                            <span class="p6-q-type">${q.type}</span>
+                        </div>
+                        <div class="p6-options-grid">${optsHtml}</div>
+                        <div class="p6-q-explain ${saved ? 'visible' : ''}">${q.explanation}</div>
+                    </div>`;
+            }).join('');
+
+            partInfoContent.innerHTML = `
+                <div class="chapter-header">
+                    <div class="chapter-title-group">
+                        <span class="chapter-subtitle">PART 06 • LUYỆN TẬP CHUẨN ETS</span>
+                        <h2 class="chapter-title">${testData.title}</h2>
+                    </div>
+                    <div class="quiz-score-badge">Đúng: <strong>${correctCount}</strong> / ${answeredCount} (Tổng ${totalQuestions} câu)</div>
+                </div>
+
+                <div class="p6-passage-tabs">
+                    <div class="p6-tab-list">${tabsHtml}</div>
+                    <button type="button" class="btn btn-secondary" id="p6ResetBtn" style="padding: 8px 16px; font-size: 0.86rem;"><i class="fa-solid fa-rotate-right"></i> Làm lại đề</button>
+                </div>
+
+                <div class="p6-split-grid">
+                    <div class="p6-doc-card">
+                        <div class="p6-doc-meta">
+                            <span class="slide-badge-cyan" style="margin-bottom: 0;"><i class="fa-solid fa-file-lines"></i> ${p.docType}</span>
+                            <span style="font-size: 0.88rem; font-weight: 700; color: var(--text-muted);">${p.range}</span>
+                        </div>
+                        <div class="p6-doc-header">${p.header}</div>
+                        <div class="p6-doc-body" id="p6DocBody">${p.bodyHtml}</div>
+                        <details class="p6-translation-box">
+                            <summary><i class="fa-solid fa-language"></i> Xem dịch nghĩa toàn đoạn văn</summary>
+                            <div class="p6-translation-text">${p.translation}</div>
+                        </details>
+                    </div>
+
+                    <div class="p6-questions-col">${questionsHtml}</div>
+                </div>
+
+                <div class="p6-nav-footer">
+                    <button type="button" class="btn btn-secondary" id="p6PrevPassage" ${state.passageIdx === 0 ? 'disabled style="opacity:0.45;cursor:not-allowed;"' : ''}>
+                        <i class="fa-solid fa-arrow-left"></i> Đoạn trước
+                    </button>
+                    <span style="font-weight: 700; color: var(--text-secondary);">Đoạn ${state.passageIdx + 1} / ${testData.passages.length}</span>
+                    <button type="button" class="btn btn-primary" id="p6NextPassage" ${state.passageIdx === testData.passages.length - 1 ? 'disabled style="opacity:0.45;cursor:not-allowed;"' : ''}>
+                        Đoạn tiếp theo <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            `;
+
+            // Update blank badges inside passage text with saved answers
+            p.questions.forEach(q => {
+                const blankEl = partInfoContent.querySelector(`.p6-blank[data-q="${q.num}"]`);
+                if (!blankEl) return;
+                const saved = state.answers[q.num];
+                if (saved) {
+                    const correctText = q.options[q.answer];
+                    blankEl.textContent = correctText.length > 28 ? `[${q.num}: ${q.answer}]` : `[${q.num}: ${correctText}]`;
+                    blankEl.classList.add(saved.isCorrect ? 'p6-blank-correct' : 'p6-blank-wrong');
+                }
+                blankEl.addEventListener('click', () => {
+                    const targetCard = document.getElementById(`p6-q-card-${q.num}`);
+                    if (targetCard) targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                });
+            });
+
+            // Tab switching
+            partInfoContent.querySelectorAll('.p6-passage-tab').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    state.passageIdx = parseInt(btn.getAttribute('data-pidx'));
+                    renderPart6Passage();
+                });
+            });
+
+            document.getElementById('p6PrevPassage').addEventListener('click', () => {
+                if (state.passageIdx > 0) {
+                    state.passageIdx--;
+                    renderPart6Passage();
+                    partInfoView.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+
+            document.getElementById('p6NextPassage').addEventListener('click', () => {
+                if (state.passageIdx < testData.passages.length - 1) {
+                    state.passageIdx++;
+                    renderPart6Passage();
+                    partInfoView.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+
+            document.getElementById('p6ResetBtn').addEventListener('click', () => {
+                state.answers = {};
+                state.reported = false;
+                state.passageIdx = 0;
+                renderPart6Passage();
+            });
+
+            // Option selection
+            partInfoContent.querySelectorAll('.p6-opt-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const qNum = parseInt(btn.getAttribute('data-qnum'));
+                    if (state.answers[qNum]) return;
+                    const choice = btn.getAttribute('data-opt');
+                    const qObj = p.questions.find(item => item.num === qNum);
+                    const isCorrect = choice === qObj.answer;
+                    state.answers[qNum] = { choice, isCorrect };
+
+                    if (isCorrect) {
+                        playSound('correct');
+                        spawnConfetti(28);
+                    } else {
+                        playSound('incorrect');
+                    }
+
+                    renderPart6Passage();
+
+                    if (Object.keys(state.answers).length === totalQuestions && !state.reported) {
+                        state.reported = true;
+                        const finalScore = Object.values(state.answers).filter(v => v.isCorrect).length;
+                        if (typeof sendScoreToGoogleForm === 'function') {
+                            sendScoreToGoogleForm(`PART 06 - ${testData.title}`, 'Luyện đề Part 06', finalScore, totalQuestions);
+                        }
+                        if (finalScore / totalQuestions >= 0.75) {
+                            spawnConfetti(90, true);
+                        }
+                    }
+                });
+            });
+        }
+
+        renderPart6Passage();
         if (window.innerWidth <= 992) {
             sidebar.classList.remove('open');
         }
@@ -597,6 +787,7 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
         }
         currentChapter = null;
+        activePart6Topic = null;
         currentTestIndex = testId - 1; // 0-indexed
         
         welcomeView.classList.remove('active');
@@ -651,6 +842,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
         currentChapter = chapterId - 1; // 0-indexed
+        activePart6Topic = null;
         currentTestIndex = null;
         welcomeView.classList.remove('active');
         partInfoView.classList.remove('active');
@@ -673,6 +865,7 @@ document.addEventListener('DOMContentLoaded', () => {
         
         // Restore tab switcher and default to Lesson tab
         document.querySelector('.tab-switcher').style.display = 'flex';
+        tabHomeworkBtn.style.display = 'inline-flex';
         switchTab('lesson');
         currentSlideIndex = 0;
         renderSlide();
@@ -691,6 +884,16 @@ document.addEventListener('DOMContentLoaded', () => {
             const chId = parseInt(item.getAttribute('data-id'));
             if (!isNaN(chId)) {
                 showChapterView(chId);
+                return;
+            }
+            const p6Topic = parseInt(item.getAttribute('data-p6-topic'));
+            if (!isNaN(p6Topic)) {
+                showPart6TopicView(p6Topic);
+                return;
+            }
+            const p6Test = parseInt(item.getAttribute('data-p6-test'));
+            if (!isNaN(p6Test)) {
+                showPart6TestView(p6Test);
                 return;
             }
             const sectionKey = item.getAttribute('data-section');
@@ -847,7 +1050,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function renderSlide() {
-        const chapter = toeicReadingData[currentChapter];
+        const chapter = getActiveChapterObj();
         if (!chapter || !chapter.slides || chapter.slides.length === 0) {
             slideContentArea.innerHTML = '<p style="color: var(--text-secondary)">Chủ điểm này không có slide lý thuyết.</p>';
             return;
@@ -1037,7 +1240,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     nextSlideBtn.addEventListener('click', () => {
-        const chapter = toeicReadingData[currentChapter];
+        const chapter = getActiveChapterObj();
         if (currentSlideIndex < chapter.slides.length - 1) {
             currentSlideIndex++;
             renderSlide();
@@ -1051,7 +1254,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const test = toeicTestsData[currentTestIndex];
             db = test ? (test.questions || []) : [];
         } else {
-            const chapter = toeicReadingData[currentChapter];
+            const chapter = getActiveChapterObj();
             db = quizMode === 'homework' ? (chapter.homework || []) : (chapter.questions || []);
         }
         currentQuestionIndex = 0;
@@ -1092,7 +1295,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const test = toeicTestsData[currentTestIndex];
             db = test ? (test.questions || []) : [];
         } else {
-            const chapter = toeicReadingData[currentChapter];
+            const chapter = getActiveChapterObj();
             db = quizMode === 'homework' ? (chapter.homework || []) : (chapter.questions || []);
         }
         const question = db[currentQuestionIndex];
@@ -1137,7 +1340,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const test = toeicTestsData[currentTestIndex];
             db = test ? (test.questions || []) : [];
         } else {
-            const chapter = toeicReadingData[currentChapter];
+            const chapter = getActiveChapterObj();
             db = quizMode === 'homework' ? (chapter.homework || []) : (chapter.questions || []);
         }
         const question = db[currentQuestionIndex];
@@ -1194,7 +1397,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const test = toeicTestsData[currentTestIndex];
             db = test ? (test.questions || []) : [];
         } else {
-            const chapter = toeicReadingData[currentChapter];
+            const chapter = getActiveChapterObj();
             db = quizMode === 'homework' ? (chapter.homework || []) : (chapter.questions || []);
         }
         if (currentQuestionIndex < db.length - 1) {
@@ -1213,7 +1416,7 @@ document.addEventListener('DOMContentLoaded', () => {
             db = test ? (test.questions || []) : [];
             titleLabel = test ? test.title : "ETS 2026 Test";
         } else {
-            const chapter = toeicReadingData[currentChapter];
+            const chapter = getActiveChapterObj();
             db = quizMode === 'homework' ? (chapter.homework || []) : (chapter.questions || []);
             titleLabel = chapter ? chapter.title : "Chủ điểm";
         }

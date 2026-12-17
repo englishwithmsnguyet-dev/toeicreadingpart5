@@ -9,8 +9,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Custom Style Sheet -->
-    <link rel="stylesheet" href="css/style.css?v=20">
-    <link rel="stylesheet" href="flower_garden.css?v=20">
+    <link rel="stylesheet" href="css/style.css?v=21">
+    <link rel="stylesheet" href="flower_garden.css?v=21">
 </head>
 <body>
 
@@ -134,11 +134,26 @@
                         <div class="submenu-item part-section-item" data-section="part6-overview">
                             <i class="fa-solid fa-compass"></i> TỔNG QUAN
                         </div>
-                        <div class="submenu-item part-section-item" data-section="part6-knowledge">
-                            <i class="fa-solid fa-book-open"></i> NỘI DUNG KIẾN THỨC
+
+                        <button type="button" class="part-subgroup-header open" aria-expanded="true">
+                            <span><i class="fa-solid fa-book-open"></i> NỘI DUNG KIẾN THỨC</span>
+                            <i class="fa-solid fa-chevron-down subgroup-chevron"></i>
+                        </button>
+                        <div class="sidebar-submenu part-subgroup-body" id="part6TopicsSubmenu">
+                            <div class="submenu-item part6-topic-item" data-p6-topic="1">1. 7 Dạng Văn Bản & Skimming</div>
+                            <div class="submenu-item part6-topic-item" data-p6-topic="2">2. Chia Thì & Thời Gian Xuyên Câu</div>
+                            <div class="submenu-item part6-topic-item" data-p6-topic="3">3. Từ Nối Chuyển Ý (Transitions)</div>
+                            <div class="submenu-item part6-topic-item" data-p6-topic="4">4. Phrasal Verbs & Collocations</div>
+                            <div class="submenu-item part6-topic-item" data-p6-topic="5">5. Ngữ Cảnh & Sắc Thái Nghĩa</div>
+                            <div class="submenu-item part6-topic-item" data-p6-topic="6">6. Điền Câu Hoàn Chỉnh (Insertion)</div>
                         </div>
-                        <div class="submenu-item part-section-item" data-section="part6-practice">
-                            <i class="fa-solid fa-pen-to-square"></i> LUYỆN TẬP
+
+                        <button type="button" class="part-subgroup-header open" aria-expanded="true">
+                            <span><i class="fa-solid fa-pen-to-square"></i> LUYỆN TẬP</span>
+                            <i class="fa-solid fa-chevron-down subgroup-chevron"></i>
+                        </button>
+                        <div class="sidebar-submenu part-subgroup-body" id="part6TestsSubmenu">
+                            <div class="submenu-item part6-test-item" data-p6-test="1"><i class="fa-solid fa-file-signature"></i> ETS 2024 – TEST 01</div>
                         </div>
                     </div>
                 </div>
@@ -516,14 +531,15 @@
     </div>
 
     <!-- Data JS file -->
-    <script src="js/data.js?v=20"></script>
-    <script src="js/tests_data.js?v=20"></script>
+    <script src="js/data.js?v=21"></script>
+    <script src="js/tests_data.js?v=21"></script>
+    <script src="js/part6_data.js?v=21"></script>
     
     <!-- Application Logic JS -->
-    <script src="js/app.js?v=20"></script>
+    <script src="js/app.js?v=21"></script>
     <!-- Flower Garden for TOEIC -->
     <script src="flower_definitions.js"></script>
-    <script src="flower_garden.js?v=20"></script>
+    <script src="flower_garden.js?v=21"></script>
     <script src="vstep_access_tracker.js?v=20261214_exp1" data-site-id="toeicreadingpart5" data-site-name="TOEIC READING PART 5"></script>
 </body>
 </html>
