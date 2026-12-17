@@ -2780,4 +2780,62 @@ body.light-theme .p6-q-explain {
     gap: 12px;
 }
 
+/* ==========================================
+   UNIFIED TYPOGRAPHY SCALE (5 CONSISTENT TIERS)
+   ========================================== */
+:root {
+    --fs-title: 1.75rem;
+    --fs-heading: 1.4rem;
+    --fs-lead: 1.12rem;
+    --fs-body: 1rem;
+    --fs-sub: 0.92rem;
+    --fs-badge: 0.84rem;
+}
+
+.chapter-title { font-size: var(--fs-title); }
+.chapter-subtitle { font-size: var(--fs-badge); }
+.slide-header { font-size: var(--fs-heading); }
+
+.question-text,
+.example-question-text { font-size: var(--fs-lead) !important; }
+
+.slide-body,
+.slide-body p,
+.slide-body li,
+.slide-callout,
+.p6-doc-body,
+.option-item,
+.p6-opt-btn,
+.verb-phrase,
+.suffix-word,
+.tense-name,
+.tense-formula,
+.p6-q-num { font-size: var(--fs-body); }
+
+.verb-meaning,
+.suffix-meaning,
+.explanation-text,
+.p6-q-explain,
+.p6-translation-text,
+.p6-doc-header,
+.p6-passage-tab,
+.pos-tag,
+.submenu-item,
+.part-section-item,
+.tab-btn { font-size: var(--fs-sub); }
+
+.slide-badge-cyan,
+.slide-badge-purple,
+.slide-badge-pink,
+.suffix-header-badge,
+.suffix-ipa,
+.p6-q-type,
+.stat-label,
+.part-subgroup-header { font-size: var(--fs-badge); }
+
+.slide-body code,
+.explanation-text code,
+.example-question-text code,
+.p6-q-explain code { font-size: 0.94em; }
+
 
