@@ -369,19 +369,11 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function getMaxDefaultUnlockedChapter() {
-        const currentStudent = localStorage.getItem('studentName') || '';
-        if (isThuTrangStudent(currentStudent)) {
-            return 13;
-        }
         return 13;
     }
 
     function getMaxDefaultUnlockedTest() {
-        const currentStudent = localStorage.getItem('studentName') || '';
-        if (isCatyOrNhiStudent(currentStudent)) {
-            return 9;
-        }
-        return 0;
+        return 9;
     }
 
     function updateLockStatusInSidebar() {
@@ -1259,14 +1251,6 @@ document.addEventListener('DOMContentLoaded', () => {
             }, 400);
         } else {
             localStorage.setItem('studentName', name);
-            if (isThuTrangStudent(name)) {
-                for (let t = 1; t <= 9; t++) {
-                    localStorage.removeItem(`test_${t}_unlocked`);
-                }
-                if (currentTestIndex !== null) {
-                    showHomeView();
-                }
-            }
             updateLockStatusInSidebar();
             if (window.FlowerGarden && typeof window.FlowerGarden.checkAccountChange === 'function') {
                 window.FlowerGarden.checkAccountChange();
