@@ -518,7 +518,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const state = { passageIdx: 0, answers: {}, reported: false };
         const totalQuestions = testData.passages.reduce((acc, p) => acc + p.questions.length, 0);
 
-        function renderPart6Passage() {
+        function renderPart6Passage(preserveScroll = false) {
+            const prevQScroll = preserveScroll ? (partInfoContent.querySelector('.p6-questions-col')?.scrollTop || 0) : 0;
+            const prevDocScroll = preserveScroll ? (partInfoContent.querySelector('.p6-doc-card')?.scrollTop || 0) : 0;
             const p = testData.passages[state.passageIdx];
             const answeredCount = Object.keys(state.answers).length;
             const correctCount = Object.values(state.answers).filter(v => v.isCorrect).length;
@@ -612,9 +614,20 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
                 blankEl.addEventListener('click', () => {
                     const targetCard = document.getElementById(`p6-q-card-${q.num}`);
-                    if (targetCard) targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    const qCol = partInfoContent.querySelector('.p6-questions-col');
+                    if (targetCard && qCol) {
+                        const top = targetCard.getBoundingClientRect().top - qCol.getBoundingClientRect().top + qCol.scrollTop - 8;
+                        qCol.scrollTo({ top, behavior: 'smooth' });
+                    }
                 });
             });
+
+            if (preserveScroll) {
+                const newQCol = partInfoContent.querySelector('.p6-questions-col');
+                const newDocCard = partInfoContent.querySelector('.p6-doc-card');
+                if (newQCol) newQCol.scrollTop = prevQScroll;
+                if (newDocCard) newDocCard.scrollTop = prevDocScroll;
+            }
 
             // Tab switching
             partInfoContent.querySelectorAll('.p6-passage-tab').forEach(btn => {
@@ -628,7 +641,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (state.passageIdx > 0) {
                     state.passageIdx--;
                     renderPart6Passage();
-                    partInfoView.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 }
             });
 
@@ -636,7 +648,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (state.passageIdx < testData.passages.length - 1) {
                     state.passageIdx++;
                     renderPart6Passage();
-                    partInfoView.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 }
             });
 
@@ -664,7 +675,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         playSound('incorrect');
                     }
 
-                    renderPart6Passage();
+                    renderPart6Passage(true);
 
                     if (Object.keys(state.answers).length === totalQuestions && !state.reported) {
                         state.reported = true;

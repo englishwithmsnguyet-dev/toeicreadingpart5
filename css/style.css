@@ -2422,14 +2422,11 @@ body.light-theme .p6-passage-tab {
 .p6-split-grid {
     display: grid;
     grid-template-columns: 1.05fr 1fr;
-    gap: 24px;
-    align-items: start;
-}
-
-@media (max-width: 960px) {
-    .p6-split-grid {
-        grid-template-columns: 1fr;
-    }
+    gap: 22px;
+    align-items: stretch;
+    height: calc(100vh - 285px);
+    min-height: 460px;
+    max-height: 760px;
 }
 
 .p6-doc-card {
@@ -2438,8 +2435,24 @@ body.light-theme .p6-passage-tab {
     border-top: 4px solid #5790AB;
     border-radius: 18px;
     padding: 24px;
-    position: sticky;
-    top: 110px;
+    height: 100%;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+@media (max-width: 960px) {
+    .p6-split-grid {
+        grid-template-columns: 1fr;
+        height: auto;
+        min-height: 0;
+        max-height: none;
+    }
+
+    .p6-doc-card,
+    .p6-questions-col {
+        height: auto;
+        overflow-y: visible;
+    }
 }
 
 body.light-theme .p6-doc-card {
@@ -2553,6 +2566,26 @@ body.light-theme .p6-blank.p6-blank-correct {
     display: flex;
     flex-direction: column;
     gap: 16px;
+    height: 100%;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-right: 6px;
+}
+
+.p6-questions-col::-webkit-scrollbar,
+.p6-doc-card::-webkit-scrollbar {
+    width: 6px;
+}
+
+.p6-questions-col::-webkit-scrollbar-thumb,
+.p6-doc-card::-webkit-scrollbar-thumb {
+    background: rgba(87, 144, 171, 0.45);
+    border-radius: 99px;
+}
+
+body.light-theme .p6-questions-col::-webkit-scrollbar-thumb,
+body.light-theme .p6-doc-card::-webkit-scrollbar-thumb {
+    background: #9CCDDB;
 }
 
 .p6-q-card {
