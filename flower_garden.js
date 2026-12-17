@@ -992,10 +992,10 @@
         }
       });
 
-      // 2. Periodic watcher (runs every 800ms to immediately catch login/logout in single-page apps)
+      // 2. Periodic fallback watcher (app.js already notifies immediately on login)
       setInterval(() => {
-        this.checkAccountChange();
-      }, 800);
+        if (!document.hidden) this.checkAccountChange();
+      }, 5000);
 
       // 3. DOM MutationObserver to detect async login name rendering
       const candidateElements = [
