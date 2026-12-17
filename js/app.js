@@ -225,6 +225,8 @@ document.addEventListener('DOMContentLoaded', () => {
     
     const navHomeBtn = document.getElementById('navHomeBtn');
     const welcomeView = document.getElementById('homeView');
+    const partInfoView = document.getElementById('partInfoView');
+    const partInfoContent = document.getElementById('partInfoContent');
     const chapterView = document.getElementById('chapterView');
     const submenuItems = document.querySelectorAll('.submenu-item');
     
@@ -328,6 +330,7 @@ document.addEventListener('DOMContentLoaded', () => {
         currentChapter = null;
         currentTestIndex = null;
         welcomeView.classList.add('active');
+        partInfoView.classList.remove('active');
         chapterView.classList.remove('active');
         
         // Update sidebar active highlights
@@ -336,6 +339,155 @@ document.addEventListener('DOMContentLoaded', () => {
         document.querySelectorAll('.test-item').forEach(item => item.classList.remove('active'));
         
         // Close sidebar if on mobile
+        if (window.innerWidth <= 992) {
+            sidebar.classList.remove('open');
+        }
+    }
+
+    const PART_SECTIONS = {
+        'part5-overview': {
+            sub: 'PART 05 • INCOMPLETE SENTENCES',
+            title: 'TỔNG QUAN PART 05',
+            html: `
+                <div class="slide-callout">
+                    <span class="slide-badge-cyan"><i class="fa-solid fa-circle-info"></i> Cấu trúc đề thi</span>
+                    <div style="margin-top: 8px; font-size: 1.06rem; line-height: 1.8;">
+                        <strong>Part 5 (Incomplete Sentences)</strong> gồm <strong>30 câu hỏi trắc nghiệm</strong> (câu 101 – 130). Mỗi câu là một câu đơn/ghép có 1 chỗ trống, yêu cầu chọn đáp án đúng nhất về <strong>Ngữ pháp (Từ loại, Thì, Liên từ, Giới từ...)</strong> hoặc <strong>Từ vựng ngữ cảnh</strong>.
+                    </div>
+                </div>
+                <div class="welcome-stats" style="margin: 24px 0;">
+                    <div class="stat-card"><div class="stat-value">30</div><div class="stat-label">Câu hỏi thi thật</div></div>
+                    <div class="stat-card"><div class="stat-value">13</div><div class="stat-label">Chủ điểm trọng tâm</div></div>
+                    <div class="stat-card"><div class="stat-value">9</div><div class="stat-label">Đề Ôn tập & ETS 2026</div></div>
+                </div>
+                <div class="slide-callout callout-gold">
+                    <span class="slide-badge-purple"><i class="fa-solid fa-bolt"></i> Chiến thuật vàng</span>
+                    <div style="margin-top: 8px; line-height: 1.8;">
+                        • <strong>Bước 1:</strong> Nhìn nhanh 4 đáp án trước để phân loại câu hỏi <em>Từ loại / Ngữ pháp</em> hay <em>Từ vựng</em>.<br>
+                        • <strong>Bước 2:</strong> Với câu Ngữ pháp, chỉ cần nhìn từ ngay trước và sau chỗ trống (tối ưu 15–20 giây/câu).<br>
+                        • <strong>Bước 3:</strong> Dành tối đa <strong>10–12 phút</strong> cho toàn bộ Part 5 để giữ thời gian cho Part 6 & Part 7.
+                    </div>
+                </div>
+                <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
+                    <button class="btn btn-primary" onclick="document.querySelector('.submenu-item[data-id=&quot;1&quot;]').click()"><i class="fa-solid fa-book-open"></i> HỌC CHỦ ĐIỂM 01</button>
+                    <button class="btn btn-secondary" onclick="document.querySelector('.test-item[data-test-id=&quot;1&quot;]').click()"><i class="fa-solid fa-pen-to-square"></i> LÀM BÀI ÔN TẬP 01</button>
+                </div>`
+        },
+        'part6-overview': {
+            sub: 'PART 06 • TEXT COMPLETION',
+            title: 'TỔNG QUAN PART 06',
+            html: `
+                <div class="slide-callout">
+                    <span class="slide-badge-cyan"><i class="fa-solid fa-circle-info"></i> Cấu trúc đề thi</span>
+                    <div style="margin-top: 8px; font-size: 1.06rem; line-height: 1.8;">
+                        <strong>Part 6 (Text Completion)</strong> gồm <strong>16 câu hỏi</strong> (câu 131 – 146) chia thành <strong>4 đoạn văn ngắn</strong> (email, thông báo, thư, bài báo...), mỗi đoạn có 4 chỗ trống — bao gồm cả câu hỏi <strong>điền nguyên một câu hoàn chỉnh</strong> vào đoạn văn.
+                    </div>
+                </div>
+                <div class="welcome-stats" style="margin: 24px 0;">
+                    <div class="stat-card"><div class="stat-value">16</div><div class="stat-label">Câu hỏi thi thật</div></div>
+                    <div class="stat-card"><div class="stat-value">4</div><div class="stat-label">Đoạn văn ngắn</div></div>
+                    <div class="stat-card"><div class="stat-value">8–10'</div><div class="stat-label">Thời gian mục tiêu</div></div>
+                </div>
+                <div class="slide-callout callout-gold">
+                    <span class="slide-badge-purple"><i class="fa-solid fa-bolt"></i> Các dạng câu hỏi chính</span>
+                    <div style="margin-top: 8px; line-height: 1.8;">
+                        • <strong>Từ loại & Ngữ pháp trong ngữ cảnh</strong> (đặc biệt là thì động từ & liên từ nối giữa các câu).<br>
+                        • <strong>Từ vựng theo ngữ cảnh đoạn văn</strong>.<br>
+                        • <strong>Điền câu hoàn chỉnh (Sentence Insertion):</strong> Đọc kỹ câu liền trước và liền sau chỗ trống để bắt mạch liên kết.
+                    </div>
+                </div>`
+        },
+        'part6-knowledge': {
+            sub: 'PART 06 • NỘI DUNG KIẾN THỨC',
+            title: 'KIẾN THỨC TRỌNG TÂM PART 06',
+            html: `
+                <div class="quiz-summary-card" style="padding: 36px 20px;">
+                    <div class="summary-icon" style="color: var(--color-cyan); filter: none; animation: none;"><i class="fa-solid fa-book-open-reader"></i></div>
+                    <h3 class="welcome-title" style="font-size: 1.9rem; margin-bottom: 14px;">Đang cập nhật nội dung Part 06</h3>
+                    <p class="summary-text" style="margin-bottom: 0;">Các bài giảng kiến thức trọng tâm và chiến thuật xử lý Part 06 đang được Miss Nguyệt biên soạn và sẽ sớm cập nhật tại đây.</p>
+                </div>`
+        },
+        'part6-practice': {
+            sub: 'PART 06 • LUYỆN TẬP',
+            title: 'LUYỆN TẬP PART 06',
+            html: `
+                <div class="quiz-summary-card" style="padding: 36px 20px;">
+                    <div class="summary-icon" style="color: var(--color-cyan); filter: none; animation: none;"><i class="fa-solid fa-pen-to-square"></i></div>
+                    <h3 class="welcome-title" style="font-size: 1.9rem; margin-bottom: 14px;">Đang cập nhật bài tập Part 06</h3>
+                    <p class="summary-text" style="margin-bottom: 0;">Hệ thống đoạn văn luyện tập tương tác Part 06 đang được Miss Nguyệt biên soạn và sẽ sớm cập nhật tại đây.</p>
+                </div>`
+        },
+        'part7-overview': {
+            sub: 'PART 07 • READING COMPREHENSION',
+            title: 'TỔNG QUAN PART 07',
+            html: `
+                <div class="slide-callout">
+                    <span class="slide-badge-cyan"><i class="fa-solid fa-circle-info"></i> Cấu trúc đề thi</span>
+                    <div style="margin-top: 8px; font-size: 1.06rem; line-height: 1.8;">
+                        <strong>Part 7 (Reading Comprehension)</strong> là phần lớn nhất của bài thi Reading với <strong>54 câu hỏi</strong> (câu 147 – 200), gồm <strong>29 câu đoạn đơn (Single Passages)</strong> và <strong>25 câu đoạn kép & đoạn ba (Double / Triple Passages)</strong>.
+                    </div>
+                </div>
+                <div class="welcome-stats" style="margin: 24px 0;">
+                    <div class="stat-card"><div class="stat-value">54</div><div class="stat-label">Câu hỏi thi thật</div></div>
+                    <div class="stat-card"><div class="stat-value">10 + 5</div><div class="stat-label">Đoạn đơn + Kép/Ba</div></div>
+                    <div class="stat-card"><div class="stat-value">50–55'</div><div class="stat-label">Thời gian mục tiêu</div></div>
+                </div>
+                <div class="slide-callout callout-gold">
+                    <span class="slide-badge-purple"><i class="fa-solid fa-bolt"></i> Các dạng câu hỏi trọng tâm</span>
+                    <div style="margin-top: 8px; line-height: 1.8;">
+                        • <strong>Main Idea / Purpose:</strong> Mục đích bài viết, đối tượng người đọc.<br>
+                        • <strong>Detail & NOT / TRUE:</strong> Tìm thông tin chi tiết và kỹ năng loại trừ (Scanning & Paraphrasing).<br>
+                        • <strong>Inference, Synonym & Sentence Insertion:</strong> Suy luận logic, từ đồng nghĩa và chèn câu vào đoạn.
+                    </div>
+                </div>`
+        },
+        'part7-knowledge': {
+            sub: 'PART 07 • NỘI DUNG KIẾN THỨC',
+            title: 'KIẾN THỨC & CHIẾN THUẬT PART 07',
+            html: `
+                <div class="quiz-summary-card" style="padding: 36px 20px;">
+                    <div class="summary-icon" style="color: var(--color-cyan); filter: none; animation: none;"><i class="fa-solid fa-book-open-reader"></i></div>
+                    <h3 class="welcome-title" style="font-size: 1.9rem; margin-bottom: 14px;">Đang cập nhật nội dung Part 07</h3>
+                    <p class="summary-text" style="margin-bottom: 0;">Hệ thống kỹ năng đọc hiểu, paraphrasing và chiến thuật xử lý đoạn đơn – kép – ba Part 07 đang được Miss Nguyệt biên soạn.</p>
+                </div>`
+        },
+        'part7-practice': {
+            sub: 'PART 07 • LUYỆN TẬP',
+            title: 'LUYỆN TẬP PART 07',
+            html: `
+                <div class="quiz-summary-card" style="padding: 36px 20px;">
+                    <div class="summary-icon" style="color: var(--color-cyan); filter: none; animation: none;"><i class="fa-solid fa-pen-to-square"></i></div>
+                    <h3 class="welcome-title" style="font-size: 1.9rem; margin-bottom: 14px;">Đang cập nhật bài tập Part 07</h3>
+                    <p class="summary-text" style="margin-bottom: 0;">Bộ đề đọc hiểu Part 07 tương tác đang được Miss Nguyệt biên soạn và sẽ sớm cập nhật tại đây.</p>
+                </div>`
+        }
+    };
+
+    function showPartSectionView(sectionKey) {
+        const info = PART_SECTIONS[sectionKey];
+        if (!info) return;
+        currentChapter = null;
+        currentTestIndex = null;
+
+        welcomeView.classList.remove('active');
+        chapterView.classList.remove('active');
+        partInfoView.classList.add('active');
+
+        navHomeBtn.classList.remove('active');
+        submenuItems.forEach(item => {
+            item.classList.toggle('active', item.getAttribute('data-section') === sectionKey);
+        });
+
+        partInfoContent.innerHTML = `
+            <div class="chapter-header">
+                <div class="chapter-title-group">
+                    <span class="chapter-subtitle">${info.sub}</span>
+                    <h2 class="chapter-title">${info.title}</h2>
+                </div>
+            </div>
+            <div class="slide-body">${info.html}</div>
+        `;
+
         if (window.innerWidth <= 992) {
             sidebar.classList.remove('open');
         }
@@ -448,6 +600,7 @@ document.addEventListener('DOMContentLoaded', () => {
         currentTestIndex = testId - 1; // 0-indexed
         
         welcomeView.classList.remove('active');
+        partInfoView.classList.remove('active');
         chapterView.classList.add('active');
         
         navHomeBtn.classList.remove('active');
@@ -465,9 +618,9 @@ document.addEventListener('DOMContentLoaded', () => {
         // Initialize Test Contents
         const testData = toeicTestsData[currentTestIndex];
         if (testId <= 4) {
-            chapterSub.textContent = "PHẦN 02: ÔN TẬP";
+            chapterSub.textContent = "PART 05 • LUYỆN TẬP (ÔN TẬP)";
         } else {
-            chapterSub.textContent = "PHẦN 03: LUYỆN ĐỀ";
+            chapterSub.textContent = "PART 05 • LUYỆN TẬP (ETS 2026)";
         }
         chapterTitle.textContent = testData.title;
         
@@ -500,6 +653,7 @@ document.addEventListener('DOMContentLoaded', () => {
         currentChapter = chapterId - 1; // 0-indexed
         currentTestIndex = null;
         welcomeView.classList.remove('active');
+        partInfoView.classList.remove('active');
         chapterView.classList.add('active');
         
         navHomeBtn.classList.remove('active');
@@ -514,7 +668,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Initialize Chapter Contents
         const chapterData = toeicReadingData[currentChapter];
-        chapterSub.textContent = `PHẦN 01: TRỌNG TÂM KIẾN THỨC - Chủ điểm ${chapterId < 10 ? '0' + chapterId : chapterId}`;
+        chapterSub.textContent = `PART 05 • NỘI DUNG KIẾN THỨC - Chủ điểm ${chapterId < 10 ? '0' + chapterId : chapterId}`;
         chapterTitle.textContent = chapterData.title;
         
         // Restore tab switcher and default to Lesson tab
@@ -537,7 +691,27 @@ document.addEventListener('DOMContentLoaded', () => {
             const chId = parseInt(item.getAttribute('data-id'));
             if (!isNaN(chId)) {
                 showChapterView(chId);
+                return;
             }
+            const sectionKey = item.getAttribute('data-section');
+            if (sectionKey) {
+                showPartSectionView(sectionKey);
+            }
+        });
+    });
+
+    document.querySelectorAll('.part-group-header').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const group = btn.closest('.part-group');
+            const isOpen = group.classList.toggle('open');
+            btn.setAttribute('aria-expanded', String(isOpen));
+        });
+    });
+
+    document.querySelectorAll('.part-subgroup-header').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const isOpen = btn.classList.toggle('open');
+            btn.setAttribute('aria-expanded', String(isOpen));
         });
     });
 

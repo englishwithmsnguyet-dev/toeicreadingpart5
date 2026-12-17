@@ -372,6 +372,158 @@ body.light-theme .submenu-item.active {
     background: rgba(156, 205, 219, 0.28);
 }
 
+/* Collapsible PART 05 / 06 / 07 Sidebar Groups */
+.part-group {
+    margin-top: 10px;
+    border-radius: 14px;
+    border: 1px solid var(--border-color);
+    background: rgba(255, 255, 255, 0.02);
+    overflow: hidden;
+}
+
+body.light-theme .part-group {
+    background: #ffffff;
+}
+
+.part-group-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 11px 14px;
+    background: transparent;
+    border: none;
+    color: var(--text-primary);
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 0.95rem;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.part-group-header:hover {
+    background: rgba(156, 205, 219, 0.08);
+}
+
+body.light-theme .part-group-header:hover {
+    background: rgba(156, 205, 219, 0.18);
+}
+
+.part-group.open > .part-group-header {
+    background: rgba(87, 144, 171, 0.16);
+    border-bottom: 1px solid var(--border-color);
+}
+
+body.light-theme .part-group.open > .part-group-header {
+    background: rgba(156, 205, 219, 0.22);
+}
+
+.part-header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.part-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    background: #5790AB;
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+body.light-theme .part-badge {
+    background: #072D44;
+    color: #ffffff;
+}
+
+.part-chevron,
+.subgroup-chevron {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    transition: transform 0.2s ease;
+}
+
+.part-group:not(.open) .part-chevron,
+.part-subgroup-header:not(.open) .subgroup-chevron {
+    transform: rotate(-90deg);
+}
+
+.part-group-body {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 8px 10px 8px;
+}
+
+.part-group.open > .part-group-body {
+    display: flex;
+}
+
+.part-section-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.86rem;
+    letter-spacing: 0.02em;
+}
+
+.part-subgroup-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    margin-top: 4px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    color: var(--text-muted);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: color 0.2s, background-color 0.2s;
+}
+
+.part-subgroup-header span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.part-subgroup-header:hover {
+    color: var(--text-primary);
+    background: rgba(156, 205, 219, 0.08);
+}
+
+body.light-theme .part-subgroup-header:hover {
+    color: #072D44;
+    background: rgba(156, 205, 219, 0.16);
+}
+
+.part-subgroup-body {
+    margin-left: 12px;
+    padding-left: 8px;
+    gap: 4px;
+}
+
+.part-subgroup-header:not(.open) + .part-subgroup-body {
+    display: none;
+}
+
+.sidebar.collapsed .part-group {
+    display: none;
+}
+
 /* Main Content Area */
 .main-content {
     flex: 1;

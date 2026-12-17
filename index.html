@@ -9,8 +9,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Custom Style Sheet -->
-    <link rel="stylesheet" href="css/style.css?v=19">
-    <link rel="stylesheet" href="flower_garden.css?v=19">
+    <link rel="stylesheet" href="css/style.css?v=20">
+    <link rel="stylesheet" href="flower_garden.css?v=20">
 </head>
 <body>
 
@@ -69,38 +69,100 @@
                     <span class="nav-item-text" id="themeText">TẮT ĐÈN</span>
                 </div>
                 
-                <div class="sidebar-nav-section-title">PHẦN 01: TRỌNG TÂM KIẾN THỨC</div>
-                <div class="sidebar-submenu" id="grammarSubmenu">
-                    <div class="submenu-item" data-id="1">1. DANH TỪ (NOUNS)</div>
-                    <div class="submenu-item" data-id="2">2. ĐỘNG TỪ (VERBS)</div>
-                    <div class="submenu-item" data-id="3">3. TÍNH TỪ (ADJECTIVES)</div>
-                    <div class="submenu-item" data-id="4">4. TRẠNG TỪ (ADVERBS)</div>
-                    <div class="submenu-item" data-id="5">5. CÂU BỊ ĐỘNG (PASSIVE VOICE)</div>
-                    <div class="submenu-item" data-id="6">6. MỆNH ĐỀ QUAN HỆ (RELATIVE CLAUSES)</div>
-                    <div class="submenu-item" data-id="7">7. SỰ HÒA HỢP CHỦ - VỊ (SUBJECT-VERB AGREEMENT)</div>
-                    <div class="submenu-item" data-id="8">8. DANH ĐỘNG TỪ & ĐỘNG TỪ NGUYÊN MẪU (GERUNDS & INFINITIVES)</div>
-                    <div class="submenu-item" data-id="9">9. LIÊN TỪ (CONJUNCTIONS)</div>
-                    <div class="submenu-item" data-id="10">10. GIỚI TỪ (PREPOSITIONS)</div>
-                    <div class="submenu-item" data-id="11">11. TỪ HẠN ĐỊNH & TỪ CHỈ SỐ LƯỢNG (DETERMINERS & QUANTIFIERS)</div>
-                    <div class="submenu-item" data-id="12">12. SO SÁNH (COMPARISONS)</div>
-                    <div class="submenu-item" data-id="13">13. LỰA CHỌN TỪ VỰNG (WORD CHOICE)</div>
+                <!-- PART 05 -->
+                <div class="part-group open" data-part="5">
+                    <button type="button" class="part-group-header" aria-expanded="true">
+                        <span class="part-header-left">
+                            <span class="part-badge">05</span>
+                            <span class="part-header-title">PART 05</span>
+                        </span>
+                        <i class="fa-solid fa-chevron-down part-chevron"></i>
+                    </button>
+                    <div class="part-group-body">
+                        <div class="submenu-item part-section-item" data-section="part5-overview">
+                            <i class="fa-solid fa-compass"></i> TỔNG QUAN
+                        </div>
+
+                        <button type="button" class="part-subgroup-header open" aria-expanded="true">
+                            <span><i class="fa-solid fa-book-open"></i> NỘI DUNG KIẾN THỨC</span>
+                            <i class="fa-solid fa-chevron-down subgroup-chevron"></i>
+                        </button>
+                        <div class="sidebar-submenu part-subgroup-body" id="grammarSubmenu">
+                            <div class="submenu-item" data-id="1">1. DANH TỪ (NOUNS)</div>
+                            <div class="submenu-item" data-id="2">2. ĐỘNG TỪ (VERBS)</div>
+                            <div class="submenu-item" data-id="3">3. TÍNH TỪ (ADJECTIVES)</div>
+                            <div class="submenu-item" data-id="4">4. TRẠNG TỪ (ADVERBS)</div>
+                            <div class="submenu-item" data-id="5">5. CÂU BỊ ĐỘNG (PASSIVE VOICE)</div>
+                            <div class="submenu-item" data-id="6">6. MỆNH ĐỀ QUAN HỆ (RELATIVE CLAUSES)</div>
+                            <div class="submenu-item" data-id="7">7. SỰ HÒA HỢP CHỦ - VỊ (SUBJECT-VERB AGREEMENT)</div>
+                            <div class="submenu-item" data-id="8">8. DANH ĐỘNG TỪ & ĐỘNG TỪ NGUYÊN MẪU (GERUNDS & INFINITIVES)</div>
+                            <div class="submenu-item" data-id="9">9. LIÊN TỪ (CONJUNCTIONS)</div>
+                            <div class="submenu-item" data-id="10">10. GIỚI TỪ (PREPOSITIONS)</div>
+                            <div class="submenu-item" data-id="11">11. TỪ HẠN ĐỊNH & TỪ CHỈ SỐ LƯỢNG (DETERMINERS & QUANTIFIERS)</div>
+                            <div class="submenu-item" data-id="12">12. SO SÁNH (COMPARISONS)</div>
+                            <div class="submenu-item" data-id="13">13. LỰA CHỌN TỪ VỰNG (WORD CHOICE)</div>
+                        </div>
+
+                        <button type="button" class="part-subgroup-header open" aria-expanded="true">
+                            <span><i class="fa-solid fa-pen-to-square"></i> LUYỆN TẬP</span>
+                            <i class="fa-solid fa-chevron-down subgroup-chevron"></i>
+                        </button>
+                        <div class="sidebar-submenu part-subgroup-body" id="testsSubmenu">
+                            <div class="submenu-item test-item" data-test-id="1"><i class="fa-solid fa-square-poll-horizontal"></i> BÀI ÔN TẬP 01</div>
+                            <div class="submenu-item test-item" data-test-id="2"><i class="fa-solid fa-square-poll-horizontal"></i> BÀI ÔN TẬP 02</div>
+                            <div class="submenu-item test-item" data-test-id="3"><i class="fa-solid fa-square-poll-horizontal"></i> BÀI ÔN TẬP 03</div>
+                            <div class="submenu-item test-item" data-test-id="4"><i class="fa-solid fa-square-poll-horizontal"></i> BÀI ÔN TẬP 04</div>
+                            <div class="submenu-item test-item" data-test-id="5"><i class="fa-solid fa-file-signature"></i> ETS 2026 - TEST 01</div>
+                            <div class="submenu-item test-item" data-test-id="6"><i class="fa-solid fa-file-signature"></i> ETS 2026 - TEST 02</div>
+                            <div class="submenu-item test-item" data-test-id="7"><i class="fa-solid fa-file-signature"></i> ETS 2026 - TEST 03</div>
+                            <div class="submenu-item test-item" data-test-id="8"><i class="fa-solid fa-file-signature"></i> ETS 2026 - TEST 04</div>
+                            <div class="submenu-item test-item" data-test-id="9"><i class="fa-solid fa-file-signature"></i> ETS 2026 - TEST 05</div>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="sidebar-nav-section-title">PHẦN 02: ÔN TẬP</div>
-                <div class="sidebar-submenu" id="reviewsSubmenu">
-                    <div class="submenu-item test-item" data-test-id="1"><i class="fa-solid fa-square-poll-horizontal"></i> BÀI ÔN TẬP 01</div>
-                    <div class="submenu-item test-item" data-test-id="2"><i class="fa-solid fa-square-poll-horizontal"></i> BÀI ÔN TẬP 02</div>
-                    <div class="submenu-item test-item" data-test-id="3"><i class="fa-solid fa-square-poll-horizontal"></i> BÀI ÔN TẬP 03</div>
-                    <div class="submenu-item test-item" data-test-id="4"><i class="fa-solid fa-square-poll-horizontal"></i> BÀI ÔN TẬP 04</div>
+                <!-- PART 06 -->
+                <div class="part-group" data-part="6">
+                    <button type="button" class="part-group-header" aria-expanded="false">
+                        <span class="part-header-left">
+                            <span class="part-badge">06</span>
+                            <span class="part-header-title">PART 06</span>
+                        </span>
+                        <i class="fa-solid fa-chevron-down part-chevron"></i>
+                    </button>
+                    <div class="part-group-body">
+                        <div class="submenu-item part-section-item" data-section="part6-overview">
+                            <i class="fa-solid fa-compass"></i> TỔNG QUAN
+                        </div>
+                        <div class="submenu-item part-section-item" data-section="part6-knowledge">
+                            <i class="fa-solid fa-book-open"></i> NỘI DUNG KIẾN THỨC
+                        </div>
+                        <div class="submenu-item part-section-item" data-section="part6-practice">
+                            <i class="fa-solid fa-pen-to-square"></i> LUYỆN TẬP
+                        </div>
+                    </div>
                 </div>
 
-                <div class="sidebar-nav-section-title">PHẦN 03: LUYỆN ĐỀ</div>
-                <div class="sidebar-submenu" id="testsSubmenu">
-                    <div class="submenu-item test-item" data-test-id="5"><i class="fa-solid fa-file-signature"></i> ETS 2026 - TEST 01</div>
-                    <div class="submenu-item test-item" data-test-id="6"><i class="fa-solid fa-file-signature"></i> ETS 2026 - TEST 02</div>
-                    <div class="submenu-item test-item" data-test-id="7"><i class="fa-solid fa-file-signature"></i> ETS 2026 - TEST 03</div>
-                    <div class="submenu-item test-item" data-test-id="8"><i class="fa-solid fa-file-signature"></i> ETS 2026 - TEST 04</div>
-                    <div class="submenu-item test-item" data-test-id="9"><i class="fa-solid fa-file-signature"></i> ETS 2026 - TEST 05</div>
+                <!-- PART 07 -->
+                <div class="part-group" data-part="7">
+                    <button type="button" class="part-group-header" aria-expanded="false">
+                        <span class="part-header-left">
+                            <span class="part-badge">07</span>
+                            <span class="part-header-title">PART 07</span>
+                        </span>
+                        <i class="fa-solid fa-chevron-down part-chevron"></i>
+                    </button>
+                    <div class="part-group-body">
+                        <div class="submenu-item part-section-item" data-section="part7-overview">
+                            <i class="fa-solid fa-compass"></i> TỔNG QUAN
+                        </div>
+                        <div class="submenu-item part-section-item" data-section="part7-knowledge">
+                            <i class="fa-solid fa-book-open"></i> NỘI DUNG KIẾN THỨC
+                        </div>
+                        <div class="submenu-item part-section-item" data-section="part7-practice">
+                            <i class="fa-solid fa-pen-to-square"></i> LUYỆN TẬP
+                        </div>
+                    </div>
                 </div>
             </nav>
         </aside>
@@ -223,7 +285,12 @@
 
                 </section>
 
-                <!-- 2. Chapter Dashboard View -->
+                <!-- 2. Part Overview & Info View -->
+                <section class="app-view" id="partInfoView">
+                    <div class="glass-panel" id="partInfoContent"></div>
+                </section>
+
+                <!-- 3. Chapter Dashboard View -->
                 <section class="app-view" id="chapterView">
                     <div class="glass-panel">
                         <div class="chapter-header">
@@ -449,14 +516,14 @@
     </div>
 
     <!-- Data JS file -->
-    <script src="js/data.js?v=19"></script>
-    <script src="js/tests_data.js?v=19"></script>
+    <script src="js/data.js?v=20"></script>
+    <script src="js/tests_data.js?v=20"></script>
     
     <!-- Application Logic JS -->
-    <script src="js/app.js?v=19"></script>
+    <script src="js/app.js?v=20"></script>
     <!-- Flower Garden for TOEIC -->
     <script src="flower_definitions.js"></script>
-    <script src="flower_garden.js?v=19"></script>
+    <script src="flower_garden.js?v=20"></script>
     <script src="vstep_access_tracker.js?v=20261214_exp1" data-site-id="toeicreadingpart5" data-site-name="TOEIC READING PART 5"></script>
 </body>
 </html>
