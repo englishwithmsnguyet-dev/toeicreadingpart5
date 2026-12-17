@@ -606,9 +606,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 const saved = state.answers[q.num];
                 if (saved) {
                     const correctText = q.options[q.answer];
-                    const fillText = correctText.length > 28 ? `Đáp án ${q.answer}` : correctText;
+                    const nextNode = blankEl.nextSibling;
+                    const hasFollowingPunct = nextNode && nextNode.nodeType === 3 && /^\s*[.!?]/.test(nextNode.nodeValue);
+                    const fillText = hasFollowingPunct ? correctText.replace(/[.!?]+$/, '') : correctText;
                     blankEl.innerHTML = `<span class="p6-blank-num">${q.num}</span><span class="p6-blank-fill">${fillText}</span>`;
                     blankEl.classList.add(saved.isCorrect ? 'p6-blank-correct' : 'p6-blank-wrong');
+                    if (fillText.length > 28) blankEl.classList.add('p6-blank-long');
                 } else {
                     blankEl.innerHTML = `<span class="p6-blank-num">${q.num}</span><span class="p6-blank-dashes">_ _ _ _</span>`;
                 }

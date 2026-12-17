@@ -2563,7 +2563,8 @@ body.light-theme .p6-blank-num {
     color: #ffffff;
 }
 
-.p6-blank.p6-blank-correct {
+.p6-blank.p6-blank-correct,
+body.light-theme .p6-blank.p6-blank-correct {
     background: rgba(16, 185, 129, 0.14);
     border-color: #10b981;
     color: #10b981;
@@ -2577,7 +2578,8 @@ body.light-theme .p6-blank.p6-blank-correct {
     color: #15803d;
 }
 
-.p6-blank.p6-blank-wrong {
+.p6-blank.p6-blank-wrong,
+body.light-theme .p6-blank.p6-blank-wrong {
     background: rgba(239, 68, 68, 0.12);
     border-color: #ef4444;
     color: #ef4444;
@@ -2585,6 +2587,23 @@ body.light-theme .p6-blank.p6-blank-correct {
 
 .p6-blank.p6-blank-wrong .p6-blank-num {
     background: #ef4444;
+}
+
+body.light-theme .p6-blank.p6-blank-wrong {
+    color: #b91c1c;
+}
+
+.p6-blank.p6-blank-long {
+    display: inline;
+    padding: 2px 7px;
+    margin: 0 2px;
+    line-height: 1.9;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+}
+
+.p6-blank.p6-blank-long .p6-blank-num {
+    margin-right: 6px;
 }
 
 .p6-questions-col {
