@@ -2653,40 +2653,28 @@ body.light-theme .p6-doctype-pane {
     margin-bottom: 10px;
 }
 
-.p6-doctype-sample {
-    background: rgba(87, 144, 171, 0.12);
-    border-left: 3.5px solid #5790AB;
-    border-radius: 10px;
-    padding: 12px 15px;
-    font-size: var(--fs-body);
-    line-height: 1.7;
-    color: var(--text-primary);
-    margin-bottom: 10px;
+.p6-doctype-figure {
+    margin: 12px auto 0 auto;
+    max-width: 740px;
+    text-align: center;
 }
 
-body.light-theme .p6-doctype-sample {
-    background: #f4f8fb;
-    border-left-color: #064469;
+.p6-doctype-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #cbd8e6;
+    box-shadow: 0 4px 14px rgba(7, 45, 68, 0.12);
 }
 
-.p6-sample-head {
+.p6-doctype-figure figcaption {
+    margin-top: 8px;
     font-size: var(--fs-badge);
-    font-weight: 800;
-    color: #9CCDDB;
-    letter-spacing: 0.02em;
-    padding-bottom: 6px;
-    margin-bottom: 6px;
-    border-bottom: 1px dashed var(--border-color);
-}
-
-body.light-theme .p6-sample-head {
-    color: #064469;
-}
-
-.p6-doctype-trans {
-    font-size: var(--fs-small);
-    color: var(--text-secondary);
-    line-height: 1.6;
+    color: var(--text-muted);
+    font-style: italic;
 }
 
 .p6-questions-col {
