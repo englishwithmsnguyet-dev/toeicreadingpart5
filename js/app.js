@@ -107,8 +107,17 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    // Global Event Delegation for Mini-Challenge Quizzes
+    // Global Event Delegation for Mini-Challenge Quizzes & Part 6 Doc-Type Tabs
     document.addEventListener('click', (e) => {
+        const docTab = e.target.closest('.p6-doctype-tab');
+        if (docTab) {
+            const box = docTab.closest('.slide-callout');
+            if (!box) return;
+            const key = docTab.getAttribute('data-doc-tab');
+            box.querySelectorAll('.p6-doctype-tab').forEach(t => t.classList.toggle('active', t === docTab));
+            box.querySelectorAll('.p6-doctype-pane').forEach(p => p.classList.toggle('active', p.getAttribute('data-doc-pane') === key));
+            return;
+        }
         const btn = e.target.closest('.mini-quiz-opt');
         if (btn) {
             const opt = btn.getAttribute('data-opt');
