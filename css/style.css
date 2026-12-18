@@ -2677,6 +2677,38 @@ body.light-theme .p6-doctype-pane {
     font-style: italic;
 }
 
+.p6-mini-img-toggle {
+    margin-top: 10px;
+}
+
+.p6-mini-img-toggle summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-size: var(--fs-badge);
+    font-weight: 700;
+    color: var(--color-cyan);
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: rgba(87, 144, 171, 0.14);
+    list-style: none;
+    user-select: none;
+}
+
+body.light-theme .p6-mini-img-toggle summary {
+    color: #064469;
+    background: rgba(87, 144, 171, 0.16);
+}
+
+.p6-mini-img-toggle summary::-webkit-details-marker {
+    display: none;
+}
+
+.p6-mini-img-toggle[open] .p6-doctype-img {
+    margin-top: 10px;
+}
+
 .p6-questions-col {
     display: flex;
     flex-direction: column;
