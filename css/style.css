@@ -2709,6 +2709,83 @@ body.light-theme .p6-mini-img-toggle summary {
     margin-top: 10px;
 }
 
+/* Academic Tables inside Part 06 Knowledge Slides */
+.p6-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    background: rgba(7, 45, 68, 0.28);
+}
+
+body.light-theme .p6-table-wrap {
+    background: #ffffff;
+    border-color: #d0dbe6;
+}
+
+.p6-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--fs-body);
+    line-height: 1.55;
+    text-align: left;
+}
+
+.p6-table th {
+    background: rgba(87, 144, 171, 0.22);
+    color: #9CCDDB;
+    font-weight: 700;
+    padding: 10px 14px;
+    border-bottom: 1.5px solid var(--border-color);
+    white-space: nowrap;
+}
+
+body.light-theme .p6-table th {
+    background: #eef4f8;
+    color: #072D44;
+    border-bottom-color: #c5d5e4;
+}
+
+.p6-table td {
+    padding: 9px 14px;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-primary);
+    vertical-align: top;
+}
+
+.p6-table tr:last-child td {
+    border-bottom: none;
+}
+
+.p6-table tbody tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+body.light-theme .p6-table tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.p6-table td strong {
+    color: #9CCDDB;
+}
+
+body.light-theme .p6-table td strong {
+    color: #064469;
+}
+
+.p6-compact-list {
+    margin: 8px 0 0 0;
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.p6-compact-list li {
+    font-size: var(--fs-body);
+    line-height: 1.65;
+}
+
 .p6-questions-col {
     display: flex;
     flex-direction: column;

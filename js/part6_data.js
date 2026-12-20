@@ -8,32 +8,44 @@ const toeicPart6Data = {
   "topics": [
     {
       "id": 1,
-      "title": "7 DẠNG VĂN BẢN & KỸ NĂNG ĐỌC LƯỚT (SKIMMING)",
+      "title": "DẠNG VĂN BẢN & KỸ NĂNG ĐỌC LƯỚT (SKIMMING & SCANNING)",
       "slides": [
         {
           "slide_index": 1,
-          "title": "CHUYÊN ĐỀ 01: DẠNG VĂN BẢN & KỸ NĂNG SKIMMING",
+          "title": "CHUYÊN ĐỀ 01: DẠNG VĂN BẢN & KỸ NĂNG ĐỌC HIỂU PART 6",
           "is_html": true,
-          "html_content": "<div style=\"text-align: center; margin-top: 12px; padding: 20px 16px;\">\n            <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 16px;\">\n              <i class=\"fa-solid fa-magnifying-glass-chart\"></i>\n            </div>\n            <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 12px;\">7 DẠNG VĂN BẢN & ĐỌC LƯỚT</h2>\n            <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 640px; margin: 0 auto 20px auto; line-height: 1.75; text-align: center !important;\">\n              Trong Part 6, nhận diện nhanh loại văn bản và đọc lướt (Skimming) trong 5 giây đầu giúp bạn nắm ngay ngữ cảnh, văn phong (trang trọng hay nội bộ) và tránh dịch lan man tốn thời gian.\n            </p>\n            <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n              <span class=\"pos-tag\"><i class=\"fa-solid fa-folder-open\"></i> 7 Dạng bài chuẩn ETS</span>\n              <span class=\"pos-tag tag-gold\"><i class=\"fa-solid fa-stopwatch\"></i> Kỹ thuật đọc lướt 5 giây</span>\n              <span class=\"pos-tag\"><i class=\"fa-solid fa-bullseye\"></i> Định vị từ khóa ngữ cảnh</span>\n            </div>\n          </div>"
+          "html_content": "<div style=\"text-align: center; margin-top: 10px; padding: 18px 16px;\">\n          <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 14px;\">\n            <i class=\"fa-solid fa-magnifying-glass-chart\"></i>\n          </div>\n          <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 10px;\">DẠNG VĂN BẢN &amp; SKIMMING</h2>\n          <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 680px; margin: 0 auto 18px auto; line-height: 1.75; text-align: center !important;\">\n            Thống kê thực tế từ <strong>10 đề ETS 2024 (40 đoạn Part 6)</strong>: <strong>E-mail (30%)</strong>, <strong>Article (15%)</strong>, <strong>Notice/Announcement (15%)</strong>, <strong>Ads (10%)</strong>, <strong>Letter (7.5%)</strong>, <strong>Memo &amp; Policy (10%)</strong>, còn lại là <strong>Instructions / Press Release / Information</strong>. Nhận diện đúng văn bản và mục đích trong 5 giây đầu giúp tránh dịch lan man và xử lý mạch văn chính xác.\n          </p>\n          <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n            <span class=\"pos-tag\"><i class=\"fa-solid fa-file-lines\"></i> 10 Dạng văn bản chuẩn ETS</span>\n            <span class=\"pos-tag tag-gold\"><i class=\"fa-solid fa-bullseye\"></i> 4 Câu hỏi &amp; 10 Mục đích</span>\n            <span class=\"pos-tag\"><i class=\"fa-solid fa-stopwatch\"></i> Skimming vs. Scanning</span>\n          </div>\n        </div>"
         },
         {
           "slide_index": 2,
-          "title": "I. 7 DẠNG VĂN BẢN THƯỜNG GẶP TRONG PART 6",
+          "title": "A. 10 DẠNG VĂN BẢN THƯỜNG XUẤT HIỆN TRONG PART 6",
           "is_html": true,
-          "html_content": "<div class=\"suffix-header-badge\"><i class=\"fa-solid fa-file-lines\" style=\"margin-right: 6px;\"></i> Phân loại đầy đủ 7 dạng văn bản, Văn phong &amp; Ảnh đề mẫu ETS 2024</div>\n          <div class=\"slide-grid-2\">\n            <div class=\"suffix-card\">\n              <div class=\"suffix-word-row\"><span class=\"suffix-word\">1. Letters (Thư tín)</span><span class=\"suffix-ipa\">Trang trọng</span></div>\n              <div class=\"suffix-meaning\">Giao dịch chính thức với khách hàng / đối tác (<code>Dear..., Sincerely</code>).<br><em>VD: \"I am writing to request replacement products for our last shipment...\"</em></div>\n              <details class=\"p6-mini-img-toggle\"><summary><i class=\"fa-regular fa-image\"></i> Xem ảnh đề mẫu ETS 2024</summary><img src=\"images/part6/letter.png\" alt=\"Mẫu Letter ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></details>\n            </div>\n            <div class=\"suffix-card\">\n              <div class=\"suffix-word-row\"><span class=\"suffix-word\">2. E-mails (Thư điện tử)</span><span class=\"suffix-ipa\">Nhanh / Linh hoạt</span></div>\n              <div class=\"suffix-meaning\">Trao đổi công việc; luôn đọc dòng <code>From / To / Subject / Date</code> đầu tiên.<br><em>VD: \"Subject: Card expiration date approaching — Please be advised...\"</em></div>\n              <details class=\"p6-mini-img-toggle\"><summary><i class=\"fa-regular fa-image\"></i> Xem ảnh đề mẫu ETS 2024</summary><img src=\"images/part6/email.png\" alt=\"Mẫu E-mail ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></details>\n            </div>\n            <div class=\"suffix-card\">\n              <div class=\"suffix-word-row\"><span class=\"suffix-word\">3. Memos (Thông báo nội bộ)</span><span class=\"suffix-ipa\">Gửi tập thể</span></div>\n              <div class=\"suffix-meaning\">Bản ghi nhớ gửi toàn bộ nhân viên về chính sách mới, lịch tập huấn, quy định.<br><em>VD: \"To: All Employees • Subject: Safety Training — Annual workshop...\"</em></div>\n              <details class=\"p6-mini-img-toggle\"><summary><i class=\"fa-regular fa-image\"></i> Xem ảnh đề mẫu ETS 2024</summary><img src=\"images/part6/memo.png\" alt=\"Mẫu Memo ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></details>\n            </div>\n            <div class=\"suffix-card card-gold\">\n              <div class=\"suffix-word-row\"><span class=\"suffix-word\">4. Ads (Quảng cáo)</span><span class=\"suffix-ipa\">Thuyết phục</span></div>\n              <div class=\"suffix-meaning\">Giới thiệu sản phẩm / dịch vụ, ưu đãi; thường kết thúc bằng lời kêu gọi hành động.<br><em>VD: \"Call 1-868-555-0129 for a free quote today.\"</em></div>\n              <details class=\"p6-mini-img-toggle\"><summary><i class=\"fa-regular fa-image\"></i> Xem ảnh đề mẫu ETS 2024</summary><img src=\"images/part6/ad.png\" alt=\"Mẫu Advertisement ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></details>\n            </div>\n            <div class=\"suffix-card card-gold\">\n              <div class=\"suffix-word-row\"><span class=\"suffix-word\">5. Instructions (Hướng dẫn)</span><span class=\"suffix-ipa\">Trình tự bước</span></div>\n              <div class=\"suffix-meaning\">Chỉ dẫn lắp đặt / sử dụng sản phẩm; hay dùng câu mệnh lệnh (<code>V0</code>) &amp; từ nối trình tự.<br><em>VD: \"Then screw the filter clockwise into the lid of the pitcher...\"</em></div>\n              <details class=\"p6-mini-img-toggle\"><summary><i class=\"fa-regular fa-image\"></i> Xem ảnh đề mẫu ETS 2024</summary><img src=\"images/part6/instruction.png\" alt=\"Mẫu Instructions ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></details>\n            </div>\n            <div class=\"suffix-card card-green\">\n              <div class=\"suffix-word-row\"><span class=\"suffix-word\">6. Articles (Bài báo)</span><span class=\"suffix-ipa\">Tin tức / Khách quan</span></div>\n              <div class=\"suffix-meaning\">Tin tức doanh nghiệp, sự kiện mở rộng; viết ngôi thứ 3, có tiêu đề đậm &amp; địa danh.<br><em>VD: \"LEIGHTON (October 8) — Ohale Foods is seeking to fill 100 positions.\"</em></div>\n              <details class=\"p6-mini-img-toggle\"><summary><i class=\"fa-regular fa-image\"></i> Xem ảnh đề mẫu ETS 2024</summary><img src=\"images/part6/article.png\" alt=\"Mẫu Article ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></details>\n            </div>\n            <div class=\"suffix-card card-green\">\n              <div class=\"suffix-word-row\"><span class=\"suffix-word\">7. Notices / Announcements</span><span class=\"suffix-ipa\">Thông báo công khai</span></div>\n              <div class=\"suffix-meaning\">Thông báo hội thảo, sự kiện sắp diễn ra, đổi giờ mở cửa hoặc lịch bảo trì.<br><em>VD: \"Come to the Maxley Heights Center and learn how to create a garden...\"</em></div>\n              <details class=\"p6-mini-img-toggle\"><summary><i class=\"fa-regular fa-image\"></i> Xem ảnh đề mẫu ETS 2024</summary><img src=\"images/part6/notice.png\" alt=\"Mẫu Announcement ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></details>\n            </div>\n            <div class=\"suffix-card\">\n              <div class=\"suffix-word-row\"><span class=\"suffix-word\"><i class=\"fa-solid fa-lightbulb\"></i> Mẹo nhận diện 5 giây</span><span class=\"suffix-ipa\">Chuẩn ETS</span></div>\n              <div class=\"suffix-meaning\">Luôn đọc dòng dẫn <code>Questions X–Y refer to the following ...</code> trên cùng để biết ngay loại văn bản. Đôi khi ETS còn gắn nhãn phụ như <code>Policy</code>, <code>Press Release</code> hay <code>Information</code>.</div>\n            </div>\n          </div>"
+          "html_content": "<div class=\"p6-table-wrap\">\n          <table class=\"p6-table\">\n            <thead>\n              <tr><th>Dạng văn bản</th><th>Đặc điểm nhận diện</th><th>Nội dung thường gặp</th></tr>\n            </thead>\n            <tbody>\n              <tr><td><strong>1. E-mail</strong></td><td><code>To, From, Subject, Date, Dear...</code></td><td>Trao đổi công việc, phản hồi khách hàng, lịch họp</td></tr>\n              <tr><td><strong>2. Letter</strong></td><td>Địa chỉ, ngày tháng, <code>Dear Mr./Ms., Sincerely</code></td><td>Thư chính thức gửi đối tác, khách hàng, nhà cung cấp</td></tr>\n              <tr><td><strong>3. Memo</strong></td><td><code>To: All Staff, From, Date, Subject / Re:</code></td><td>Thông báo nội bộ về chính sách, quy định, tập huấn</td></tr>\n              <tr><td><strong>4. Notice</strong></td><td><code>Attention, Please note, Effective...</code></td><td>Thông báo thay đổi giờ mở cửa, bảo trì, quy định</td></tr>\n              <tr><td><strong>5. Announcement</strong></td><td><code>We are pleased to announce...</code></td><td>Thông báo sự kiện, hội thảo, sản phẩm / nhân sự mới</td></tr>\n              <tr><td><strong>6. Advertisement</strong></td><td><code>Special offer, Discount, Call today</code></td><td>Quảng cáo sản phẩm/dịch vụ kèm lời kêu gọi hành động</td></tr>\n              <tr><td><strong>7. Article</strong></td><td>Tiêu đề đậm, địa danh–ngày (<code>LEIGHTON</code>)</td><td>Tin kinh doanh, khai trương, mở rộng, nghiên cứu</td></tr>\n              <tr><td><strong>8. Instructions</strong></td><td><code>First / Next / Then</code>, câu mệnh lệnh (<code>V0</code>)</td><td>Hướng dẫn lắp đặt, sử dụng, đổi trả sản phẩm</td></tr>\n              <tr><td><strong>9. Policy / Report</strong></td><td><code>Policy, Guidelines, According to the report</code></td><td>Chính sách đổi trả / giao hàng, tóm tắt báo cáo</td></tr>\n              <tr><td><strong>10. Review</strong></td><td><code>Customer reviews, feedback, rating</code></td><td>Đánh giá trải nghiệm sản phẩm, nhà hàng, dịch vụ</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <div class=\"slide-callout\" style=\"margin-top: 12px; padding: 12px 16px;\">\n          <div style=\"display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;\">\n            <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-regular fa-image\"></i> Xem ảnh đề thi thật ETS 2024 theo từng dạng</span>\n            <span style=\"font-size: var(--fs-badge); color: var(--text-muted); font-style: italic;\">Bấm vào tên dạng để mở ảnh mẫu</span>\n          </div>\n          <div class=\"pos-tag-group p6-doctype-tabs\" style=\"margin-top: 10px;\">\n            <button type=\"button\" class=\"pos-tag p6-doctype-tab active\" data-doc-tab=\"t1-email\">E-mail</button>\n            <button type=\"button\" class=\"pos-tag p6-doctype-tab\" data-doc-tab=\"t1-letter\">Letter</button>\n            <button type=\"button\" class=\"pos-tag p6-doctype-tab\" data-doc-tab=\"t1-memo\">Memo</button>\n            <button type=\"button\" class=\"pos-tag p6-doctype-tab\" data-doc-tab=\"t1-notice\">Notice / Announcement</button>\n            <button type=\"button\" class=\"pos-tag p6-doctype-tab\" data-doc-tab=\"t1-ad\">Advertisement</button>\n            <button type=\"button\" class=\"pos-tag p6-doctype-tab\" data-doc-tab=\"t1-instruction\">Instructions</button>\n            <button type=\"button\" class=\"pos-tag p6-doctype-tab\" data-doc-tab=\"t1-article\">Article</button>\n          </div>\n          <div class=\"p6-doctype-preview\">\n            <div class=\"p6-doctype-pane active\" data-doc-pane=\"t1-email\"><figure class=\"p6-doctype-figure\" style=\"margin-top:0;\"><img src=\"images/part6/email.png\" alt=\"Mẫu E-mail ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></figure></div>\n            <div class=\"p6-doctype-pane\" data-doc-pane=\"t1-letter\"><figure class=\"p6-doctype-figure\" style=\"margin-top:0;\"><img src=\"images/part6/letter.png\" alt=\"Mẫu Letter ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></figure></div>\n            <div class=\"p6-doctype-pane\" data-doc-pane=\"t1-memo\"><figure class=\"p6-doctype-figure\" style=\"margin-top:0;\"><img src=\"images/part6/memo.png\" alt=\"Mẫu Memo ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></figure></div>\n            <div class=\"p6-doctype-pane\" data-doc-pane=\"t1-notice\"><figure class=\"p6-doctype-figure\" style=\"margin-top:0;\"><img src=\"images/part6/notice.png\" alt=\"Mẫu Notice ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></figure></div>\n            <div class=\"p6-doctype-pane\" data-doc-pane=\"t1-ad\"><figure class=\"p6-doctype-figure\" style=\"margin-top:0;\"><img src=\"images/part6/ad.png\" alt=\"Mẫu Advertisement ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></figure></div>\n            <div class=\"p6-doctype-pane\" data-doc-pane=\"t1-instruction\"><figure class=\"p6-doctype-figure\" style=\"margin-top:0;\"><img src=\"images/part6/instruction.png\" alt=\"Mẫu Instructions ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></figure></div>\n            <div class=\"p6-doctype-pane\" data-doc-pane=\"t1-article\"><figure class=\"p6-doctype-figure\" style=\"margin-top:0;\"><img src=\"images/part6/article.png\" alt=\"Mẫu Article ETS 2024\" class=\"p6-doctype-img\" loading=\"lazy\"></figure></div>\n          </div>\n        </div>"
         },
         {
           "slide_index": 3,
-          "title": "II. KỸ THUẬT ĐỌC LƯỚT (SKIMMING) TRONG 5 GIÂY",
+          "title": "B. CÁCH NHẬN DIỆN MỤC ĐÍCH VĂN BẢN",
           "is_html": true,
-          "html_content": "<div class=\"slide-callout\">\n            <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-eye\"></i> NÊN NHÌN GÌ KHI ĐỌC LƯỚT?</span>\n            <ul style=\"margin-top: 10px;\">\n              <li><strong>Tiêu đề & Thông tin đầu thư</strong> (<code>Subject</code>, <code>Date</code>, tên công ty, chức danh người gửi) ➔ xác định ngay mục đích & người nhận.</li>\n              <li><strong>Tên riêng, con số & ngày tháng</strong> (ví dụ: <em>June 7, last Tuesday, July 4</em>) ➔ xác định mốc thời gian để chia thì chính xác.</li>\n              <li><strong>Từ nối chuyển ý</strong> (<code>However, Therefore, As, Instead...</code>) ➔ thấy ngay cấu trúc logic của đoạn văn.</li>\n            </ul>\n          </div>\n          <div class=\"slide-callout callout-red\" style=\"margin-top: 14px;\">\n            <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-ban\"></i> KHÔNG NÊN LÀM GÌ?</span>\n            <div style=\"margin-top: 8px; line-height: 1.75;\">\n              • <strong>Không dịch từng chữ</strong> các mạo từ (<code>a, an, the</code>) hay tính từ mô tả phụ khi mới lướt.<br>\n              • <strong>Không dừng lại quá lâu ở từ lạ chuyên ngành</strong> (ví dụ: <em>Phillips-head screwdrivers, QC</em>) — hãy đoán nghĩa qua ngữ cảnh xung quanh (<em>returning damaged tools, improving shipping department</em>).\n            </div>\n          </div>"
+          "html_content": "<div class=\"slide-callout\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-circle-question\"></i> 4 Câu hỏi định hướng ngay khi mở đoạn văn</span>\n          <div class=\"slide-grid-2\" style=\"margin-top: 10px;\">\n            <div class=\"verb-pattern-item\"><div class=\"verb-phrase\"><span class=\"hl-core\">1. Who is the writer?</span></div><div class=\"verb-meaning\">Ai là người viết? (Quản lý, CSKH, nhà cung cấp...)</div></div>\n            <div class=\"verb-pattern-item\"><div class=\"verb-phrase\"><span class=\"hl-core\">2. Who is the intended audience?</span></div><div class=\"verb-meaning\">Văn bản dành cho ai? (Nhân viên, khách hàng, độc giả...)</div></div>\n            <div class=\"verb-pattern-item theme-orange\"><div class=\"verb-phrase\"><span class=\"hl-vocab\">3. What is the purpose?</span></div><div class=\"verb-meaning\">Mục đích chính của văn bản là gì?</div></div>\n            <div class=\"verb-pattern-item theme-purple\"><div class=\"verb-phrase\"><span class=\"hl-core-purple\">4. What is the main topic?</span></div><div class=\"verb-meaning\">Chủ đề trung tâm đang bàn tới là gì?</div></div>\n          </div>\n        </div>\n        <div class=\"slide-callout callout-gold\" style=\"margin-top: 14px;\">\n          <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-bullseye\"></i> 10 Mục đích giao tiếp công sở phổ biến nhất</span>\n          <div class=\"p6-table-wrap\" style=\"margin-top: 10px;\">\n            <table class=\"p6-table\">\n              <thead><tr><th>Mục đích</th><th>Nghĩa</th><th>Mục đích</th><th>Nghĩa</th></tr></thead>\n              <tbody>\n                <tr><td><strong>To inform</strong></td><td>Cung cấp thông tin</td><td><strong>To confirm</strong></td><td>Xác nhận (đơn hàng, lịch hẹn)</td></tr>\n                <tr><td><strong>To announce</strong></td><td>Thông báo (sự kiện, chính sách)</td><td><strong>To complain</strong></td><td>Phàn nàn, khiếu nại</td></tr>\n                <tr><td><strong>To request</strong></td><td>Yêu cầu, đề nghị</td><td><strong>To persuade</strong></td><td>Thuyết phục</td></tr>\n                <tr><td><strong>To invite</strong></td><td>Mời tham dự</td><td><strong>To promote</strong></td><td>Quảng bá sản phẩm / dịch vụ</td></tr>\n                <tr><td><strong>To apologize</strong></td><td>Xin lỗi (vì sự cố, chậm trễ)</td><td><strong>To remind</strong></td><td>Nhắc nhở (hạn chót, gia hạn)</td></tr>\n              </tbody>\n            </table>\n          </div>\n        </div>"
         },
         {
           "slide_index": 4,
-          "title": "VÍ DỤ THỰC HÀNH (TRÍCH COLLINS TR. 139)",
+          "title": "C. KỸ NĂNG SKIMMING (ĐỌC LƯỚT 5 VỊ TRÍ VÀNG)",
+          "is_html": true,
+          "html_content": "<div class=\"slide-callout\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-bolt\"></i> 5 Vị trí cần ưu tiên quét mắt trước khi chọn đáp án</span>\n          <div class=\"pos-tag-group\" style=\"margin-top: 10px;\">\n            <span class=\"pos-tag\">1. Tiêu đề / Dòng Subject</span>\n            <span class=\"pos-tag\">2. Câu mở đầu văn bản</span>\n            <span class=\"pos-tag\">3. Câu chủ đề từng đoạn</span>\n            <span class=\"pos-tag tag-gold\">4. Câu kết thúc (Call to Action)</span>\n            <span class=\"pos-tag tag-gold\">5. Từ khóa mục đích &amp; Ngày tháng</span>\n          </div>\n        </div>\n        <div class=\"slide-callout callout-green\" style=\"margin-top: 14px;\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-envelope-open-text\"></i> Ví dụ phân tích Skimming thực tế</span>\n          <div style=\"margin-top: 10px; padding: 12px 16px; border-radius: 10px; background: rgba(87, 144, 171, 0.12); border-left: 3.5px solid #5790AB; font-size: var(--fs-body); line-height: 1.7;\">\n            <strong>Subject:</strong> Changes to the Employee Training Schedule<br>\n            <em>Dear Employees, Please be informed that the training session originally scheduled for Monday has been postponed until Wednesday due to the instructor's unexpected absence.</em>\n          </div>\n          <div class=\"slide-grid-2\" style=\"margin-top: 12px;\">\n            <div class=\"verb-pattern-item\"><div class=\"verb-phrase\"><span class=\"hl-core\">Document type &amp; Topic</span></div><div class=\"verb-meaning\"><strong>E-mail</strong> • Thay đổi lịch đào tạo nhân viên</div></div>\n            <div class=\"verb-pattern-item theme-orange\"><div class=\"verb-phrase\"><span class=\"hl-vocab\">Purpose &amp; Main info</span></div><div class=\"verb-meaning\"><strong>To inform</strong> • Buổi đào tạo hoãn từ Thứ Hai sang Thứ Tư</div></div>\n          </div>\n        </div>"
+        },
+        {
+          "slide_index": 5,
+          "title": "D. PHÂN BIỆT SKIMMING VS. SCANNING TRONG PART 6",
+          "is_html": true,
+          "html_content": "<div class=\"p6-table-wrap\">\n          <table class=\"p6-table\">\n            <thead>\n              <tr><th>Tiêu chí</th><th>Skimming (Đọc lướt)</th><th>Scanning (Đọc tìm kiếm)</th></tr>\n            </thead>\n            <tbody>\n              <tr><td><strong>Mục tiêu</strong></td><td>Tìm <strong>ý chính</strong> &amp; mục đích tổng quát của văn bản</td><td>Tìm <strong>thông tin cụ thể</strong> phục vụ trực tiếp chỗ trống</td></tr>\n              <tr><td><strong>Đối tượng quét</strong></td><td>Tiêu đề, Subject, câu mở đầu, câu chủ đề, câu kết</td><td>Ngày tháng (<code>Date</code>), tên riêng, con số, từ nối, đại từ</td></tr>\n              <tr><td><strong>Ứng dụng Part 6</strong></td><td>Chọn đúng văn phong, sắc thái từ vựng, câu điền cả câu</td><td>Xác định mốc chia thì xuyên câu, dò danh từ gốc cho đại từ</td></tr>\n              <tr><td><strong>Tốc độ mục tiêu</strong></td><td>5–8 giây đầu trước khi làm bài</td><td>2–3 giây khi kiểm tra manh mối cụ thể quanh chỗ trống</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <div class=\"slide-callout callout-gold\" style=\"margin-top: 14px;\">\n          <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-graduation-cap\"></i> Mục tiêu cốt lõi khi làm Part 6</span>\n          <div style=\"margin-top: 6px; line-height: 1.75;\">\n            Học viên <strong>không cần dịch từng chữ</strong> hay dừng lại ở từ chuyên ngành lạ, nhưng <strong>bắt buộc phải nắm được văn bản đang nói về vấn đề gì</strong> trước khi chọn đáp án cho các câu từ vựng, chia thì và điền câu hoàn chỉnh.\n          </div>\n        </div>"
+        },
+        {
+          "slide_index": 6,
+          "title": "VÍ DỤ THỰC HÀNH: VẬN DỤNG ĐỌC LƯỚT NGỮ CẢNH",
           "is_example": true,
           "is_multi": false,
-          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 14px 18px;\">\n            <div style=\"margin-bottom: 8px;\"><span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-envelope-open-text\"></i> Ngữ cảnh thư khiếu nại gửi nhà cung cấp (Tool Right Products)</span></div>\n            <div style=\"font-size: var(--fs-body); color: var(--text-secondary); line-height: 1.65;\">\n              <em>\"I am writing to ask that you send replacement products as soon as possible for the 22 missing hammers and 17 damaged screwdrivers...\"</em><br>\n              <strong>Câu cần điền:</strong>\n            </div>\n          </div>\n          <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n            <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n              I trust that you will send the replacements before Friday of this week, as we need to <span class=\"blank-space\">_ _ _ _</span> merchandise for an upcoming sales event scheduled for the July 4 holiday week.\n            </div>\n          </div>",
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 14px 18px;\">\n          <div style=\"margin-bottom: 8px;\"><span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-envelope-open-text\"></i> Trích đoạn thư gửi nhà cung cấp (Tool Right Products)</span></div>\n          <div style=\"font-size: var(--fs-body); color: var(--text-secondary); line-height: 1.65;\">\n            <em>\"I am writing to ask that you send replacement products as soon as possible for the 22 missing hammers and 17 damaged screwdrivers that we are returning in a separate package.\"</em>\n          </div>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n            I trust that you will send the replacements before Friday of this week, as we need to <span class=\"blank-space\">_ _ _ _</span> merchandise for an upcoming sales event scheduled for the July 4 holiday week.\n          </div>\n        </div>",
           "options": {
             "A": "refuse",
             "B": "restock",
@@ -41,7 +53,7 @@ const toeicPart6Data = {
             "D": "reward"
           },
           "correct_answer": "B",
-          "explanation_html": "Đọc lướt ngữ cảnh: cửa hàng (<em>Hill Brothers Hardware</em>) đang bị thiếu hàng do lô hàng lỗi và chuẩn bị có đợt khuyến mãi lớn (<em>upcoming sales event</em>) ➔ họ cần <strong>bổ sung lại hàng hóa vào kho</strong> ➔ chọn <strong class=\"hl-green\">B. restock</strong> (nhập thêm hàng).<br>• Loại A (từ chối), C (ghi chép), D (thưởng)."
+          "explanation_html": "• Đọc lướt ngữ cảnh: cửa hàng đang thiếu hàng do lô hàng lỗi (<em>missing hammers, damaged screwdrivers</em>) và sắp có đợt khuyến mãi (<em>upcoming sales event</em>) ➔ cần <strong>bổ sung lại hàng vào kho</strong>.<br>➔ Chọn <strong class=\"hl-green\">B. restock</strong> (nhập thêm hàng).<br>• Loại A (<em>refuse</em>: từ chối), C (<em>record</em>: ghi chép), D (<em>reward</em>: thưởng) vì lệch hoàn toàn mục đích văn bản."
         }
       ],
       "questions": [
@@ -54,18 +66,18 @@ const toeicPart6Data = {
             "D": "Thank you for dining with us at Lakeside Bistro last evening."
           },
           "answer": "B",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Loại văn bản là <strong>Memo nội bộ về chính sách đỗ xe (parking policy)</strong> → câu mở đầu phải thông báo quy định đỗ xe mới cho nhân viên (<code>staff vehicles</code>, <code>parking permit</code>).<br>- Các đáp án A (hộ chiếu/sân bay), C (quảng cáo giảm giá), D (nhà hàng) đều lệch hẳn loại văn bản."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Loại văn bản là <strong>Memo nội bộ về chính sách đỗ xe (parking policy)</strong> → câu mở đầu phải thông báo quy định đỗ xe mới cho nhân viên (<code>staff vehicles</code>, <code>parking permit</code>).<br>• Loại A (sân bay), C (quảng cáo bán lẻ), D (nhà hàng) vì lệch hoàn toàn loại văn bản và đối tượng người đọc."
         },
         {
-          "question": "When skimming a Part 6 email before answering questions, which element gives you the fastest clue about the main topic?",
+          "question": "Read the opening of an e-mail: 'Subject: Invoice #4082 Overdue — Dear Ms. Park, This is a friendly note that payment for your March order was due last Friday.' What is the main purpose of this e-mail?",
           "options": {
-            "A": "The Subject line and opening sentence",
-            "B": "Every adjective in the second paragraph",
-            "C": "The sender's street postal code",
-            "D": "All prepositions in the closing line"
+            "A": "To promote a new product line",
+            "B": "To remind a client about a late payment",
+            "C": "To apologize for a shipping delay",
+            "D": "To invite staff to a conference"
           },
-          "answer": "A",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Với <strong>E-mail</strong>, dòng tiêu đề (<code>Subject line</code>) và câu mở đầu luôn tóm tắt ngay mục đích chính của bức thư chỉ trong 3–5 giây đọc lướt."
+          "answer": "B",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Dòng <code>Subject: Invoice #4082 Overdue</code> (Hóa đơn quá hạn) và cụm <code>friendly note that payment ... was due</code> cho thấy mục đích là <strong>To remind</strong> (nhắc nhở thanh toán quá hạn).<br>• Loại A (quảng bá), C (xin lỗi giao chậm), D (mời hội nghị)."
         },
         {
           "question": "Read the excerpt from a product instruction guide: 'First, remove the protective film. Next, ______ the battery pack until it clicks securely into place.'",
@@ -76,10 +88,10 @@ const toeicPart6Data = {
             "D": "insert"
           },
           "answer": "D",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. insert</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Dạng văn bản là <strong>Instructions (Hướng dẫn các bước)</strong> với dấu hiệu <code>First, remove... Next, ______</code> → sử dụng <strong>câu mệnh lệnh động từ nguyên mẫu (V0)</strong> song hành với <code>remove</code> → chọn <strong class=\"hl-vocab\">insert</strong> (lắp vào)."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. insert</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Văn bản thuộc dạng <strong>Instructions (Hướng dẫn các bước)</strong> với chuỗi mệnh lệnh <code>First, remove... Next, ______</code> → cần động từ nguyên mẫu (<code>V0</code>) song hành với <code>remove</code> → chọn <strong class=\"hl-vocab\">insert</strong>.<br>• Loại A (V-ed), B (V-ing), C (danh từ)."
         },
         {
-          "question": "Read the excerpt from a notice: 'The downtown library will close early at 4:00 P.M. this Thursday for scheduled system ______. Regular hours will resume on Friday.'",
+          "question": "Read the excerpt from a public notice: 'The downtown library will close early at 4:00 P.M. this Thursday for scheduled system ______. Regular hours will resume on Friday.'",
           "options": {
             "A": "vacation",
             "B": "applause",
@@ -87,38 +99,81 @@ const toeicPart6Data = {
             "D": "souvenirs"
           },
           "answer": "C",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. maintenance</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Văn bản là <strong>Notice (Thông báo đóng cửa sớm)</strong> kết hợp cụm từ quen thuộc <code>scheduled system maintenance</code> (bảo trì hệ thống theo lịch trình) → chọn <strong class=\"hl-vocab\">maintenance</strong>."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. maintenance</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Dạng <strong>Notice (Thông báo đóng cửa sớm)</strong> thường đi với cụm chuẩn <code>scheduled system maintenance</code> (bảo trì hệ thống theo lịch trình) → chọn <strong class=\"hl-vocab\">maintenance</strong>.<br>• Loại A (kỳ nghỉ), B (tiếng vỗ tay), D (quà lưu niệm)."
+        },
+        {
+          "question": "When you quickly scan a Part 6 e-mail specifically to find the sending date ('Date: May 10') so you can choose the correct verb tense, which reading skill are you using?",
+          "options": {
+            "A": "Scanning",
+            "B": "Word-by-word translation",
+            "C": "Proofreading",
+            "D": "Summarizing"
+          },
+          "answer": "A",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. Scanning</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• <strong>Scanning</strong> là kỹ thuật đọc tìm kiếm thông tin cụ thể (ngày tháng, con số, tên riêng, mốc thời gian) để giải quyết nhanh câu hỏi.<br>• Loại B (dịch từng chữ — làm chậm giờ), C (hiệu đính), D (tóm tắt)."
+        },
+        {
+          "question": "Read the excerpt from a business article: 'SEATTLE (May 4) — Apex Robotics ______ plans yesterday to open a new research center employing 200 engineers.'",
+          "options": {
+            "A": "announces",
+            "B": "announced",
+            "C": "will announce",
+            "D": "is announcing"
+          },
+          "answer": "B",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. announced</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Văn bản là <strong>Article (Bài báo tin tức)</strong> mở đầu bằng địa danh–ngày tháng (<code>SEATTLE (May 4)</code>) kèm trạng từ <code>yesterday</code> → chia Quá khứ đơn <strong class=\"hl-vocab\">announced</strong>.<br>• Loại A, C, D vì sai mốc thời gian quá khứ."
         }
       ]
     },
     {
       "id": 2,
-      "title": "CHIA THÌ & DẤU HIỆU THỜI GIAN XUYÊN CÂU",
+      "title": "CHIA THÌ XUYÊN CÂU (VERB TENSE IN CONTEXT)",
       "slides": [
         {
           "slide_index": 1,
-          "title": "CHUYÊN ĐỀ 02: BẪY MỐC THỜI GIAN XUYÊN CÂU",
+          "title": "CHUYÊN ĐỀ 02: CHIA THÌ XUYÊN CÂU TRONG VĂN BẢN",
           "is_html": true,
-          "html_content": "<div style=\"text-align: center; margin-top: 12px; padding: 20px 16px;\">\n            <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 16px;\">\n              <i class=\"fa-solid fa-clock-rotate-left\"></i>\n            </div>\n            <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 12px;\">DẤU HIỆU THỜI GIAN XUYÊN CÂU</h2>\n            <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 640px; margin: 0 auto 20px auto; line-height: 1.75; text-align: center !important;\">\n              Khác với Part 5 (dấu hiệu thì nằm ngay trong câu), ở <strong>Part 6 ETS 2024–2026</strong>, dấu hiệu thời gian thường nằm ở <strong>câu liền trước, câu liền sau</strong> hoặc <strong>dòng ngày gửi (Date)</strong> của email/thư!\n            </p>\n            <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n              <span class=\"pos-tag\">Quá khứ (Past)</span>\n              <span class=\"pos-tag tag-gold\">Hiện tại / Quy định (Present)</span>\n              <span class=\"pos-tag\">Tương lai / Lịch trình (Future)</span>\n            </div>\n          </div>"
+          "html_content": "<div style=\"text-align: center; margin-top: 10px; padding: 18px 16px;\">\n          <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 14px;\">\n            <i class=\"fa-solid fa-clock-rotate-left\"></i>\n          </div>\n          <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 10px;\">CHIA THÌ XUYÊN CÂU (TIMELINE)</h2>\n          <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 680px; margin: 0 auto 18px auto; line-height: 1.75; text-align: center !important;\">\n            Chuyên đề này <strong>không dạy lại công thức 12 thì cơ bản</strong> (ôn lại tại <strong>PART 05 – CĐ 02</strong>), mà tập trung vào đặc sản của Part 6: xác định <strong>mối quan hệ thời gian (Timeline)</strong> giữa nhiều câu liên tiếp và đối chiếu ngày gửi văn bản (<code>Date</code>).\n          </p>\n          <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n            <span class=\"pos-tag\">Quá khứ ➔ Hiện tại</span>\n            <span class=\"pos-tag tag-gold\">Hiện tại ➔ Tương lai</span>\n            <span class=\"pos-tag\">Quá khứ ➔ Quá khứ hoàn thành</span>\n          </div>\n        </div>"
         },
         {
           "slide_index": 2,
-          "title": "I. 3 MỐC THỜI GIAN XUYÊN CÂU TRỌNG TÂM TRONG PART 6",
+          "title": "A. BẢNG DẤU HIỆU THỜI GIAN XUYÊN CÂU TRONG VĂN BẢN",
           "is_html": true,
-          "html_content": "<div class=\"slide-callout\" style=\"margin-bottom: 14px; padding: 12px 16px;\">\n            <i class=\"fa-solid fa-rotate-left\" style=\"color: var(--color-cyan);\"></i> <strong>Ôn công thức 12 thì cơ bản tại PART 05 – CĐ 02.</strong> Ở Part 6, trọng tâm là <strong>đối chiếu mốc thời gian giữa các câu liền kề</strong>:\n          </div>\n          <div class=\"slide-grid-3\">\n            <div class=\"tense-card\">\n              <div class=\"tense-header\"><span class=\"tense-name\"><i class=\"fa-solid fa-backward\" style=\"color: var(--color-cyan);\"></i> QUÁ KHỨ &amp; QKHT</span></div>\n              <div class=\"tense-formula\">V-ed / V2 • had + V3</div>\n              <div style=\"font-size: var(--fs-body); line-height: 1.7; margin-top: 4px;\">\n                • Câu trước chia <strong>V-ed</strong> hoặc nhắc mốc đã qua (<code>last month</code>, <code>in 2021</code>)<br>\n                • Hồi chiếu về việc xảy ra <em>trước</em> mốc quá khứ đó: <code>previously</code>, <code>prior to that</code>, <code>by that time</code> ➔ <strong>had + V3</strong>\n              </div>\n            </div>\n            <div class=\"tense-card tense-gold\">\n              <div class=\"tense-header\"><span class=\"tense-name\"><i class=\"fa-solid fa-repeat\" style=\"color: var(--color-gold);\"></i> HIỆN TẠI &amp; HTHT</span></div>\n              <div class=\"tense-formula\">V0 / V-s(es) • has/have + V3</div>\n              <div style=\"font-size: var(--fs-body); line-height: 1.7; margin-top: 4px;\">\n                • Quy trình / chính sách đang áp dụng (<code>currently</code>, <code>come standard</code>) ➔ <strong>Hiện tại đơn</strong><br>\n                • Nối từ mốc quá khứ ở câu trước đến nay: <code>since then</code>, <code>so far</code>, <code>over the past year</code> ➔ <strong>has/have + V3</strong>\n              </div>\n            </div>\n            <div class=\"tense-card tense-green\">\n              <div class=\"tense-header\"><span class=\"tense-name\"><i class=\"fa-solid fa-forward\" style=\"color: var(--color-success);\"></i> TƯƠNG LAI &amp; LỊCH TRÌNH</span></div>\n              <div class=\"tense-formula\">will + V0 • will have + V3</div>\n              <div style=\"font-size: var(--fs-body); line-height: 1.7; margin-top: 4px;\">\n                • Sự kiện diễn ra sau ngày gửi (<code>Date</code>) hoặc có <code>next pay period</code>, <code>upcoming</code> ➔ <strong>will + V0 / be scheduled to</strong><br>\n                • Hoàn tất trước mốc tương lai (<code>by + mốc tương lai</code>) ➔ <strong>will have + V3</strong>\n              </div>\n            </div>\n          </div>"
+          "html_content": "<div class=\"p6-table-wrap\">\n          <table class=\"p6-table\">\n            <thead>\n              <tr><th>Dấu hiệu thời gian</th><th>Thì thường gặp</th><th>Ví dụ trong văn bản TOEIC</th></tr>\n            </thead>\n            <tbody>\n              <tr><td><code>Yesterday, last week, in 2010</code></td><td><strong>Past Simple</strong></td><td><em>The company launched a product last week.</em></td></tr>\n              <tr><td><code>Since then, for, recently, lately</code></td><td><strong>Present Perfect</strong></td><td><em>The company has recently expanded.</em></td></tr>\n              <tr><td><code>Currently, at present</code></td><td><strong>Present Continuous / Simple</strong></td><td><em>We are currently hiring new engineers.</em></td></tr>\n              <tr><td><code>Tomorrow, next week, upcoming</code></td><td><strong>Future (will V0 / be V-ing)</strong></td><td><em>The meeting will take place next week.</em></td></tr>\n              <tr><td><code>Previously, prior to that, before + QKĐ</code></td><td><strong>Past Perfect (had V3)</strong></td><td><em>Before he joined us, he had worked in Tokyo.</em></td></tr>\n              <tr><td><code>By the end of this year / by + TL</code></td><td><strong>Future Perfect (will have V3)</strong></td><td><em>By December, we will have completed the project.</em></td></tr>\n            </tbody>\n          </table>\n        </div>\n        <div class=\"slide-callout\" style=\"margin-top: 12px; padding: 12px 16px;\">\n          <i class=\"fa-solid fa-rotate-left\" style=\"color: var(--color-cyan);\"></i> <strong>Ghi chú ôn tập:</strong> Nếu chưa chắc công thức chia từng thì hay dấu hiệu cơ bản, bấm ôn nhanh <span class=\"pos-tag\" style=\"cursor:pointer; margin-left:6px;\" onclick=\"document.querySelector('.submenu-item[data-id=&quot;2&quot;]').click()\">PART 05 – CĐ 02: Động từ &amp; Các thì</span>\n        </div>"
         },
         {
           "slide_index": 3,
-          "title": "II. BẪY ĐẶC SẢN ETS: SOI NGÀY GỬI & THÌ CÂU LÂN CẬN",
+          "title": "B. 3 MỐI QUAN HỆ THỜI GIAN XUYÊN CÂU KINH ĐIỂN",
           "is_html": true,
-          "html_content": "<div class=\"slide-callout\">\n            <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-calendar-check\"></i> Mẹo 1: Đối chiếu ngày gửi (Date) với ngày trong bài</span>\n            <div style=\"margin-top: 8px; line-height: 1.8;\">\n              Ví dụ: Email đề <code>Date: May 10</code>.<br>\n              • Sự kiện diễn ra vào <code>May 2</code> ➔ đã xảy ra ➔ chia <strong>Quá khứ đơn (V-ed)</strong>.<br>\n              • Sự kiện diễn ra vào <code>May 25</code> ➔ chưa xảy ra ➔ chia <strong>Tương lai (will V0 / is scheduled to)</strong>.\n            </div>\n          </div>\n          <div class=\"slide-callout callout-gold\" style=\"margin-top: 14px;\">\n            <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-link\"></i> Mẹo 2: Phối hợp thì với động từ câu liền kề</span>\n            <div style=\"margin-top: 8px; line-height: 1.8;\">\n              • Trong <strong>đề ETS 2024 Test 1 (Câu 146)</strong>: Câu sau viết <em>\"All these services <strong>come</strong> standard in every package\"</em> (hiện tại đơn chỉ dịch vụ tiêu chuẩn) ➔ câu trước <em>\"once the photo shoot is over, every image <strong>receives</strong> expert editing\"</em> cũng chia <strong>Hiện tại đơn</strong>!\n            </div>\n          </div>"
+          "html_content": "<div class=\"slide-grid-3\">\n          <div class=\"tense-card\">\n            <div class=\"tense-header\"><span class=\"tense-name\">1. Quá khứ ➔ Hiện tại</span></div>\n            <div class=\"tense-formula\">V-ed ➔ Since then, has/have V3</div>\n            <div style=\"font-size: var(--fs-body); line-height: 1.65; margin-top: 6px;\">\n              Sự kiện mở đầu trong quá khứ và kết quả kéo dài đến hiện tại.<br>\n              <em>VD: The firm <strong>was established</strong> in 2010. <strong>Since then</strong>, it <strong>has grown</strong> rapidly.</em>\n            </div>\n          </div>\n          <div class=\"tense-card tense-gold\">\n            <div class=\"tense-header\"><span class=\"tense-name\">2. Hiện tại ➔ Tương lai</span></div>\n            <div class=\"tense-formula\">Currently ➔ next Friday, will V0</div>\n            <div style=\"font-size: var(--fs-body); line-height: 1.65; margin-top: 6px;\">\n              Tình hình chuẩn bị ở hiện tại dẫn tới sự kiện sắp diễn ra.<br>\n              <em>VD: We are <strong>currently</strong> preparing for the conference. The event <strong>will take place</strong> next Friday.</em>\n            </div>\n          </div>\n          <div class=\"tense-card tense-green\">\n            <div class=\"tense-header\"><span class=\"tense-name\">3. Quá khứ ➔ QK Hoàn thành</span></div>\n            <div class=\"tense-formula\">When + V-ed ➔ had + V3</div>\n            <div style=\"font-size: var(--fs-body); line-height: 1.65; margin-top: 6px;\">\n              Hành động xảy ra <strong>trước</strong> một mốc quá khứ đã nêu.<br>\n              <em>VD: When the manager <strong>arrived</strong>, the employees <strong>had started</strong> the meeting.</em>\n            </div>\n          </div>\n        </div>\n        <div class=\"slide-callout callout-gold\" style=\"margin-top: 14px;\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-calendar-check\"></i> Mẹo đối chiếu ngày gửi (Date) trong Email / Thư ETS 2024</span>\n          <div style=\"margin-top: 6px; line-height: 1.75;\">\n            Nếu đầu thư ghi <code>Date: May 10</code>: sự kiện ngày <code>May 2</code> ➔ chia <strong>Quá khứ đơn</strong>; sự kiện ngày <code>May 25</code> ➔ chia <strong>Tương lai (will V0 / is scheduled to / is hosting)</strong>.\n          </div>\n        </div>"
         },
         {
           "slide_index": 4,
-          "title": "VÍ DỤ THỰC HÀNH (TRÍCH COLLINS TR. 142)",
+          "title": "C. NHỮNG BẪY CẦN TRÁNH & NGUYÊN TẮC SƯ PHẠM",
+          "is_html": true,
+          "html_content": "<div class=\"slide-callout\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-scale-balanced\"></i> 3 Điểm phân biệt bắt buộc trong Part 6</span>\n          <ul class=\"p6-compact-list\">\n            <li><strong>Present Perfect vs. Past Simple:</strong> Có mốc thời gian quá khứ khép kín (<em>last month, in 2021</em>) ➔ <code>V-ed</code>. Nối từ quá khứ đến hiện tại (<em>since then, over the past five years, recently</em>) ➔ <code>has/have V3</code> (hoặc <code>has been V-ing</code> nếu nhấn mạnh sự liên tục — như ETS 2024 Test 03 Q132: <em>has been mentoring</em>).</li>\n            <li><strong>Past Simple vs. Past Perfect:</strong> Xác định rõ trình tự 2 sự kiện quá khứ: việc xảy ra <strong>trước</strong> dùng <code>had V3</code>, việc xảy ra <strong>sau</strong> dùng <code>V-ed</code>.</li>\n            <li><strong>Hiện tại đơn chỉ quy định &amp; Hiện tại tiếp diễn chỉ lịch trình:</strong> Dịch vụ tiêu chuẩn dùng Hiện tại đơn (ETS 2024 Test 01 Q146: <em>every image <strong>receives</strong> expert editing</em>); sự kiện đã ấn định lịch sắp diễn ra có thể dùng <code>is hosting / are attending</code> (ETS 2024 Test 05 &amp; 07).</li>\n          </ul>\n        </div>\n        <div class=\"slide-callout callout-red\" style=\"margin-top: 14px;\">\n          <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-triangle-exclamation\"></i> Lưu ý cốt lõi</span>\n          <div style=\"margin-top: 6px; line-height: 1.75;\">\n            <strong>KHÔNG bao giờ ép toàn bộ đoạn văn phải dùng chung một thì!</strong> Một đoạn Email hoàn toàn có thể mở đầu bằng Quá khứ (kể sự cố tuần trước), giữa đoạn dùng Hiện tại (tình trạng hiện nay), và cuối đoạn dùng Tương lai (hướng khắc phục tuần tới).\n          </div>\n        </div>"
+        },
+        {
+          "slide_index": 5,
+          "title": "VÍ DỤ THỰC HÀNH 01",
           "is_example": true,
           "is_multi": false,
-          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n            <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-clock\"></i> Đọc kỹ ngữ cảnh và mốc thời gian trong câu để chia đúng thì động từ</span>\n          </div>\n          <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n            <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n              I am happy to announce a department-wide bonus for all front desk employees. The extra amount <span class=\"blank-space\">_ _ _ _</span> on the paycheck for the next pay period.\n            </div>\n          </div>",
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-clock\"></i> Đọc kỹ hai câu liên tiếp để xác định mốc thời gian và chia thì chính xác</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n            The company was established in 2010. Since then, it <span class=\"blank-space\">_ _ _ _</span> rapidly in the international market.\n          </div>\n        </div>",
+          "options": {
+            "A": "grew",
+            "B": "has grown",
+            "C": "will grow",
+            "D": "is growing"
+          },
+          "correct_answer": "B",
+          "explanation_html": "• Câu 1 nêu mốc thành lập trong quá khứ (<code>was established in 2010</code>).<br>• Câu 2 bắt đầu bằng cụm nối thời gian <code>Since then</code> (kể từ thời điểm năm 2010 đến hiện tại) ➔ bắt buộc chia thì <strong>Hiện tại hoàn thành</strong>.<br>➔ Chọn <strong class=\"hl-green\">B. has grown</strong>. Loại A (chỉ mốc quá khứ đã chấm dứt), C (tương lai), D (đang diễn ra nhất thời)."
+        },
+        {
+          "slide_index": 6,
+          "title": "VÍ DỤ THỰC HÀNH 02",
+          "is_example": true,
+          "is_multi": false,
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-purple\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-clock\"></i> Phân tích dòng thời gian giữa hai câu để chọn thì phù hợp</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n            I am happy to announce a department-wide bonus for all front desk employees. The extra amount <span class=\"blank-space\">_ _ _ _</span> on the paycheck for the next pay period.\n          </div>\n        </div>",
           "options": {
             "A": "to appear",
             "B": "appeared",
@@ -126,7 +181,7 @@ const toeicPart6Data = {
             "D": "will have appeared"
           },
           "correct_answer": "C",
-          "explanation_html": "• Câu cần động từ chính (loại A).<br>• Dấu hiệu <code>for the next pay period</code> (kỳ lương sắp tới) chỉ hành động sẽ xảy ra trong tương lai (không có mốc 'by + thời điểm tương lai' nên loại D).<br>➔ Chọn thì tương lai đơn: <strong class=\"hl-green\">C. will appear</strong>."
+          "explanation_html": "• Câu cần động từ chính chia thì (loại A).<br>• Mốc <code>for the next pay period</code> (kỳ trả lương sắp tới) chỉ hành động sẽ diễn ra trong tương lai (không có mốc hoàn tất <em>by + thời điểm tương lai</em> nên loại D).<br>➔ Chọn <strong class=\"hl-green\">C. will appear</strong>."
         }
       ],
       "questions": [
@@ -139,7 +194,7 @@ const toeicPart6Data = {
             "D": "was concluding"
           },
           "answer": "B",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. will conclude</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Ngày gửi thông báo là <code>April 4</code>, ngày hoàn tất là <code>April 18</code> (trong tương lai) → bắt buộc chia thì tương lai đơn <strong class=\"hl-vocab\">will conclude</strong>."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. will conclude</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Đối chiếu ngày gửi thông báo (<code>April 4</code>) với ngày sự kiện (<code>April 18</code>) → sự việc ở tương lai → chọn <strong class=\"hl-vocab\">will conclude</strong>.<br>• Loại A, C, D vì đều mang mốc quá khứ / đã hoàn thành."
         },
         {
           "question": "Last month, our engineering division launched a redesigned mobile app. Within just two weeks, over 50,000 customers ______ the new version.",
@@ -150,18 +205,18 @@ const toeicPart6Data = {
             "D": "are downloading"
           },
           "answer": "C",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. downloaded</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Câu liền trước có mốc <code>Last month</code> và động từ quá khứ <code>launched</code> → sự việc trong vòng 2 tuần sau đó đã xảy ra trong quá khứ → chọn <strong class=\"hl-vocab\">downloaded</strong>."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. downloaded</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Câu trước nêu mốc quá khứ khép kín (<code>Last month</code>, <code>launched</code>) → hành động xảy ra trong 2 tuần sau đó đã hoàn tất trong quá khứ → chọn <strong class=\"hl-vocab\">downloaded</strong>."
         },
         {
-          "question": "Once a customer submits an online return request, our warehouse team immediately ______ a prepaid shipping label. All return shipments are processed within 24 hours.",
+          "question": "When the regional manager arrived at the branch office, the staff ______ the quarterly inventory audit.",
           "options": {
-            "A": "issues",
-            "B": "issued",
-            "C": "had issued",
-            "D": "was issuing"
+            "A": "had already finished",
+            "B": "will finish",
+            "C": "have finished",
+            "D": "finish"
           },
           "answer": "A",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. issues</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Hai câu cùng mô tả quy trình vận hành tiêu chuẩn hiện hành (<code>submits</code>, <code>are processed</code>) → chia Hiện tại đơn với chủ ngữ số ít <code>our warehouse team</code> → chọn <strong class=\"hl-vocab\">issues</strong>."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. had already finished</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Mệnh đề thời gian <code>When the regional manager arrived</code> (Quá khứ đơn) làm mốc → hành động hoàn tất kiểm kê diễn ra <strong>trước</strong> thời điểm đó → dùng Quá khứ hoàn thành <strong class=\"hl-vocab\">had already finished</strong>."
         },
         {
           "question": "Ms. Rivera joined Apex Consulting in 2021 as a junior analyst. Since then, she ______ three major international accounts.",
@@ -172,61 +227,95 @@ const toeicPart6Data = {
             "D": "has managed"
           },
           "answer": "D",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. has managed</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Cụm dấu hiệu <code>Since then</code> (kể từ thời điểm năm 2021 được nhắc ở câu trước cho đến hiện tại) → dấu hiệu kinh điển của thì <strong>Hiện tại hoàn thành</strong> → chọn <strong class=\"hl-vocab\">has managed</strong>."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. has managed</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cụm <code>Since then</code> nối mốc quá khứ (<code>in 2021</code> ở câu trước) kéo dài đến hiện tại → dấu hiệu chuẩn của Hiện tại hoàn thành → chọn <strong class=\"hl-vocab\">has managed</strong>."
+        },
+        {
+          "question": "Once a customer submits an online return request, our warehouse team immediately ______ a prepaid shipping label. All return shipments are processed within 24 hours.",
+          "options": {
+            "A": "issues",
+            "B": "issued",
+            "C": "had issued",
+            "D": "was issuing"
+          },
+          "answer": "A",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. issues</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Hai câu mô tả quy trình vận hành tiêu chuẩn hiện hành (<code>submits</code>, <code>are processed</code>) → chia Hiện tại đơn hòa hợp với chủ ngữ số ít <code>our warehouse team</code> → chọn <strong class=\"hl-vocab\">issues</strong>."
+        },
+        {
+          "question": "Construction on the west-wing laboratories is progressing ahead of schedule. By the end of next month, contractors ______ installing all ventilation units.",
+          "options": {
+            "A": "completed",
+            "B": "have completed",
+            "C": "will have completed",
+            "D": "are completing"
+          },
+          "answer": "C",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. will have completed</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Dấu hiệu kinh điển <code>By the end of next month</code> (tính đến trước cuối tháng sau — mốc hoàn thành trong tương lai) → chọn Tương lai hoàn thành <strong class=\"hl-vocab\">will have completed</strong>."
         }
       ]
     },
     {
       "id": 3,
-      "title": "TỪ NỐI CHUYỂN Ý & LIÊN KẾT MẠCH VĂN (TRANSITIONS)",
+      "title": "TỪ NỐI CHUYỂN Ý & QUAN HỆ LOGIC (TRANSITION SIGNALS)",
       "slides": [
         {
           "slide_index": 1,
-          "title": "CHUYÊN ĐỀ 03: TỪ NỐI CHUYỂN Ý (TRANSITIONS)",
+          "title": "CHUYÊN ĐỀ 03: TỪ NỐI CHUYỂN Ý TRONG PART 6",
           "is_html": true,
-          "html_content": "<div style=\"text-align: center; margin-top: 12px; padding: 20px 16px;\">\n            <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 16px;\">\n              <i class=\"fa-solid fa-diagram-project\"></i>\n            </div>\n            <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 12px;\">TỪ NỐI CHUYỂN Ý PART 6</h2>\n            <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 640px; margin: 0 auto 20px auto; line-height: 1.75; text-align: center !important;\">\n              Trong Part 6, chỗ trống đứng <strong>đầu câu ngay trước dấu phẩy</strong> (<code>______, S + V</code>) gần như chắc chắn kiểm tra <strong>Trạng từ liên kết (Transition Adverbs)</strong> nối logic giữa câu trước và câu sau.\n            </p>\n            <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n              <span class=\"pos-tag\">Nguyên nhân – Kết quả</span>\n              <span class=\"pos-tag\">Trình tự thời gian</span>\n              <span class=\"pos-tag tag-gold\">Bổ sung / Nhấn mạnh</span>\n              <span class=\"pos-tag tag-pink\">Tương phản / Điều kiện ngược</span>\n            </div>\n          </div>"
+          "html_content": "<div style=\"text-align: center; margin-top: 10px; padding: 18px 16px;\">\n          <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 14px;\">\n            <i class=\"fa-solid fa-diagram-project\"></i>\n          </div>\n          <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 10px;\">TỪ NỐI CHUYỂN Ý (TRANSITIONS)</h2>\n          <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 680px; margin: 0 auto 18px auto; line-height: 1.75; text-align: center !important;\">\n            Đây là một trong những chuyên đề xuất hiện dày đặc nhất trong Part 6 (có mặt ở <strong>9/10 đề ETS 2024</strong>). Thay vì chỉ học vẹt nghĩa tiếng Việt, học viên phải xác định đúng <strong>quan hệ logic giữa câu trước và câu sau</strong>.\n          </p>\n          <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n            <span class=\"pos-tag\">7 Nhóm Từ nối cốt lõi</span>\n            <span class=\"pos-tag tag-gold\">Phân biệt 8 từ dễ nhầm</span>\n            <span class=\"pos-tag tag-pink\">Quy trình 4 bước &amp; 4 lỗi sai</span>\n          </div>\n        </div>"
         },
         {
           "slide_index": 2,
-          "title": "I. NHÓM 1 & 2: NGUYÊN NHÂN – KẾT QUẢ & TRÌNH TỰ",
+          "title": "A. 3 NHÓM TỪ NỐI RA THI NHIỀU NHẤT (NHÓM 1–3)",
           "is_html": true,
-          "html_content": "<div class=\"slide-callout\">\n            <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-arrow-right-long\"></i> 1. Nguyên nhân – Kết quả (Cause & Effect)</span>\n            <div class=\"pos-tag-group\" style=\"margin-top: 10px;\">\n              <span class=\"pos-tag\">Therefore</span>\n              <span class=\"pos-tag\">Consequently</span>\n              <span class=\"pos-tag\">Accordingly</span>\n              <span class=\"pos-tag\">Thus</span>\n              <span class=\"pos-tag\">As a result</span>\n              <span class=\"pos-tag\">For this reason</span>\n              <span class=\"pos-tag tag-gold\">Due to / Because of (+ N)</span>\n            </div>\n            <div style=\"margin-top: 10px; font-style: italic; color: var(--text-secondary);\">\n              <strong>Ví dụ:</strong> <strong>Due to</strong> the change in management, we will be closing two offices. <strong>Consequently</strong>, sales have fallen.\n            </div>\n          </div>\n          <div class=\"slide-callout callout-gold\" style=\"margin-top: 14px;\">\n            <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-list-ol\"></i> 2. Trình tự thời gian (Sequence)</span>\n            <div class=\"pos-tag-group\" style=\"margin-top: 10px;\">\n              <span class=\"pos-tag\">First / Second / Next</span>\n              <span class=\"pos-tag\">Then / Afterward</span>\n              <span class=\"pos-tag\">Eventually</span>\n              <span class=\"pos-tag\">Meanwhile</span>\n              <span class=\"pos-tag tag-gold\">Prior to (+ N/V-ing)</span>\n            </div>\n            <div style=\"margin-top: 10px; font-style: italic; color: var(--text-secondary);\">\n              <strong>Ví dụ:</strong> <strong>First</strong>, complete the online registration form. <strong>Afterward</strong>, submit your payment receipt. <strong>Eventually</strong>, you will receive an official confirmation e-mail.\n            </div>\n          </div>"
+          "html_content": "<div class=\"slide-grid-3\">\n          <div class=\"tense-card tense-green\">\n            <div class=\"tense-header\"><span class=\"tense-name\">1. Addition (Bổ sung)</span></div>\n            <div style=\"font-size: var(--fs-body); line-height: 1.75; margin-top: 6px;\">\n              • <code>Moreover</code> — Hơn nữa<br>\n              • <code>Furthermore</code> — Hơn nữa<br>\n              • <code>In addition</code> — Ngoài ra<br>\n              • <code>Additionally</code> — Thêm vào đó<br>\n              • <code>Besides</code> — Bên cạnh đó<br>\n              • <code>Also / Similarly</code> — Cũng / Tương tự\n            </div>\n          </div>\n          <div class=\"tense-card\" style=\"border-top: 3px solid #ef4444;\">\n            <div class=\"tense-header\"><span class=\"tense-name\">2. Contrast (Tương phản)</span></div>\n            <div style=\"font-size: var(--fs-body); line-height: 1.75; margin-top: 6px;\">\n              • <code>However</code> — Tuy nhiên<br>\n              • <code>Nevertheless</code> — Tuy vậy<br>\n              • <code>Nonetheless</code> — Tuy nhiên<br>\n              • <code>In contrast</code> — Ngược lại<br>\n              • <code>On the other hand</code> — Mặt khác<br>\n              • <code>Instead / Even so</code> — Thay vào đó / Dù vậy\n            </div>\n          </div>\n          <div class=\"tense-card tense-gold\">\n            <div class=\"tense-header\"><span class=\"tense-name\">3. Cause &amp; Effect (Kết quả)</span></div>\n            <div style=\"font-size: var(--fs-body); line-height: 1.75; margin-top: 6px;\">\n              • <code>Therefore</code> — Vì vậy<br>\n              • <code>Consequently</code> — Do đó<br>\n              • <code>As a result</code> — Kết quả là<br>\n              • <code>Thus</code> — Vì vậy<br>\n              • <code>Accordingly</code> — Theo đó<br>\n              • <code>Hence</code> — Do đó\n            </div>\n          </div>\n        </div>"
         },
         {
           "slide_index": 3,
-          "title": "II. NHÓM 3 & 4: BỔ SUNG / NHẤN MẠNH & TƯƠNG PHẢN",
+          "title": "A. 4 NHÓM TỪ NỐI MỞ RỘNG & ĐẶC SẢN ETS 2024 (NHÓM 4–7)",
           "is_html": true,
-          "html_content": "<div class=\"slide-callout callout-green\">\n            <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-plus\"></i> 3. Bổ sung / Tương đồng / Nhấn mạnh (Same Line of Thinking)</span>\n            <div class=\"pos-tag-group\" style=\"margin-top: 10px;\">\n              <span class=\"pos-tag\">Additionally / In addition</span>\n              <span class=\"pos-tag\">Furthermore / Moreover</span>\n              <span class=\"pos-tag\">Similarly / Likewise</span>\n              <span class=\"pos-tag\">In fact / Indeed (Quả thực)</span>\n              <span class=\"pos-tag\">For example / For instance (Ví dụ)</span>\n              <span class=\"pos-tag\">Best of all (Tuyệt vời nhất là)</span>\n            </div>\n            <div style=\"margin-top: 10px; font-style: italic; color: var(--text-secondary);\">\n              <strong>Ví dụ:</strong> Always greet customers politely. <strong>Likewise</strong>, we expect employees to be cordial with co-workers.\n            </div>\n          </div>\n          <div class=\"slide-callout callout-red\" style=\"margin-top: 14px;\">\n            <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-arrows-left-right\"></i> 4. Tương phản / Chuyển hướng / Nếu không (Shifts the Focus)</span>\n            <div class=\"pos-tag-group\" style=\"margin-top: 10px;\">\n              <span class=\"pos-tag\">However / Nevertheless</span>\n              <span class=\"pos-tag\">In contrast / On the other hand</span>\n              <span class=\"pos-tag\">Even so (Dù vậy)</span>\n              <span class=\"pos-tag\">Instead (Thay vào đó)</span>\n              <span class=\"pos-tag\">Otherwise (Nếu không thì)</span>\n              <span class=\"pos-tag\">Regardless (Bất kể điều đó)</span>\n            </div>\n            <div style=\"margin-top: 10px; font-style: italic; color: var(--text-secondary);\">\n              <strong>Lưu ý bẫy ngữ pháp:</strong> <code>Although / Because / While</code> là <strong>liên từ</strong> (không đứng trước dấu phẩy mở đầu 1 mệnh đề độc lập), còn <code>However / Nevertheless / Accordingly</code> là <strong>trạng từ liên kết</strong> (đứng trước dấu phẩy). Ôn phân biệt <em>Although / Despite / Because / Because of / During / While</em> tại <strong>PART 05 – CĐ 09 &amp; 10</strong>.\n            </div>\n          </div>"
+          "html_content": "<div class=\"slide-grid-2\">\n          <div class=\"slide-callout\" style=\"margin: 0;\">\n            <span class=\"slide-badge-cyan\">4. Example (Đưa ra ví dụ)</span>\n            <div style=\"margin-top: 8px; line-height: 1.75;\">\n              <code>For example</code>, <code>For instance</code>, <code>In particular</code> (Đặc biệt là).<br>\n              <span style=\"font-size: var(--fs-small); color: var(--text-secondary);\"><em>Lưu ý: <code>Such as</code> đứng trước cụm danh từ, không đứng một mình trước dấu phẩy.</em></span>\n            </div>\n          </div>\n          <div class=\"slide-callout callout-gold\" style=\"margin: 0;\">\n            <span class=\"slide-badge-purple\">5. Sequence (Trình tự thời gian)</span>\n            <div style=\"margin-top: 8px; line-height: 1.75;\">\n              <code>First</code>, <code>Initially</code> (Ban đầu), <code>Subsequently</code> (Sau đó), <code>Meanwhile</code> (Trong khi đó), <code>Afterward(s)</code>, <code>Finally</code>, <code>Eventually</code> (Cuối cùng thì).\n            </div>\n          </div>\n          <div class=\"slide-callout callout-green\" style=\"margin: 0;\">\n            <span class=\"slide-badge-cyan\">6. Emphasis (Nhấn mạnh — hay ra ETS 2024!)</span>\n            <div style=\"margin-top: 8px; line-height: 1.75;\">\n              <code>In fact</code>, <code>Indeed</code> (Quả thực), <code>Particularly</code>, <code>Especially</code>, <code>Most importantly</code>, <code>Best of all</code> (Tuyệt vời nhất là), <code>After all</code> (Xét cho cùng).\n            </div>\n          </div>\n          <div class=\"slide-callout\" style=\"margin: 0;\">\n            <span class=\"slide-badge-purple\">7. Clarification &amp; Condition (Làm rõ / Nếu không)</span>\n            <div style=\"margin-top: 8px; line-height: 1.75;\">\n              <code>In other words</code> (Nói cách khác), <code>That is</code>, <code>Specifically</code>, <code>More precisely</code> • <code>Otherwise</code> (Nếu không thì), <code>With that in mind</code> (Với lưu ý đó).\n            </div>\n          </div>\n        </div>"
         },
         {
           "slide_index": 4,
-          "title": "VÍ DỤ THỰC HÀNH 01 (TRÍCH COLLINS TR. 142)",
-          "is_example": true,
-          "is_multi": false,
-          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n            <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-diagram-project\"></i> Đọc kỹ hai câu liên tiếp để xác định mối quan hệ logic và chọn từ nối phù hợp</span>\n          </div>\n          <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n            <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n              In particular, the magazine praised our front desk staff, which the writers described as \"a winning combination of helpful, professional, and courteous.\" <span class=\"blank-space\">_ _ _ _</span>, the bonus is the hotel's way of saying thank you for a job well done.\n            </div>\n          </div>",
-          "options": {
-            "A": "However",
-            "B": "Although",
-            "C": "Accordingly",
-            "D": "Similarly"
-          },
-          "correct_answer": "C",
-          "explanation_html": "• Loại B (<code>Although</code>) ngay vì không đứng một mình trước dấu phẩy.<br>• Quan hệ giữa 2 câu là <strong>Nguyên nhân (được khen ngợi) ➔ Kết quả (thưởng cảm ơn)</strong> ➔ chọn <strong class=\"hl-green\">C. Accordingly</strong> (Theo đó / Do vậy)."
+          "title": "B. PHÂN BIỆT 8 TỪ NỐI DỄ NHẦM & BẪY NGỮ PHÁP",
+          "is_html": true,
+          "html_content": "<div class=\"p6-table-wrap\">\n          <table class=\"p6-table\">\n            <thead><tr><th>Từ nối</th><th>Cách dùng chính xác</th><th>Từ nối</th><th>Cách dùng chính xác</th></tr></thead>\n            <tbody>\n              <tr><td><strong>However</strong></td><td>Tuy nhiên — lật ngược ý câu trước</td><td><strong>Instead</strong></td><td>Thay vào đó — thay thế phương án trước</td></tr>\n              <tr><td><strong>Therefore</strong></td><td>Vì vậy — rút ra kết quả/hành động</td><td><strong>Meanwhile</strong></td><td>Trong khi đó — 2 việc diễn ra song song</td></tr>\n              <tr><td><strong>Moreover</strong></td><td>Hơn nữa — cộng thêm ý cùng chiều</td><td><strong>Nevertheless</strong></td><td>Tuy vậy — sự việc vẫn xảy ra bất chấp vế 1</td></tr>\n              <tr><td><strong>Otherwise</strong></td><td>Nếu không thì — nêu hệ quả ngược lại</td><td><strong>Consequently</strong></td><td>Do đó — hậu quả trực tiếp của nguyên nhân</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <div class=\"slide-callout callout-red\" style=\"margin-top: 12px; padding: 12px 16px;\">\n          <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-ban\"></i> Bẫy ngữ pháp bắt buộc nhớ (Ôn thêm PART 05 – CĐ 09 &amp; 10)</span>\n          <div style=\"margin-top: 6px; line-height: 1.7;\">\n            • Khi chỗ trống đứng dạng <code>______, S + V</code> (có dấu phẩy ngay sau): bắt buộc chọn <strong>Trạng từ liên kết</strong> (<em>However, Therefore, Consequently...</em>).<br>\n            • Loại ngay <strong>Liên từ</strong> (<code>Although, Because, While</code>) và <strong>Giới từ</strong> (<code>Despite, Due to, During</code>) vì chúng không đứng độc lập trước dấu phẩy!\n          </div>\n        </div>"
         },
         {
           "slide_index": 5,
-          "title": "VÍ DỤ THỰC HÀNH 02 (TRÍCH COLLINS TR. 141)",
+          "title": "C & D. QUY TRÌNH 4 BƯỚC GIẢI & 4 LỖI THƯỜNG GẶP",
+          "is_html": true,
+          "html_content": "<div class=\"slide-grid-2\">\n          <div class=\"slide-callout callout-green\" style=\"margin: 0;\">\n            <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-list-check\"></i> Quy trình 4 bước giải nhanh</span>\n            <ul class=\"p6-compact-list\">\n              <li><strong>Bước 1:</strong> Đọc câu liền trước chỗ trống để nắm tiền đề.</li>\n              <li><strong>Bước 2:</strong> Đọc câu liền sau chỗ trống để nắm kết luận / ý tiếp nối.</li>\n              <li><strong>Bước 3:</strong> Chốt quan hệ logic (<em>Cùng chiều? Trái chiều? Kết quả? Thay thế? Song song?</em>).</li>\n              <li><strong>Bước 4:</strong> Kiểm tra dấu phẩy (loại liên từ/giới từ sai cấu trúc) và chọn từ nối đúng nhất.</li>\n            </ul>\n          </div>\n          <div class=\"slide-callout callout-red\" style=\"margin: 0;\">\n            <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-triangle-exclamation\"></i> 4 Lỗi học viên thường mắc</span>\n            <ul class=\"p6-compact-list\">\n              <li>Chọn bừa <code>However</code> chỉ vì thấy hai câu nói về hai khía cạnh khác nhau (nhưng không hề đối lập).</li>\n              <li>Nhầm <code>Moreover</code> (bổ sung ý mới) với <code>Therefore</code> (kết quả suy ra từ vế 1).</li>\n              <li>Chỉ đọc câu trước mà <strong>bỏ qua câu sau chỗ trống</strong>.</li>\n              <li>Chỉ dịch nghĩa rời rạc từng từ mà không chốt quan hệ logic giữa hai vế.</li>\n            </ul>\n          </div>\n        </div>"
+        },
+        {
+          "slide_index": 6,
+          "title": "VÍ DỤ THỰC HÀNH 01",
           "is_example": true,
           "is_multi": false,
-          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n            <span class=\"slide-badge-purple\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-diagram-project\"></i> Phân tích mạch ý giữa câu trước và câu sau để chọn trạng từ liên kết đúng</span>\n          </div>\n          <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n            <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n              Due to rising production costs, the company was forced to raise its prices. Consequently, many customers were unhappy. <span class=\"blank-space\">_ _ _ _</span>, the company remained the most popular producer of consumer appliances in the region.\n            </div>\n          </div>",
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-diagram-project\"></i> Đọc câu trước và câu sau chỗ trống để chọn từ nối đúng quan hệ logic</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n            The company has received numerous complaints about its delivery service. <span class=\"blank-space\">_ _ _ _</span>, management has decided to hire additional delivery staff.\n          </div>\n        </div>",
+          "options": {
+            "A": "Nevertheless",
+            "B": "Consequently",
+            "C": "Meanwhile",
+            "D": "Similarly"
+          },
+          "correct_answer": "B",
+          "explanation_html": "• Câu 1: Công ty nhận nhiều phàn nàn về dịch vụ giao hàng (<strong>Nguyên nhân</strong>).<br>• Câu 2: Ban quản lý quyết định tuyển thêm nhân viên giao hàng (<strong>Kết quả / Biện pháp</strong>).<br>➔ Chọn <strong class=\"hl-green\">B. Consequently</strong> (Do đó / Vì vậy). Loại A (tương phản), C (song song), D (tương đồng)."
+        },
+        {
+          "slide_index": 7,
+          "title": "VÍ DỤ THỰC HÀNH 02",
+          "is_example": true,
+          "is_multi": false,
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-purple\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-diagram-project\"></i> Xác định mạch ý giữa hai câu để chọn trạng từ liên kết phù hợp</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n            Due to rising production costs, the company was forced to raise its prices. Consequently, many customers were unhappy. <span class=\"blank-space\">_ _ _ _</span>, the company remained the most popular producer of consumer appliances in the region.\n          </div>\n        </div>",
           "options": {
             "A": "Therefore",
-            "B": "Equally",
-            "C": "Regardless",
-            "D": "For example"
+            "B": "Moreover",
+            "C": "Nevertheless",
+            "D": "For instance"
           },
           "correct_answer": "C",
-          "explanation_html": "Hai vế mang sắc thái đối lập (khách hàng không hài lòng ↔ công ty vẫn phổ biến nhất) ➔ chọn trạng từ chuyển hướng <strong class=\"hl-green\">C. Regardless</strong> (Dẫu vậy / Bất chấp điều đó)."
+          "explanation_html": "• Câu trước nêu tín hiệu tiêu cực (nhiều khách hàng không hài lòng vì tăng giá).<br>• Câu sau lật ngược sang kết quả tích cực bất chấp điều đó (công ty vẫn là nhà sản xuất phổ biến nhất khu vực).<br>➔ Chọn <strong class=\"hl-green\">C. Nevertheless</strong> (Tuy vậy / Mặc dù vậy). Loại A (kết quả), B (bổ sung), D (ví dụ)."
         }
       ],
       "questions": [
@@ -239,7 +328,7 @@ const toeicPart6Data = {
             "D": "Likewise"
           },
           "answer": "A",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. Therefore</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Quan hệ Nguyên nhân (cầu đóng cửa sửa chữa) → Kết quả (người đi làm được khuyên đi đường vòng phía bắc) → chọn <strong class=\"hl-vocab\">Therefore</strong> (Do đó)."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. Therefore</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Quan hệ Nguyên nhân (cầu đóng sửa chữa) → Kết quả (khuyên đi đường vòng) → chọn <strong class=\"hl-vocab\">Therefore</strong>.<br>• Loại C (<code>Although</code> là liên từ không đứng trước dấu phẩy), B (thay vào đó), D (tương tự)."
         },
         {
           "question": "All participants must confirm their registration by Friday afternoon. ______, their reserved seats will be released to applicants on the waiting list.",
@@ -250,207 +339,352 @@ const toeicPart6Data = {
             "D": "Indeed"
           },
           "answer": "B",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. Otherwise</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Mệnh đề trước đưa ra điều kiện bắt buộc (phải xác nhận trước chiều thứ Sáu), mệnh đề sau nêu hệ quả ngược lại nếu không làm (mất chỗ) → chọn <strong class=\"hl-vocab\">Otherwise</strong> (Nếu không thì)."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. Otherwise</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Vế 1 nêu điều kiện bắt buộc (xác nhận trước chiều thứ Sáu); vế 2 nêu hệ quả bất lợi nếu không thực hiện (bị nhường chỗ cho danh sách chờ) → chọn <strong class=\"hl-vocab\">Otherwise</strong> (Nếu không thì)."
         },
         {
-          "question": "Our downtown office has expanded its customer service hours. ______, the suburban branch will now remain open until 7:00 P.M. on weekdays.",
+          "question": "The downtown office has decided not to renew its lease on the third floor. ______, the company will relocate its sales team to the newly built annex.",
           "options": {
-            "A": "However",
-            "B": "Consequently",
-            "C": "Similarly",
-            "D": "Despite"
+            "A": "Instead",
+            "B": "Because",
+            "C": "Despite",
+            "D": "For example"
+          },
+          "answer": "A",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. Instead</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Vế 1 phủ định phương án cũ (không gia hạn hợp đồng thuê tầng 3); vế 2 đưa phương án thay thế (chuyển sang khu nhà mới xây) → chọn <strong class=\"hl-vocab\">Instead</strong> (Thay vào đó). Loại B, C vì sai cấu trúc dấu phẩy."
+        },
+        {
+          "question": "The engineering team is currently testing the updated firmware in Berlin. ______, the marketing division is preparing promotional brochures in London.",
+          "options": {
+            "A": "Consequently",
+            "B": "In other words",
+            "C": "Meanwhile",
+            "D": "Otherwise"
           },
           "answer": "C",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. Similarly</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Hai câu nêu hành động tương đồng nhau ở hai chi nhánh (trụ sở trung tâm mở rộng giờ làm việc; chi nhánh ngoại ô cũng mở muộn hơn) → chọn <strong class=\"hl-vocab\">Similarly</strong> (Tương tự)."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. Meanwhile</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Hai hoạt động diễn ra đồng thời song song ở hai bộ phận khác nhau (kỹ thuật thử nghiệm ở Berlin ↔ tiếp thị chuẩn bị tài liệu ở London) → chọn <strong class=\"hl-vocab\">Meanwhile</strong> (Trong khi đó)."
         },
         {
-          "question": "The new printing machine costs slightly more than our previous model. ______, its low ink consumption will save the company thousands of dollars annually.",
+          "question": "Our annual membership covers unlimited access to all gym facilities. ______, members receive two complimentary sessions with a personal trainer each quarter.",
           "options": {
-            "A": "Next",
-            "B": "Thus",
-            "C": "Because of",
-            "D": "Even so"
+            "A": "However",
+            "B": "In addition",
+            "C": "As a result",
+            "D": "In contrast"
           },
-          "answer": "D",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. Even so</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Vế 1 nêu nhược điểm (giá cao hơn một chút), vế 2 lật ngược ưu điểm (tiết kiệm hàng nghìn đô mỗi năm) → chọn <strong class=\"hl-vocab\">Even so</strong> (Dù vậy / Tuy nhiên)."
+          "answer": "B",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. In addition</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Hai câu liệt kê thêm quyền lợi cùng chiều cho hội viên (quyền dùng phòng tập + 2 buổi miễn phí với HLV) → quan hệ bổ sung → chọn <strong class=\"hl-vocab\">In addition</strong> (Ngoài ra)."
+        },
+        {
+          "question": "The new software significantly reduces manual data entry. ______, employees will spend far less time typing invoice numbers by hand.",
+          "options": {
+            "A": "In other words",
+            "B": "Nevertheless",
+            "C": "Otherwise",
+            "D": "Afterward"
+          },
+          "answer": "A",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. In other words</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Câu sau diễn giải lại cụ thể, dễ hiểu hơn cho cụm <code>reduces manual data entry</code> ở câu trước → quan hệ làm rõ (Clarification) → chọn <strong class=\"hl-vocab\">In other words</strong> (Nói cách khác)."
         }
       ]
     },
     {
       "id": 4,
-      "title": "BUSINESS PHRASAL VERBS & COLLOCATIONS TRỌNG TÂM",
+      "title": "PHRASAL VERBS & COLLOCATIONS THƯƠNG MẠI (VOCABULARY & COLLOCATIONS)",
       "slides": [
         {
           "slide_index": 1,
-          "title": "CHUYÊN ĐỀ 04: PHRASAL VERBS & COLLOCATIONS CÔNG SỞ",
+          "title": "CHUYÊN ĐỀ 04: PHRASAL VERBS & CỤM TỪ CỐ ĐỊNH",
           "is_html": true,
-          "html_content": "<div style=\"text-align: center; margin-top: 12px; padding: 20px 16px;\">\n            <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 16px;\">\n              <i class=\"fa-solid fa-briefcase\"></i>\n            </div>\n            <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 12px;\">PHRASAL VERBS & COLLOCATIONS</h2>\n            <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 640px; margin: 0 auto 20px auto; line-height: 1.75; text-align: center !important;\">\n              ETS rất thích gài 4 động từ hoặc 4 cụm động từ gần nghĩa nhau — chỉ có <strong>1 cụm cố định chuẩn tiếng Anh thương mại</strong> mới đi khớp với danh từ đằng sau. Nắm bộ từ này giúp chọn đúng trong 5 giây!\n            </p>\n          </div>"
+          "html_content": "<div style=\"text-align: center; margin-top: 10px; padding: 18px 16px;\">\n          <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 14px;\">\n            <i class=\"fa-solid fa-briefcase\"></i>\n          </div>\n          <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 10px;\">PHRASAL VERBS &amp; COLLOCATIONS</h2>\n          <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 680px; margin: 0 auto 18px auto; line-height: 1.75; text-align: center !important;\">\n            Đây là chuyên đề cần đầu tư sâu vì học viên thường biết nghĩa từng từ lẻ nhưng vẫn chọn sai do thiếu vốn <strong>cụm từ thương mại chuẩn</strong>. <strong>Phương pháp học hiệu quả:</strong> luôn học theo <strong>cụm đi kèm tình huống công sở</strong> thay vì học từ đơn lẻ!\n          </p>\n          <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n            <span class=\"pos-tag\">16 Phrasal Verbs cốt lõi</span>\n            <span class=\"pos-tag tag-gold\">3 Nhóm Collocations (V+N / Adj+N / N+N)</span>\n            <span class=\"pos-tag\">Word Partnerships (Adv + Adj/P2)</span>\n          </div>\n        </div>"
         },
         {
           "slide_index": 2,
-          "title": "I. 12 CỤM ĐỘNG TỪ CÔNG SỞ HAY RA THI (COLLINS TR. 140)",
+          "title": "A. 16 PHRASAL VERBS THƯỜNG GẶP NHẤT TRONG TOEIC",
           "is_html": true,
-          "html_content": "<div class=\"suffix-header-badge\"><i class=\"fa-solid fa-bolt\" style=\"margin-right: 6px;\"></i> Common Business Phrasal Verbs</div>\n          <div class=\"suffix-grid\">\n            <div class=\"suffix-card\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">apply for</span><span class=\"suffix-ipa\">(a job)</span></div><div class=\"suffix-meaning\">ứng tuyển (vào vị trí)</div></div>\n            <div class=\"suffix-card\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">bank on</span><span class=\"suffix-ipa\">(sth happening)</span></div><div class=\"suffix-meaning\">trông cậy, kỳ vọng vào</div></div>\n            <div class=\"suffix-card\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">call in sick</span><span class=\"suffix-ipa\">(v)</span></div><div class=\"suffix-meaning\">gọi điện xin nghỉ ốm</div></div>\n            <div class=\"suffix-card card-gold\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">close on</span><span class=\"suffix-ipa\">(a deal)</span></div><div class=\"suffix-meaning\">chốt, ký kết (thương vụ)</div></div>\n            <div class=\"suffix-card card-gold\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">draw on</span><span class=\"suffix-ipa\">(experience)</span></div><div class=\"suffix-meaning\">vận dụng (kinh nghiệm)</div></div>\n            <div class=\"suffix-card card-gold\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">draw up</span><span class=\"suffix-ipa\">(a contract)</span></div><div class=\"suffix-meaning\">soạn thảo (hợp đồng)</div></div>\n            <div class=\"suffix-card card-green\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">finish up</span><span class=\"suffix-ipa\">(the report)</span></div><div class=\"suffix-meaning\">hoàn tất nốt (báo cáo)</div></div>\n            <div class=\"suffix-card card-green\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">go over</span><span class=\"suffix-ipa\">(sales figures)</span></div><div class=\"suffix-meaning\">xem xét kỹ (số liệu)</div></div>\n            <div class=\"suffix-card card-green\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">look into</span><span class=\"suffix-ipa\">(a problem)</span></div><div class=\"suffix-meaning\">điều tra, xem xét (vấn đề)</div></div>\n            <div class=\"suffix-card\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">report to</span><span class=\"suffix-ipa\">(work / boss)</span></div><div class=\"suffix-meaning\">trình diện đi làm / báo cáo cấp trên</div></div>\n            <div class=\"suffix-card\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">send out</span><span class=\"suffix-ipa\">(a package)</span></div><div class=\"suffix-meaning\">gửi đi (bưu kiện / thư mời)</div></div>\n            <div class=\"suffix-card\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">turn in</span><span class=\"suffix-ipa\">(the report)</span></div><div class=\"suffix-meaning\">nộp (báo cáo / hồ sơ)</div></div>\n          </div>"
+          "html_content": "<div class=\"p6-table-wrap\">\n          <table class=\"p6-table\">\n            <thead><tr><th>Phrasal Verb (Nhóm Xử lý)</th><th>Nghĩa &amp; Cụm mẫu</th><th>Phrasal Verb (Nhóm Nhân sự / QĐ)</th><th>Nghĩa &amp; Cụm mẫu</th></tr></thead>\n            <tbody>\n              <tr><td><strong>Carry out</strong></td><td>Tiến hành (<em>carry out a survey/plan</em>)</td><td><strong>Take over</strong></td><td>Tiếp quản (<em>take over a role/firm</em>)</td></tr>\n              <tr><td><strong>Look into</strong></td><td>Điều tra, xem xét (<em>look into an issue</em>)</td><td><strong>Take on</strong></td><td>Đảm nhận / tuyển dụng (<em>take on staff</em>)</td></tr>\n              <tr><td><strong>Find out</strong></td><td>Tìm ra, phát hiện (<em>find out the cause</em>)</td><td><strong>Put off</strong></td><td>Trì hoãn (<em>put off a meeting</em>)</td></tr>\n              <tr><td><strong>Set up</strong></td><td>Thiết lập, thành lập (<em>set up an account</em>)</td><td><strong>Call off</strong></td><td>Hủy bỏ (<em>call off an outdoor event</em>)</td></tr>\n              <tr><td><strong>Go over</strong></td><td>Xem xét kỹ (<em>go over sales figures</em>)</td><td><strong>Hand in / Turn in</strong></td><td>Nộp (<em>hand in a report/form</em>)</td></tr>\n              <tr><td><strong>Follow up</strong></td><td>Theo dõi tiếp (<em>follow up with a client</em>)</td><td><strong>Turn down</strong></td><td>Từ chối (<em>turn down a job offer</em>)</td></tr>\n              <tr><td><strong>Fill out</strong></td><td>Điền biểu mẫu (<em>fill out an application</em>)</td><td><strong>Bring up</strong></td><td>Đề cập (<em>bring up a concern</em>)</td></tr>\n              <tr><td><strong>Work out</strong></td><td>Tìm giải pháp (<em>work out a solution</em>)</td><td><strong>Run out of</strong></td><td>Cạn kiệt (<em>run out of printer ink</em>)</td></tr>\n            </tbody>\n          </table>\n        </div>"
         },
         {
           "slide_index": 3,
-          "title": "II. 10 COLLOCATIONS THƯƠNG MẠI KINH ĐIỂN (COLLINS TR. 140)",
+          "title": "B1. COLLOCATIONS: VERB + NOUN (14 CỤM KINH ĐIỂN)",
           "is_html": true,
-          "html_content": "<div class=\"verb-pattern-grid\">\n            <div class=\"verb-pattern-item\"><div class=\"verb-phrase\"><span class=\"hl-core\">brief absence</span></div><div class=\"verb-meaning\">vắng mặt ngắn ngày</div></div>\n            <div class=\"verb-pattern-item\"><div class=\"verb-phrase\"><span class=\"hl-core\">flexible schedule</span></div><div class=\"verb-meaning\">lịch làm việc linh hoạt</div></div>\n            <div class=\"verb-pattern-item theme-orange\"><div class=\"verb-phrase\"><span class=\"hl-vocab\">glowing recommendation</span></div><div class=\"verb-meaning\">thư giới thiệu khen ngợi hết lời</div></div>\n            <div class=\"verb-pattern-item theme-orange\"><div class=\"verb-phrase\"><span class=\"hl-vocab\">grounds for termination</span></div><div class=\"verb-meaning\">căn cứ để sa thải</div></div>\n            <div class=\"verb-pattern-item\"><div class=\"verb-phrase\"><span class=\"hl-core\">heavy workload</span></div><div class=\"verb-meaning\">khối lượng công việc nặng</div></div>\n            <div class=\"verb-pattern-item\"><div class=\"verb-phrase\"><span class=\"hl-core\">leading competitor</span></div><div class=\"verb-meaning\">đối thủ cạnh tranh hàng đầu</div></div>\n            <div class=\"verb-pattern-item theme-purple\"><div class=\"verb-phrase\"><span class=\"hl-core-purple\">on-the-job training</span></div><div class=\"verb-meaning\">đào tạo thực tế tại nơi làm việc</div></div>\n            <div class=\"verb-pattern-item theme-purple\"><div class=\"verb-phrase\"><span class=\"hl-core-purple\">sales figures</span></div><div class=\"verb-meaning\">số liệu doanh thu / bán hàng</div></div>\n            <div class=\"verb-pattern-item theme-orange\"><div class=\"verb-phrase\"><span class=\"hl-vocab\">take-home pay</span></div><div class=\"verb-meaning\">lương thực nhận (sau thuế)</div></div>\n            <div class=\"verb-pattern-item theme-orange\"><div class=\"verb-phrase\"><span class=\"hl-vocab\">up for promotion</span></div><div class=\"verb-meaning\">được đề cử thăng chức</div></div>\n          </div>"
+          "html_content": "<div class=\"p6-table-wrap\">\n          <table class=\"p6-table\">\n            <thead><tr><th>Verb + Noun</th><th>Nghĩa thương mại</th><th>Verb + Noun</th><th>Nghĩa thương mại</th></tr></thead>\n            <tbody>\n              <tr><td><strong>Meet a deadline</strong></td><td>Đáp ứng đúng hạn chót</td><td><strong>Place an order</strong></td><td>Đặt hàng</td></tr>\n              <tr><td><strong>Meet requirements</strong></td><td>Đáp ứng các yêu cầu</td><td><strong>Submit an application</strong></td><td>Nộp đơn ứng tuyển</td></tr>\n              <tr><td><strong>Make a reservation</strong></td><td>Đặt chỗ (nhà hàng, phòng)</td><td><strong>Provide assistance</strong></td><td>Cung cấp sự hỗ trợ</td></tr>\n              <tr><td><strong>Make a decision</strong></td><td>Đưa ra quyết định</td><td><strong>Issue a refund</strong></td><td>Hoàn tiền cho khách</td></tr>\n              <tr><td><strong>Conduct a survey</strong></td><td>Tiến hành khảo sát</td><td><strong>Launch a campaign</strong></td><td>Phát động chiến dịch</td></tr>\n              <tr><td><strong>Conduct research</strong></td><td>Tiến hành nghiên cứu</td><td><strong>Take responsibility</strong></td><td>Chịu trách nhiệm</td></tr>\n              <tr><td><strong>Reach an agreement</strong></td><td>Đạt được thỏa thuận</td><td><strong>Address a problem</strong></td><td>Giải quyết một vấn đề</td></tr>\n            </tbody>\n          </table>\n        </div>"
         },
         {
           "slide_index": 4,
-          "title": "VÍ DỤ THỰC HÀNH 01 (TRÍCH COLLINS TR. 142)",
-          "is_example": true,
-          "is_multi": false,
-          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 14px 18px;\">\n            <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-handshake\"></i> Cụm động từ cố định cuối Email khen thưởng</span>\n          </div>\n          <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n            <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n              Again, thank you very much for your excellent performance, and <span class=\"blank-space\">_ _ _ _</span> the good work!\n            </div>\n          </div>",
-          "options": {
-            "A": "keep up",
-            "B": "add up",
-            "C": "catch up",
-            "D": "end up"
-          },
-          "correct_answer": "A",
-          "explanation_html": "Cụm thành ngữ công sở cố định: <code>keep up the good work!</code> (hãy tiếp tục phát huy phong độ làm việc xuất sắc này!) ➔ chọn <strong class=\"hl-green\">A. keep up</strong>."
+          "title": "B2 & B3. COLLOCATIONS: ADJ + NOUN & NOUN + NOUN",
+          "is_html": true,
+          "html_content": "<div class=\"slide-grid-2\">\n          <div class=\"p6-table-wrap\">\n            <table class=\"p6-table\">\n              <thead><tr><th>Adjective + Noun (10 cụm)</th><th>Nghĩa</th></tr></thead>\n              <tbody>\n                <tr><td><strong>Heavy traffic</strong></td><td>Giao thông đông đúc</td></tr>\n                <tr><td><strong>Strict regulations</strong></td><td>Quy định nghiêm ngặt</td></tr>\n                <tr><td><strong>Annual report</strong></td><td>Báo cáo thường niên</td></tr>\n                <tr><td><strong>Financial statement</strong></td><td>Báo cáo tài chính</td></tr>\n                <tr><td><strong>Qualified candidate</strong></td><td>Ứng viên đủ năng lực</td></tr>\n                <tr><td><strong>Valuable / Extensive experience</strong></td><td>Kinh nghiệm quý báu / sâu rộng</td></tr>\n                <tr><td><strong>Additional information</strong></td><td>Thông tin bổ sung</td></tr>\n                <tr><td><strong>Mutual agreement</strong></td><td>Thỏa thuận chung</td></tr>\n                <tr><td><strong>Competitive salary</strong></td><td>Mức lương cạnh tranh</td></tr>\n              </tbody>\n            </table>\n          </div>\n          <div class=\"p6-table-wrap\">\n            <table class=\"p6-table\">\n              <thead><tr><th>Noun + Noun (8 cụm)</th><th>Nghĩa</th></tr></thead>\n              <tbody>\n                <tr><td><strong>Customer satisfaction</strong></td><td>Sự hài lòng của khách hàng</td></tr>\n                <tr><td><strong>Product launch</strong></td><td>Sự ra mắt sản phẩm</td></tr>\n                <tr><td><strong>Sales department</strong></td><td>Phòng kinh doanh</td></tr>\n                <tr><td><strong>Training session</strong></td><td>Buổi đào tạo</td></tr>\n                <tr><td><strong>Job application</strong></td><td>Đơn xin việc</td></tr>\n                <tr><td><strong>Business proposal</strong></td><td>Đề xuất kinh doanh</td></tr>\n                <tr><td><strong>Delivery schedule</strong></td><td>Lịch giao hàng</td></tr>\n                <tr><td><strong>Quality control (QC)</strong></td><td>Kiểm soát chất lượng</td></tr>\n              </tbody>\n            </table>\n          </div>\n        </div>"
         },
         {
           "slide_index": 5,
-          "title": "VÍ DỤ THỰC HÀNH 02 (TRÍCH COLLINS TR. 140)",
+          "title": "C. WORD PARTNERSHIPS (TRẠNG TỪ + TÍNH TỪ / PHÂN TỪ)",
+          "is_html": true,
+          "html_content": "<div class=\"slide-callout\" style=\"margin-bottom: 14px;\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-star\"></i> 8 Cụm Adv + Adj / V3 cực hay xuất hiện trong Email &amp; Quảng cáo ETS</span>\n          <div style=\"margin-top: 6px;\">Khi gặp chỗ trống đứng ngay trước tính từ / phân từ, nhận diện sẵn <strong>cặp ghép tự nhiên (Word Partnerships)</strong> giúp chọn đúng trong 3 giây:</div>\n        </div>\n        <div class=\"verb-pattern-grid\">\n          <div class=\"verb-pattern-item\"><div class=\"verb-phrase\"><span class=\"hl-core\">Highly recommended</span></div><div class=\"verb-meaning\">Rất được khuyến nghị / đánh giá cao</div></div>\n          <div class=\"verb-pattern-item\"><div class=\"verb-phrase\"><span class=\"hl-core\">Widely available</span></div><div class=\"verb-meaning\">Có sẵn rộng rãi trên thị trường</div></div>\n          <div class=\"verb-pattern-item theme-orange\"><div class=\"verb-phrase\"><span class=\"hl-vocab\">Strongly encouraged</span></div><div class=\"verb-meaning\">Được khuyến khích mạnh mẽ</div></div>\n          <div class=\"verb-pattern-item theme-orange\"><div class=\"verb-phrase\"><span class=\"hl-vocab\">Fully equipped</span></div><div class=\"verb-meaning\">Được trang bị đầy đủ tiện nghi</div></div>\n          <div class=\"verb-pattern-item theme-purple\"><div class=\"verb-phrase\"><span class=\"hl-core-purple\">Closely monitored</span></div><div class=\"verb-meaning\">Được giám sát chặt chẽ</div></div>\n          <div class=\"verb-pattern-item theme-purple\"><div class=\"verb-phrase\"><span class=\"hl-core-purple\">Recently renovated</span></div><div class=\"verb-meaning\">Mới được tu sửa / cải tạo gần đây</div></div>\n          <div class=\"verb-pattern-item\"><div class=\"verb-phrase\"><span class=\"hl-core\">Newly appointed</span></div><div class=\"verb-meaning\">Mới được bổ nhiệm</div></div>\n          <div class=\"verb-pattern-item\"><div class=\"verb-phrase\"><span class=\"hl-core\">Well established</span></div><div class=\"verb-meaning\">Có uy tín lâu đời / vững mạnh</div></div>\n        </div>"
+        },
+        {
+          "slide_index": 6,
+          "title": "VÍ DỤ THỰC HÀNH 01",
           "is_example": true,
           "is_multi": false,
-          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 14px 18px;\">\n            <span class=\"slide-badge-purple\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-briefcase\"></i> Nhận diện Business Phrasal Verb</span>\n          </div>\n          <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n            <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n              Greg will receive a commission once we <span class=\"blank-space\">_ _ _ _</span> the deal with Weber Electronics.\n            </div>\n          </div>",
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-briefcase\"></i> Chọn cụm động từ phù hợp với ngữ cảnh công việc</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n            Due to severe weather warnings across the region, event organizers had to <span class=\"blank-space\">_ _ _ _</span> the outdoor charity concert until next month.\n          </div>\n        </div>",
           "options": {
-            "A": "look for",
-            "B": "close on",
-            "C": "call in",
-            "D": "report to"
+            "A": "put off",
+            "B": "turn down",
+            "C": "carry out",
+            "D": "run out of"
+          },
+          "correct_answer": "A",
+          "explanation_html": "• Dấu hiệu ngữ cảnh: có cụm <code>until next month</code> (sang tháng sau) → không phải hủy hẳn mà là <strong>trì hoãn, dời lịch</strong>.<br>➔ Chọn <strong class=\"hl-green\">A. put off</strong> (trì hoãn).<br>• Loại B (<em>turn down</em>: từ chối), C (<em>carry out</em>: tiến hành), D (<em>run out of</em>: cạn kiệt)."
+        },
+        {
+          "slide_index": 7,
+          "title": "VÍ DỤ THỰC HÀNH 02",
+          "is_example": true,
+          "is_multi": false,
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-purple\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-handshake\"></i> Chọn động từ đi đúng cụm từ cố định thương mại</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n            After three rounds of negotiations, both companies finally managed to <span class=\"blank-space\">_ _ _ _</span> an agreement on distribution rights.\n          </div>\n        </div>",
+          "options": {
+            "A": "do",
+            "B": "reach",
+            "C": "tell",
+            "D": "spend"
           },
           "correct_answer": "B",
-          "explanation_html": "Cụm động từ cố định <code>close on a deal</code> = chốt/ký kết thành công thương vụ (khi chốt xong giao dịch thì Greg sẽ nhận hoa hồng) ➔ chọn <strong class=\"hl-green\">B. close on</strong>."
+          "explanation_html": "• Collocation chuẩn tiếng Anh thương mại: <code>reach an agreement</code> (đạt được thỏa thuận).<br>➔ Chọn <strong class=\"hl-green\">B. reach</strong>. Loại A, C, D vì không đi với danh từ <code>agreement</code>."
         }
       ],
       "questions": [
         {
-          "question": "The legal department has been asked to ______ a revised partnership contract before next Wednesday's meeting.",
+          "question": "The quality assurance team will ______ a thorough inspection of the manufacturing line before resuming full production.",
           "options": {
-            "A": "bank on",
-            "B": "call in",
-            "C": "draw up",
-            "D": "end up"
-          },
-          "answer": "C",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. draw up</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Cụm động từ công sở: <code>draw up a contract</code> (soạn thảo hợp đồng) → chọn <strong class=\"hl-vocab\">draw up</strong>."
-        },
-        {
-          "question": "After returning from a ______ due to a minor surgery, Mr. Sato resumed his duties as operations director.",
-          "options": {
-            "A": "sales figure",
-            "B": "brief absence",
-            "C": "take-home pay",
-            "D": "leading competitor"
-          },
-          "answer": "B",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. brief absence</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Collocation chuẩn ngữ cảnh: <code>return from a brief absence</code> (trở lại sau một kỳ vắng mặt ngắn ngày) → chọn <strong class=\"hl-vocab\">brief absence</strong>."
-        },
-        {
-          "question": "Our technical support team will immediately ______ the billing discrepancy you reported in your email.",
-          "options": {
-            "A": "send out",
-            "B": "turn in",
-            "C": "apply for",
-            "D": "look into"
-          },
-          "answer": "D",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. look into</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Cụm động từ <code>look into a problem / discrepancy</code> = điều tra, kiểm tra kỹ một sự cố/sai lệch → chọn <strong class=\"hl-vocab\">look into</strong>."
-        },
-        {
-          "question": "Thanks to her strong leadership and consistent results, Ms. Lin is currently ______ for promotion to regional manager.",
-          "options": {
-            "A": "up",
-            "B": "down",
-            "C": "out",
-            "D": "off"
+            "A": "carry out",
+            "B": "turn down",
+            "C": "call off",
+            "D": "run out of"
           },
           "answer": "A",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. up</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Collocation cố định: <code>be up for promotion</code> (đang nằm trong danh sách xét thăng chức) → chọn <strong class=\"hl-vocab\">up</strong>."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. carry out</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cụm chuẩn: <code>carry out an inspection / survey / plan</code> (tiến hành kiểm tra/khảo sát) → chọn <strong class=\"hl-vocab\">carry out</strong>.<br>• Loại B (từ chối), C (hủy bỏ), D (cạn kiệt)."
+        },
+        {
+          "question": "Our customer care department will immediately ______ the billing discrepancy you mentioned in your message.",
+          "options": {
+            "A": "hand in",
+            "B": "put off",
+            "C": "look into",
+            "D": "fill out"
+          },
+          "answer": "C",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. look into</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cụm động từ công sở: <code>look into a discrepancy / complaint / problem</code> (điều tra, xem xét kỹ sự cố) → chọn <strong class=\"hl-vocab\">look into</strong>.<br>• Loại A (nộp), B (trì hoãn), D (điền biểu mẫu)."
+        },
+        {
+          "question": "Because the shipping deadline was moved forward, our logistics staff worked overtime to ______ the new deadline.",
+          "options": {
+            "A": "place",
+            "B": "issue",
+            "C": "meet",
+            "D": "conduct"
+          },
+          "answer": "C",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. meet</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Collocation cố định: <code>meet a deadline</code> (đáp ứng đúng thời hạn) → chọn <strong class=\"hl-vocab\">meet</strong>.<br>• Loại A (<code>place an order</code>), B (<code>issue a refund</code>), D (<code>conduct a survey</code>)."
+        },
+        {
+          "question": "If a purchased appliance arrives damaged, Abney Home Products will gladly ______ a full refund within five business days.",
+          "options": {
+            "A": "issue",
+            "B": "reach",
+            "C": "take",
+            "D": "conduct"
+          },
+          "answer": "A",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. issue</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Collocation thương mại chuẩn: <code>issue a refund</code> (hoàn tiền) → chọn <strong class=\"hl-vocab\">issue</strong>.<br>• Loại B (đạt thỏa thuận), C (chịu trách nhiệm), D (tiến hành nghiên cứu)."
+        },
+        {
+          "question": "To attract top software engineers, the startup offers flexible working hours and a highly ______ salary.",
+          "options": {
+            "A": "heavy",
+            "B": "strict",
+            "C": "competitive",
+            "D": "mutual"
+          },
+          "answer": "C",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. competitive</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Collocation <code>Adj + Noun</code> kinh điển trong tuyển dụng: <code>competitive salary</code> (mức lương cạnh tranh) → chọn <strong class=\"hl-vocab\">competitive</strong>.<br>• Loại A (<em>heavy traffic</em>), B (<em>strict regulations</em>), D (<em>mutual agreement</em>)."
+        },
+        {
+          "question": "The new conference center is ______ equipped with high-speed Wi-Fi, acoustic panels, and interactive projection screens.",
+          "options": {
+            "A": "widely",
+            "B": "fully",
+            "C": "newly",
+            "D": "closely"
+          },
+          "answer": "B",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. fully</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Word Partnership chuẩn ETS: <code>fully equipped (with)</code> (được trang bị đầy đủ) → chọn <strong class=\"hl-vocab\">fully</strong>.<br>• Loại A (<code>widely available</code>), C (<code>newly appointed</code>), D (<code>closely monitored</code>)."
+        },
+        {
+          "question": "After Ms. Tanaka retires next month, Mr. Kwon will ______ her responsibilities as head of regional marketing.",
+          "options": {
+            "A": "take over",
+            "B": "bring up",
+            "C": "go over",
+            "D": "call off"
+          },
+          "answer": "A",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. take over</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cụm <code>take over responsibilities / a role</code> = tiếp quản trọng trách / vị trí khi người cũ nghỉ hưu → chọn <strong class=\"hl-vocab\">take over</strong>.<br>• Loại B (đề cập), C (xem lại số liệu), D (hủy bỏ)."
+        },
+        {
+          "question": "All laboratory temperatures must be ______ monitored throughout the experiment to prevent sample contamination.",
+          "options": {
+            "A": "recently",
+            "B": "strongly",
+            "C": "closely",
+            "D": "widely"
+          },
+          "answer": "C",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. closely</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Word Partnership cố định: <code>closely monitored</code> (được theo dõi / giám sát chặt chẽ) → chọn <strong class=\"hl-vocab\">closely</strong>.<br>• Loại A (<code>recently renovated</code>), B (<code>strongly encouraged</code>), D (<code>widely available</code>)."
         }
       ]
     },
     {
       "id": 5,
-      "title": "TỪ VỰNG NGỮ CẢNH & SẮC THÁI TÍCH CỰC / TIÊU CỰC",
+      "title": "NGỮ CẢNH & SẮC THÁI NGHĨA (VOCABULARY IN CONTEXT)",
       "slides": [
         {
           "slide_index": 1,
-          "title": "CHUYÊN ĐỀ 05: NGỮ CẢNH & SẮC THÁI NGHĨA",
+          "title": "CHUYÊN ĐỀ 05: TỪ VỰNG NGỮ CẢNH & SẮC THÁI NGHĨA",
           "is_html": true,
-          "html_content": "<div style=\"text-align: center; margin-top: 12px; padding: 20px 16px;\">\n            <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 16px;\">\n              <i class=\"fa-solid fa-scale-balanced\"></i>\n            </div>\n            <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 12px;\">TỪ VỰNG NGỮ CẢNH & SẮC THÁI</h2>\n            <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 640px; margin: 0 auto 20px auto; line-height: 1.75; text-align: center !important;\">\n              Khác với <strong>PART 05 – CĐ 13</strong> (chọn nghĩa từ trong 1 câu đơn), câu từ vựng ở Part 6 đòi hỏi bạn nắm <strong>chủ đề toàn đoạn</strong>, bắt <strong>paraphrase xuyên câu</strong> và phân loại <strong>sắc thái tích cực (+) / tiêu cực (–)</strong> để loại nhanh 2–3 đáp án sai!\n            </p>\n          </div>"
+          "html_content": "<div style=\"text-align: center; margin-top: 10px; padding: 18px 16px;\">\n          <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 14px;\">\n            <i class=\"fa-solid fa-scale-balanced\"></i>\n          </div>\n          <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 10px;\">VOCABULARY IN CONTEXT</h2>\n          <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 680px; margin: 0 auto 18px auto; line-height: 1.75; text-align: center !important;\">\n            Khác với <strong>PART 05 – CĐ 13</strong> (chọn từ trong 1 câu đơn), chuyên đề này giúp học viên thoát khỏi bẫy <em>“biết nghĩa từng từ nhưng vẫn chọn sai”</em> bằng 5 kỹ thuật: phân biệt từ gần nghĩa, bẫy từ dễ nhầm, từ đa nghĩa theo văn bản, sắc thái (+) / (–) và 5 loại manh mối ngữ cảnh.\n          </p>\n          <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n            <span class=\"pos-tag\">3 Nhóm từ gần nghĩa</span>\n            <span class=\"pos-tag tag-gold\">10 Cặp từ dễ nhầm ETS</span>\n            <span class=\"pos-tag\">Sắc thái (+) / (–) &amp; 5 Context Clues</span>\n          </div>\n        </div>"
         },
         {
           "slide_index": 2,
-          "title": "I. KỸ THUẬT 1: 10 CHỦ ĐỀ TỪ VỰNG CÔNG SỞ CỐT LÕI (KEY CONCEPTS)",
+          "title": "A. PHÂN BIỆT 3 NHÓM TỪ ĐỒNG NGHĨA & GẦN NGHĨA HAY RA THI",
           "is_html": true,
-          "html_content": "<div class=\"slide-callout\" style=\"margin-bottom: 14px;\">\n            <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-tags\"></i> Xác định chủ đề đoạn văn để khoanh vùng từ vựng</span>\n            <div style=\"margin-top: 6px;\">Manh mối chủ đề đôi khi nằm ở <strong>đoạn văn khác</strong>, không chỉ trong câu chứa chỗ trống. Nắm 10 nhóm từ vựng cốt lõi sau giúp nhận diện ngay trường nghĩa:</div>\n          </div>\n          <div class=\"slide-grid-2\">\n            <div class=\"suffix-card\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">1. Recruitment (Tuyển dụng)</span></div><div class=\"suffix-meaning\"><code>recruit</code>, <code>applicant</code>, <code>candidate</code>, <code>résumé</code>, <code>hiring manager</code></div></div>\n            <div class=\"suffix-card\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">2. Business (Kinh doanh)</span></div><div class=\"suffix-meaning\"><code>transaction</code>, <code>corporation</code>, <code>revenue</code>, <code>merger</code>, <code>competitor</code></div></div>\n            <div class=\"suffix-card card-gold\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">3. Finance & Banking</span></div><div class=\"suffix-meaning\"><code>budget</code>, <code>expense</code>, <code>invoice</code>, <code>receipt</code>, <code>loan</code>, <code>deposit</code></div></div>\n            <div class=\"suffix-card card-gold\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">4. Marketing (Tiếp thị)</span></div><div class=\"suffix-meaning\"><code>campaign</code>, <code>promotion</code>, <code>advertise</code>, <code>billboard</code>, <code>target customer</code></div></div>\n            <div class=\"suffix-card card-green\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">5. Office (Văn phòng)</span></div><div class=\"suffix-meaning\"><code>stationery</code>, <code>equipment</code>, <code>supplies</code>, <code>facility</code>, <code>maintenance</code></div></div>\n            <div class=\"suffix-card card-green\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">6. Customer Service</span></div><div class=\"suffix-meaning\"><code>inquiry</code>, <code>complaint</code>, <code>refund</code>, <code>warranty</code>, <code>replacement</code></div></div>\n            <div class=\"suffix-card\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">7. Logistics (Vận chuyển)</span></div><div class=\"suffix-meaning\"><code>shipment</code>, <code>delivery</code>, <code>warehouse</code>, <code>inventory</code>, <code>courier</code></div></div>\n            <div class=\"suffix-card\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">8. Meeting & Events</span></div><div class=\"suffix-meaning\"><code>agenda</code>, <code>conference</code>, <code>schedule</code>, <code>keynote</code>, <code>venue</code></div></div>\n            <div class=\"suffix-card card-gold\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">9. HR (Nhân sự)</span></div><div class=\"suffix-meaning\"><code>employee</code>, <code>supervisor</code>, <code>personnel</code>, <code>benefit</code>, <code>promotion</code></div></div>\n            <div class=\"suffix-card card-gold\"><div class=\"suffix-word-row\"><span class=\"suffix-word\">10. Contracts (Hợp đồng)</span></div><div class=\"suffix-meaning\"><code>agreement</code>, <code>negotiate</code>, <code>obligation</code>, <code>clause</code>, <code>renewal</code></div></div>\n          </div>"
+          "html_content": "<div class=\"p6-table-wrap\">\n          <table class=\"p6-table\">\n            <thead><tr><th>Nhóm nghĩa</th><th>Từ vựng</th><th>Nghĩa</th><th>Điểm khác biệt quan trọng trong ngữ cảnh TOEIC</th></tr></thead>\n            <tbody>\n              <tr><td rowspan=\"4\"><strong>Mua / Nhận</strong></td><td><strong>Purchase</strong></td><td>Mua</td><td>Trang trọng hơn <em>Buy</em> (dùng trong hợp đồng, hóa đơn, chính sách)</td></tr>\n              <tr><td><strong>Acquire</strong></td><td>Mua lại / Có được</td><td>Thường dùng trong kinh doanh (<em>acquire a company / skills</em>)</td></tr>\n              <tr><td><strong>Obtain</strong></td><td>Đạt được</td><td>Nhấn mạnh có được qua thủ tục / nỗ lực (<em>obtain a permit / approval</em>)</td></tr>\n              <tr><td><strong>Receive</strong></td><td>Nhận</td><td>Nhấn mạnh phía người nhận thụ động (<em>receive a package / feedback</em>)</td></tr>\n              <tr><td rowspan=\"3\"><strong>Cung cấp</strong></td><td><strong>Provide</strong></td><td>Cung cấp</td><td>Chủ thể cung cấp dịch vụ / thông tin (<code>provide sb with sth</code>)</td></tr>\n              <tr><td><strong>Supply</strong></td><td>Cung ứng</td><td>Thường gắn với hàng hóa, vật tư, nguyên liệu theo nhu cầu</td></tr>\n              <tr><td><strong>Offer</strong></td><td>Đề nghị / Đưa ra</td><td>Nhấn mạnh đưa ra để bên kia cân nhắc (<em>offer a discount / position</em>)</td></tr>\n              <tr><td rowspan=\"3\"><strong>Yêu cầu</strong></td><td><strong>Require</strong></td><td>Yêu cầu (bắt buộc)</td><td>Điều kiện bắt buộc phải đáp ứng theo quy định</td></tr>\n              <tr><td><strong>Request</strong></td><td>Đề nghị lịch sự</td><td>Hành động đề nghị hỗ trợ / cung cấp (<em>request a refund / information</em>)</td></tr>\n              <tr><td><strong>Demand</strong></td><td>Đòi hỏi / Nhu cầu</td><td>Sắc thái mạnh hơn (đòi hỏi quyết liệt) hoặc danh từ <em>nhu cầu thị trường</em></td></tr>\n            </tbody>\n          </table>\n        </div>"
         },
         {
           "slide_index": 3,
-          "title": "II. KỸ THUẬT 2: LOẠI ĐÁP ÁN BẰNG SẮC THÁI TÍCH CỰC (+) & TIÊU CỰC (–)",
+          "title": "B. 10 CẶP TỪ DỄ NHẦM KINH ĐIỂN TRONG TOEIC PART 6",
           "is_html": true,
-          "html_content": "<div class=\"slide-callout\">\n            <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-lightbulb\"></i> Cách làm 2 bước (loại nhanh 2–3 đáp án sai không cần dịch hết đoạn)</span>\n            <div style=\"margin-top: 8px; line-height: 1.8;\">\n              <strong>Bước 1:</strong> Đọc từ chỉ thái độ quanh chỗ trống để xem câu đang nói chuyện <strong>tích cực (+)</strong> hay <strong>tiêu cực (–)</strong>.<br>\n              <strong>Bước 2:</strong> Chấm dấu <strong>(+) / (–)</strong> cho 4 đáp án A, B, C, D ➔ <strong>loại ngay các từ ngược sắc thái</strong>.<br>\n              <span style=\"color: var(--text-secondary); font-size: var(--fs-small);\"><i class=\"fa-solid fa-triangle-exclamation\"></i> <em>Lưu ý: Nếu câu có từ nối tương phản (<code>However, Although, Despite</code>) thì sắc thái 2 vế sẽ đảo ngược nhau.</em></span>\n            </div>\n          </div>\n          <div class=\"slide-grid-2\" style=\"margin-top: 14px;\">\n            <div class=\"slide-callout callout-green\" style=\"margin: 0;\">\n              <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-circle-plus\"></i> Sắc thái Tích cực (+) — Tin vui, khen ngợi</span>\n              <div style=\"margin-top: 10px; line-height: 1.75; font-size: var(--fs-body);\">\n                <strong>• Từ dấu hiệu:</strong> <code>pleased</code> <em>(hài lòng)</em>, <code>proud</code> <em>(tự hào)</em>, <code>honored</code> <em>(vinh dự)</em>, <code>thrilled</code> <em>(phấn khởi)</em>.<br>\n                <strong>• Từ vựng (+) hay gặp:</strong> <code>promotion</code> <em>(thăng chức)</em>, <code>favorable</code> <em>(thuận lợi)</em>, <code>earn a raise</code> <em>(tăng lương)</em>, <code>preferable</code> <em>(ưu tiên hơn)</em>, <code>luxurious</code> <em>(sang trọng)</em>, <code>award recipient</code> <em>(người nhận giải)</em>.<br>\n                <strong>• Ví dụ:</strong> <em>We are <strong>proud (+)</strong> of our recent <strong>achievement (+)</strong>.</em>\n              </div>\n            </div>\n            <div class=\"slide-callout callout-red\" style=\"margin: 0;\">\n              <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-circle-minus\"></i> Sắc thái Tiêu cực (–) — Sự cố, xin lỗi, phàn nàn</span>\n              <div style=\"margin-top: 10px; line-height: 1.75; font-size: var(--fs-body);\">\n                <strong>• Từ dấu hiệu:</strong> <code>unfortunately</code> <em>(đáng tiếc)</em>, <code>regret</code> <em>(lấy làm tiếc)</em>, <code>apologize</code> <em>(xin lỗi)</em>, <code>complaint</code> <em>(khiếu nại)</em>.<br>\n                <strong>• Từ vựng (–) hay gặp:</strong> <code>shortage</code> <em>(thiếu hụt)</em>, <code>defective</code> <em>(bị lỗi)</em>, <code>delay</code> <em>(trì hoãn)</em>, <code>dispute</code> <em>(tranh chấp)</em>, <code>misfortune</code> <em>(rủi ro)</em>, <code>overworked</code> <em>(quá tải)</em>.<br>\n                <strong>• Ví dụ:</strong> <em>We <strong>apologize (–)</strong> for the unexpected <strong>delay (–)</strong>.</em>\n              </div>\n            </div>\n          </div>"
+          "html_content": "<div class=\"p6-table-wrap\">\n          <table class=\"p6-table\">\n            <thead><tr><th>Cặp từ</th><th>Phân biệt chính xác</th><th>Cặp từ</th><th>Phân biệt chính xác</th></tr></thead>\n            <tbody>\n              <tr><td><strong>Economic / Economical</strong></td><td>Thuộc kinh tế / Tiết kiệm chi phí</td><td><strong>Complimentary / Complementary</strong></td><td>Miễn phí / Bổ sung, bổ trợ nhau</td></tr>\n              <tr><td><strong>Effective / Efficient</strong></td><td>Đạt kết quả tốt / Hiệu suất cao (ít tốn kém)</td><td><strong>Personal / Personnel</strong></td><td>Cá nhân (adj) / Nhân sự, đội ngũ (n)</td></tr>\n              <tr><td><strong>Successful / Succeed</strong></td><td>Thành công (adj) / Thành công (v)</td><td><strong>Customer / Client</strong></td><td>Khách mua hàng hóa / Khách dùng dịch vụ chuyên môn</td></tr>\n              <tr><td><strong>Responsible / Reliable</strong></td><td>Có trách nhiệm / Đáng tin cậy</td><td><strong>Assure / Ensure / Insure</strong></td><td>Trấn an ai / Đảm bảo điều gì / Mua bảo hiểm</td></tr>\n              <tr><td><strong>Available / Accessible</strong></td><td>Có sẵn, rảnh / Có thể tiếp cận, vào được</td><td><strong>Raise / Rise</strong></td><td>Làm tăng (+ O) / Tự tăng lên (không + O)</td></tr>\n            </tbody>\n          </table>\n        </div>"
         },
         {
           "slide_index": 4,
-          "title": "VÍ DỤ THỰC HÀNH 01 (TRÍCH COLLINS TR. 143)",
-          "is_example": true,
-          "is_multi": false,
-          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n            <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-scale-balanced\"></i> Dựa vào sắc thái nghĩa của câu để chọn danh từ phù hợp</span>\n          </div>\n          <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n            <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n              Lisa was pleased about her recent <span class=\"blank-space\">_ _ _ _</span>.\n            </div>\n          </div>",
-          "options": {
-            "A": "misfortune",
-            "B": "dispute",
-            "C": "promotion",
-            "D": "confusion"
-          },
-          "correct_answer": "C",
-          "explanation_html": "Từ khóa <code>pleased</code> (hài lòng/vui mừng) mang sắc thái <strong>Tích cực (+)</strong>. Ba phương án A (vận rủi), B (tranh chấp), D (sự nhầm lẫn) đều mang nghĩa <strong>Tiêu cực (–)</strong> ➔ loại ngay ➔ chọn <strong class=\"hl-green\">C. promotion</strong> (sự thăng chức)."
+          "title": "C & D. TỪ ĐA NGHĨA THEO NGỮ CẢNH & SẮC THÁI (+) / (–)",
+          "is_html": true,
+          "html_content": "<div class=\"slide-callout\" style=\"margin-bottom: 12px; padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-arrows-split-up-and-left\"></i> C. Một từ mang nhiều nghĩa khác nhau tùy văn bản (Đừng dịch cứng 1 nghĩa!)</span>\n          <div class=\"slide-grid-2\" style=\"margin-top: 8px;\">\n            <div class=\"verb-pattern-item\"><div class=\"verb-phrase\"><span class=\"hl-core\">Launch a new product</span></div><div class=\"verb-meaning\">Ra mắt sản phẩm mới (<em>Marketing</em>)</div></div>\n            <div class=\"verb-pattern-item theme-orange\"><div class=\"verb-phrase\"><span class=\"hl-vocab\">Launch an investigation</span></div><div class=\"verb-meaning\">Tiến hành một cuộc điều tra (<em>Nội bộ / Pháp lý</em>)</div></div>\n            <div class=\"verb-pattern-item\"><div class=\"verb-phrase\"><span class=\"hl-core\">Address an envelope</span></div><div class=\"verb-meaning\">Ghi địa chỉ lên phong bì (<em>Thư tín</em>)</div></div>\n            <div class=\"verb-pattern-item theme-orange\"><div class=\"verb-phrase\"><span class=\"hl-vocab\">Address a complaint</span></div><div class=\"verb-meaning\">Giải quyết khiếu nại (<em>CSKH</em>)</div></div>\n          </div>\n        </div>\n        <div class=\"p6-table-wrap\">\n          <table class=\"p6-table\">\n            <thead><tr><th>D. Sắc thái Tích cực (+)</th><th>Sắc thái Tiêu cực (–)</th><th>Sắc thái Tích cực (+)</th><th>Sắc thái Tiêu cực (–)</th></tr></thead>\n            <tbody>\n              <tr><td><strong>Outstanding</strong> (xuất sắc)</td><td><strong>Poor</strong> (kém)</td><td><strong>Satisfactory</strong> (đạt yêu cầu)</td><td><strong>Unsatisfactory</strong> (không đạt)</td></tr>\n              <tr><td><strong>Beneficial</strong> (có lợi)</td><td><strong>Harmful</strong> (có hại)</td><td><strong>Affordable</strong> (giá phải chăng)</td><td><strong>Expensive</strong> (đắt đỏ)</td></tr>\n              <tr><td><strong>Reliable</strong> (đáng tin cậy)</td><td><strong>Unreliable</strong> (không đáng tin)</td><td><strong>Convenient</strong> (thuận tiện)</td><td><strong>Inconvenient</strong> (bất tiện)</td></tr>\n              <tr><td><strong>Efficient</strong> (hiệu suất cao)</td><td><strong>Inefficient</strong> (kém hiệu suất)</td><td><strong>Successful</strong> (thành công)</td><td><strong>Unsuccessful</strong> (thất bại)</td></tr>\n            </tbody>\n          </table>\n        </div>"
         },
         {
           "slide_index": 5,
-          "title": "VÍ DỤ THỰC HÀNH 02 (TRÍCH COLLINS TR. 143)",
+          "title": "E. 5 LOẠI MANH MỐI NGỮ CẢNH (CONTEXT CLUES)",
+          "is_html": true,
+          "html_content": "<div class=\"slide-callout\" style=\"margin-bottom: 12px; padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-magnifying-glass\"></i> Khi gặp từ lạ hoặc 4 đáp án cùng từ loại, tìm ngay 1 trong 5 manh mối sau:</span>\n        </div>\n        <div class=\"p6-table-wrap\">\n          <table class=\"p6-table\">\n            <thead><tr><th>Loại manh mối</th><th>Dấu hiệu trong câu / đoạn</th><th>Ví dụ áp dụng</th></tr></thead>\n            <tbody>\n              <tr><td><strong>1. Definition (Định nghĩa)</strong></td><td><code>is / means / refers to</code>, dấu phẩy giải thích</td><td><em>A rain garden, which is a sunken garden...</em></td></tr>\n              <tr><td><strong>2. Example (Ví dụ)</strong></td><td><code>such as, for example, including, like</code></td><td><em>...digital safety measures, like avoiding scams...</em></td></tr>\n              <tr><td><strong>3. Synonym (Đồng nghĩa)</strong></td><td>Câu trước dùng từ đồng nghĩa / paraphrase</td><td><em>wash hands <strong>often</strong> ➔ <strong>Frequent</strong> hand washing</em></td></tr>\n              <tr><td><strong>4. Antonym (Trái nghĩa)</strong></td><td><code>however, although, unlike, whereas, instead</code></td><td><em>Unlike our <strong>costly</strong> old printer, the new one is <strong>economical</strong>.</em></td></tr>\n              <tr><td><strong>5. Cause &amp; Effect (Nguyên nhân – Kết quả)</strong></td><td><code>due to, because, therefore, as a result</code></td><td><em><strong>Due to high demand</strong> ➔ <strong>increase</strong> production.</em></td></tr>\n            </tbody>\n          </table>\n        </div>"
+        },
+        {
+          "slide_index": 6,
+          "title": "VÍ DỤ THỰC HÀNH 01",
           "is_example": true,
           "is_multi": false,
-          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n            <span class=\"slide-badge-purple\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-link\"></i> Đọc kỹ câu liền trước để tìm manh mối ngữ cảnh chọn tính từ đúng</span>\n          </div>\n          <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n            <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n              Place signs around the office reminding employees to wash their hands often. <span class=\"blank-space\">_ _ _ _</span> hand washing prevents the spread of harmful, illness-causing germs.\n            </div>\n          </div>",
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-magnifying-glass\"></i> Tìm manh mối ngữ cảnh trong câu để chọn động từ phù hợp nhất</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n            Due to the unusually high demand, the company has decided to <span class=\"blank-space\">_ _ _ _</span> production.\n          </div>\n        </div>",
           "options": {
-            "A": "Expected",
-            "B": "Standard",
-            "C": "Careless",
-            "D": "Frequent"
+            "A": "reduce",
+            "B": "increase",
+            "C": "cancel",
+            "D": "postpone"
           },
-          "correct_answer": "D",
-          "explanation_html": "Câu trước nhắc nhở nhân viên rửa tay <strong>often</strong> (thường xuyên) ➔ câu sau paraphrase trực tiếp bằng tính từ <strong class=\"hl-green\">D. Frequent</strong> (thường xuyên)!"
+          "correct_answer": "B",
+          "explanation_html": "• Manh mối ngữ cảnh Nguyên nhân – Kết quả (<code>Due to the unusually high demand</code> = do nhu cầu tăng cao bất thường) ➔ doanh nghiệp phải <strong>tăng sản lượng</strong> để đáp ứng thị trường.<br>➔ Chọn <strong class=\"hl-green\">B. increase</strong>. Loại A (giảm), C (hủy), D (hoãn) vì ngược logic."
+        },
+        {
+          "slide_index": 7,
+          "title": "VÍ DỤ THỰC HÀNH 02",
+          "is_example": true,
+          "is_multi": false,
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-purple\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-scale-balanced\"></i> Phân biệt cặp từ dễ nhầm dựa trên ngữ cảnh dịch vụ khách hàng</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n            All hotel guests staying on the executive floor are entitled to a <span class=\"blank-space\">_ _ _ _</span> breakfast buffet each morning.\n          </div>\n        </div>",
+          "options": {
+            "A": "complementary",
+            "B": "complimentary",
+            "C": "competitive",
+            "D": "comparable"
+          },
+          "correct_answer": "B",
+          "explanation_html": "• Bẫy cặp từ cực nổi tiếng của TOEIC: <code>complimentary</code> (chữ <strong>i</strong>) = <strong>miễn phí</strong> (quà tặng kèm của khách sạn/hãng bay); còn <code>complementary</code> (chữ <strong>e</strong>) = bổ sung, bổ trợ nhau.<br>➔ Chọn <strong class=\"hl-green\">B. complimentary</strong> (bữa sáng buffet miễn phí)."
         }
       ],
       "questions": [
         {
+          "question": "Before beginning construction on the new warehouse, contractors must ______ an official building permit from the city council.",
+          "options": {
+            "A": "obtain",
+            "B": "supply",
+            "C": "offer",
+            "D": "demand"
+          },
+          "answer": "A",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. obtain</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cụm chuẩn thủ tục hành chính: <code>obtain a permit / license / approval</code> (xin cấp / đạt được giấy phép qua thủ tục) → chọn <strong class=\"hl-vocab\">obtain</strong>.<br>• Loại B (cung ứng), C (đề nghị đưa ra), D (đòi hỏi)."
+        },
+        {
+          "question": "Switching to LED lighting throughout our three warehouses proved to be a far more ______ solution, cutting electricity bills by 35%.",
+          "options": {
+            "A": "economic",
+            "B": "economical",
+            "C": "economy",
+            "D": "economist"
+          },
+          "answer": "B",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. economical</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Manh mối <code>cutting electricity bills by 35%</code> (tiết kiệm 35% tiền điện) → cần tính từ mang nghĩa <strong>tiết kiệm chi phí</strong> = <strong class=\"hl-vocab\">economical</strong>.<br>• Loại A (<code>economic</code>: thuộc về nền kinh tế), C & D (danh từ)."
+        },
+        {
+          "question": "Only authorized ______ with valid security badges are permitted to enter the server room on the fourth floor.",
+          "options": {
+            "A": "personal",
+            "B": "personality",
+            "C": "personnel",
+            "D": "personally"
+          },
+          "answer": "C",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. personnel</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cụm công sở cố định: <code>authorized personnel</code> (nhân sự được ủy quyền — danh từ tập hợp chỉ đội ngũ nhân viên).<br>• Loại A (<code>personal</code>: tính từ — thuộc cá nhân), B (tính cách), D (trạng từ)."
+        },
+        {
+          "question": "To ______ that every order arrives intact, our warehouse uses double-layered protective packaging for all fragile items.",
+          "options": {
+            "A": "assure",
+            "B": "insure",
+            "C": "ensure",
+            "D": "measure"
+          },
+          "answer": "C",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. ensure</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cấu trúc <code>ensure + that + S + V</code> = đảm bảo rằng điều gì đó xảy ra → chọn <strong class=\"hl-vocab\">ensure</strong>.<br>• Loại A (<code>assure + someone + that</code>: trấn an ai — cần tân ngữ chỉ người), B (<code>insure</code>: mua bảo hiểm), D (đo lường)."
+        },
+        {
+          "question": "Because raw material costs have continued to ______ steadily over the past two quarters, the manufacturer revised its wholesale catalog.",
+          "options": {
+            "A": "raise",
+            "B": "rise",
+            "C": "arouse",
+            "D": "lift"
+          },
+          "answer": "B",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. rise</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Sau chỗ trống là trạng từ <code>steadily</code> (không có tân ngữ trực tiếp) → cần <strong>nội động từ</strong> mang nghĩa tự tăng lên → chọn <strong class=\"hl-vocab\">rise</strong>.<br>• Loại A (<code>raise + O</code>: ngoại động từ, bắt buộc có tân ngữ), C (khơi dậy), D (nâng lên)."
+        },
+        {
+          "question": "Following several customer complaints regarding slow checkout speeds, management decided to ______ a formal review of the payment system.",
+          "options": {
+            "A": "launch",
+            "B": "purchase",
+            "C": "receive",
+            "D": "rent"
+          },
+          "answer": "A",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. launch</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Từ đa nghĩa theo ngữ cảnh: <code>launch a review / an investigation</code> = tiến hành một cuộc rà soát / điều tra chính thức → chọn <strong class=\"hl-vocab\">launch</strong>.<br>• Loại B (mua), C (nhận), D (thuê)."
+        },
+        {
           "question": "We are thrilled to report that customer feedback regarding our newly renovated flagship store has been overwhelmingly ______.",
           "options": {
-            "A": "ambiguous",
-            "B": "defective",
-            "C": "reluctant",
+            "A": "unsatisfactory",
+            "B": "unreliable",
+            "C": "inconvenient",
             "D": "favorable"
           },
           "answer": "D",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. favorable</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Từ khóa <code>thrilled</code> (vui mừng/phấn khởi) báo hiệu sắc thái <strong>Tích cực (+)</strong> → loại các từ mang nghĩa tiêu cực (defective, reluctant, ambiguous) → chọn <strong class=\"hl-vocab\">favorable</strong> (tích cực, thuận lợi)."
-        },
-        {
-          "question": "To ensure accurate quarterly financial reporting, all staff must attach original itemized ______ to their travel expense forms.",
-          "options": {
-            "A": "billboards",
-            "B": "receipts",
-            "C": "resumes",
-            "D": "exhibits"
-          },
-          "answer": "B",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. receipts</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Chủ đề đoạn văn là <strong>Accounting / Finance</strong> (<code>financial reporting</code>, <code>travel expense forms</code>) → chọn <strong class=\"hl-vocab\">receipts</strong> (hóa đơn/biên lai)."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. favorable</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Từ khóa thái độ <code>thrilled</code> (phấn khởi) mang sắc thái <strong>Tích cực (+)</strong> → loại ngay 3 tính từ mang sắc thái tiêu cực (A, B, C) → chọn <strong class=\"hl-vocab\">favorable</strong> (tích cực, thuận lợi)."
         },
         {
           "question": "Regrettably, due to an unexpected supplier ______, the shipment of winter coats will be delayed by five business days.",
@@ -461,70 +695,59 @@ const toeicPart6Data = {
             "D": "convenience"
           },
           "answer": "A",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. shortage</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Từ khóa <code>Regrettably</code> (đáng tiếc) và <code>delayed</code> (trì hoãn) mang sắc thái <strong>Tiêu cực (–)</strong> → loại 3 từ tích cực B, C, D → chọn <strong class=\"hl-vocab\">shortage</strong> (sự thiếu hụt)."
-        },
-        {
-          "question": "Preventative care involves taking proactive steps to avoid ______ before they occur in the workplace.",
-          "options": {
-            "A": "promotions",
-            "B": "competitions",
-            "C": "illnesses",
-            "D": "interviews"
-          },
-          "answer": "C",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. illnesses</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Chủ đề bài viết là <code>Preventative care</code> (chăm sóc sức khỏe phòng ngừa) → hành động phòng ngừa để tránh <strong class=\"hl-vocab\">illnesses</strong> (bệnh tật)."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. shortage</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Dấu hiệu <code>Regrettably</code> (đáng tiếc) và <code>delayed</code> (trì hoãn) mang sắc thái <strong>Tiêu cực (–)</strong> → loại ngay 3 danh từ tích cực B, C, D → chọn <strong class=\"hl-vocab\">shortage</strong> (sự thiếu hụt)."
         }
       ]
     },
     {
       "id": 6,
-      "title": "TUYỆT CHIÊU ĐIỀN CÂU HOÀN CHỈNH (SENTENCE INSERTION)",
+      "title": "ĐIỀN CÂU HOÀN CHỈNH (SENTENCE INSERTION)",
       "slides": [
         {
           "slide_index": 1,
           "title": "CHUYÊN ĐỀ 06: ĐIỀN CÂU HOÀN CHỈNH (SENTENCE INSERTION)",
           "is_html": true,
-          "html_content": "<div style=\"text-align: center; margin-top: 12px; padding: 20px 16px;\">\n            <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 16px;\">\n              <i class=\"fa-solid fa-puzzle-piece\"></i>\n            </div>\n            <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 12px;\">SENTENCE INSERTION</h2>\n            <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 650px; margin: 0 auto 20px auto; line-height: 1.75; text-align: center !important;\">\n              Mỗi đoạn Part 6 chuẩn ETS có <strong>đúng 1 câu điền cả câu hoàn chỉnh</strong> (tổng 4 câu/đề). Hãy coi đây như trò chơi <strong>xếp hình</strong>: mảnh ghép đúng phải khớp cả <strong>Keo dán ngôn ngữ</strong> lẫn <strong>Mạch logic</strong> với câu đứng ngay trước và ngay sau!\n            </p>\n            <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n              <span class=\"pos-tag\">3 Vị trí vàng</span>\n              <span class=\"pos-tag tag-gold\">4 Dấu hiệu keo dán</span>\n              <span class=\"pos-tag tag-pink\">3 Cái bẫy ETS hay cài</span>\n            </div>\n          </div>"
+          "html_content": "<div style=\"text-align: center; margin-top: 10px; padding: 18px 16px;\">\n          <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 14px;\">\n            <i class=\"fa-solid fa-puzzle-piece\"></i>\n          </div>\n          <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 10px;\">SENTENCE INSERTION</h2>\n          <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 680px; margin: 0 auto 18px auto; line-height: 1.75; text-align: center !important;\">\n            Dạng câu hỏi đặc trưng nhất của Part 6 (đúng <strong>1 câu/đoạn = 4 câu/đề</strong>). Khác với câu điền từ lẻ, dạng này đòi hỏi bạn hiểu mạch nội dung đoạn văn và <strong>ghép khớp đồng thời với cả câu liền trước lẫn câu liền sau</strong>.\n          </p>\n          <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n            <span class=\"pos-tag\">5 Yếu tố phân tích</span>\n            <span class=\"pos-tag tag-gold\">8 Kiểu câu thường chèn</span>\n            <span class=\"pos-tag tag-pink\">Quy trình 5 bước &amp; 5 lỗi sai</span>\n          </div>\n        </div>"
         },
         {
           "slide_index": 2,
-          "title": "I. CHIẾN THUẬT THEO 3 VỊ TRÍ CHỖ TRỐNG (HACKERS & ETS)",
+          "title": "A. 5 YẾU TỐ PHÂN TÍCH CỐT LÕI KHI CHỌN CÂU",
           "is_html": true,
-          "html_content": "<div class=\"slide-grid-3\">\n            <div class=\"tense-card\">\n              <div class=\"tense-header\"><span class=\"tense-name\"><i class=\"fa-solid fa-play\" style=\"color: var(--color-cyan);\"></i> 1. ĐẦU ĐOẠN</span></div>\n              <div class=\"tense-formula\">Topic / Opening Sentence</div>\n              <div style=\"font-size: var(--fs-body); line-height: 1.7; margin-top: 4px;\">\n                • Giới thiệu chủ đề mới cho các câu chi tiết phía sau.<br>\n                • Hoặc chuyển tiếp tự nhiên từ câu cuối của đoạn trước.<br>\n                • <em>Hỏi:</em> \"Câu nào bao quát ý cho các câu phía sau?\"\n              </div>\n            </div>\n            <div class=\"tense-card tense-gold\">\n              <div class=\"tense-header\"><span class=\"tense-name\"><i class=\"fa-solid fa-bridge\" style=\"color: var(--color-gold);\"></i> 2. GIỮA ĐOẠN</span></div>\n              <div class=\"tense-formula\">Cầu nối logic (N-1 ↔ N+1)</div>\n              <div style=\"font-size: var(--fs-body); line-height: 1.7; margin-top: 4px;\">\n                • Bắt buộc đọc kỹ cả <strong>câu liền trước</strong> và <strong>câu liền sau</strong>.<br>\n                • Thường bổ sung chi tiết (thời gian, địa điểm, lý do) hoặc bẻ hướng tương phản.\n              </div>\n            </div>\n            <div class=\"tense-card tense-green\">\n              <div class=\"tense-header\"><span class=\"tense-name\"><i class=\"fa-solid fa-flag-checkered\" style=\"color: var(--color-success);\"></i> 3. CUỐI ĐOẠN / THƯ</span></div>\n              <div class=\"tense-formula\">Kết luận / Call to Action</div>\n              <div style=\"font-size: var(--fs-body); line-height: 1.7; margin-top: 4px;\">\n                • Đưa ra kết quả, tóm tắt hoặc bước hành động tiếp theo.<br>\n                • Trong Email/Quảng cáo: hay là lời mời gọi (<em>Please contact us..., Register today...</em>).\n              </div>\n            </div>\n          </div>"
+          "html_content": "<div class=\"p6-table-wrap\">\n          <table class=\"p6-table\">\n            <thead><tr><th>Yếu tố</th><th>Cách soi manh mối trong bài</th></tr></thead>\n            <tbody>\n              <tr><td><strong>1. Topic (Chủ đề)</strong></td><td>Câu được chọn phải bám sát chủ đề chính của đoạn — loại ngay câu lạc đề dù có từ khóa giống.</td></tr>\n              <tr><td><strong>2. Logical Connection</strong></td><td>Khớp quan hệ logic với câu trước (<code>N-1</code>) và câu sau (<code>N+1</code>): giải thích, bổ sung, tương phản hay kết quả.</td></tr>\n              <tr><td><strong>3. Reference (Tham chiếu)</strong></td><td>Bắt các từ neo: <code>This / These / Those / It / They / Such / The former – The latter / This change – This policy</code>.</td></tr>\n              <tr><td><strong>4. Keyword Repetition</strong></td><td>Lặp từ khóa chủ đề hoặc paraphrase đồng nghĩa (kèm chuỗi mạo từ <code>a workshop ➔ the workshop</code>).</td></tr>\n              <tr><td><strong>5. Sentence Function</strong></td><td>Xác định vai trò chỗ trống: mở ý mới, giải thích, đưa ví dụ, bổ sung chi tiết, nêu kết quả hay kết luận.</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <div class=\"slide-callout callout-gold\" style=\"margin-top: 12px; padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-lightbulb\"></i> Minh họa thực chiến ETS 2024 – Test 01 (Câu 140)</span>\n          <div style=\"margin-top: 6px; line-height: 1.7;\">\n            Câu sau chỗ trống viết: <em>\"<strong>This</strong> can be done at the information desk at any branch location.\"</em> ➔ Đại từ <code>This</code> bắt buộc quy chiếu về <strong>hành động gia hạn</strong> ở câu điền: <em>\"<strong>Renewal must be completed</strong> at least one week before your card expires.\"</em>\n          </div>\n        </div>"
         },
         {
           "slide_index": 3,
-          "title": "II. 4 DẤU HIỆU \"KEO DÁN CÂU\" (COHESION CUES)",
+          "title": "B. 8 KIỂU CÂU THƯỜNG ĐƯỢC CHÈN & 3 VỊ TRÍ CHIẾN LƯỢC",
           "is_html": true,
-          "html_content": "<div class=\"verb-pattern-grid\">\n            <div class=\"verb-pattern-item\">\n              <div class=\"verb-phrase\"><span class=\"hl-core\">1. Đại từ & Từ chỉ định</span></div>\n              <div class=\"verb-meaning\"><code>it / they / them • this / that / these / those • such • one / ones</code></div>\n            </div>\n            <div class=\"verb-pattern-item theme-orange\">\n              <div class=\"verb-phrase\"><span class=\"hl-vocab\">2. Chuỗi mạo từ a/an ➔ the</span></div>\n              <div class=\"verb-meaning\">Nhắc lần 1: <code>a workshop</code> ➔ Lần 2: <code>the workshop</code></div>\n            </div>\n            <div class=\"verb-pattern-item theme-purple\">\n              <div class=\"verb-phrase\"><span class=\"hl-core-purple\">3. Từ nối logic câu sau</span></div>\n              <div class=\"verb-meaning\">Câu sau có <code>However</code> ➔ câu điền phải ngược chiều</div>\n            </div>\n            <div class=\"verb-pattern-item\">\n              <div class=\"verb-phrase\"><span class=\"hl-core\">4. Mạch thời gian & Chủ ngữ</span></div>\n              <div class=\"verb-meaning\">Khớp thì động từ & đúng đối tượng đang nói</div>\n            </div>\n          </div>\n          <div class=\"slide-callout callout-gold\" style=\"margin-top: 14px;\">\n            <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-lightbulb\"></i> Ví dụ cực sắc từ ETS 2024 Test 01 (Câu 140)</span>\n            <div style=\"margin-top: 6px; line-height: 1.75;\">\n              Câu sau chỗ trống viết: <em>\"<strong>This</strong> can be done at the information desk at any branch location.\"</em><br>\n              ➔ Đại từ <code>This</code> phải thay cho một <strong>hành động cần thực hiện</strong> trong câu điền vào ➔ khớp ngay đáp án: <em>\"<strong>Renewal must be completed</strong> at least one week before your card expires.\"</em>\n            </div>\n          </div>"
+          "html_content": "<div class=\"p6-table-wrap\" style=\"margin-bottom: 12px;\">\n          <table class=\"p6-table\">\n            <thead><tr><th>Kiểu câu chèn</th><th>Vai trò trong đoạn</th><th>Kiểu câu chèn</th><th>Vai trò trong đoạn</th></tr></thead>\n            <tbody>\n              <tr><td><strong>1. Explanation</strong></td><td>Giải thích rõ hơn cho ý câu trước</td><td><strong>5. Contrast</strong></td><td>Tạo bước ngoặt tương phản (<code>However</code>)</td></tr>\n              <tr><td><strong>2. Example</strong></td><td>Đưa ví dụ cụ thể minh họa</td><td><strong>6. Recommendation</strong></td><td>Đưa lời khuyên / hướng dẫn hành động</td></tr>\n              <tr><td><strong>3. Result</strong></td><td>Nêu kết quả / tác động tiếp theo</td><td><strong>7. Conclusion</strong></td><td>Tóm tắt ý hoặc Call to Action cuối thư</td></tr>\n              <tr><td><strong>4. Additional info</strong></td><td>Bổ sung thời gian, địa điểm, chi phí</td><td><strong>8. Background info</strong></td><td>Cung cấp bối cảnh mở đầu đoạn</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <div class=\"slide-grid-3\">\n          <div class=\"tense-card\"><div class=\"tense-header\"><span class=\"tense-name\">Đầu đoạn</span></div><div style=\"font-size: var(--fs-small); margin-top: 4px;\">Câu chủ đề bao quát hoặc câu chuyển tiếp từ đoạn trước.</div></div>\n          <div class=\"tense-card tense-gold\"><div class=\"tense-header\"><span class=\"tense-name\">Giữa đoạn</span></div><div style=\"font-size: var(--fs-small); margin-top: 4px;\">Cầu nối 2 chiều giữa câu trước (N-1) và câu sau (N+1).</div></div>\n          <div class=\"tense-card tense-green\"><div class=\"tense-header\"><span class=\"tense-name\">Cuối đoạn / thư</span></div><div style=\"font-size: var(--fs-small); margin-top: 4px;\">Kết luận hoặc lời kêu gọi hành động (<em>Please contact / Register...</em>).</div></div>\n        </div>"
         },
         {
           "slide_index": 4,
-          "title": "III. 3 CÁI BẪY KINH ĐIỂN CỦA ETS & QUY TRÌNH 4 BƯỚC",
+          "title": "C & E. QUY TRÌNH 5 BƯỚC LÀM BÀI & 5 LỖI THƯỜNG MẮC",
           "is_html": true,
-          "html_content": "<div class=\"slide-callout callout-red\">\n            <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-triangle-exclamation\"></i> 3 Bẫy thí sinh hay dính nhất</span>\n            <ul style=\"margin-top: 8px;\">\n              <li><strong>Bẫy 1 – Lặp từ khóa nhưng lạc mạch:</strong> Đáp án có chứa từ giống bài đọc (vd: <em>Tokyo, garden, card</em>) nhưng nói chuyện hoàn toàn khác chủ đề đang bàn.</li>\n              <li><strong>Bẫy 2 – Đại từ mồ côi:</strong> Đáp án có <code>He / She / They / This program</code> nhưng câu trước không hề nhắc tới đối tượng đó.</li>\n              <li><strong>Bẫy 3 – Đọc dịch cả đoạn ngay từ đầu:</strong> Làm chậm giờ Part 7! Luôn giải 3 câu ngắn trước, câu điền câu làm sau cùng.</li>\n            </ul>\n          </div>\n          <div class=\"slide-callout callout-green\" style=\"margin-top: 14px;\">\n            <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-list-check\"></i> Quy trình 4 bước giải nhanh (20–30 giây)</span>\n            <div style=\"margin-top: 6px; line-height: 1.8;\">\n              <strong>B1:</strong> Xác định vị trí chỗ trống (đầu / giữa / cuối đoạn).<br>\n              <strong>B2:</strong> Đọc kỹ <strong>câu liền trước (N-1)</strong> và <strong>câu liền sau (N+1)</strong>, gạch chân từ nối & đại từ.<br>\n              <strong>B3:</strong> Quét 4 đáp án, loại ngay câu lạc đề hoặc sai đại từ/thời gian.<br>\n              <strong>B4:</strong> Ghép đáp án vào đọc lướt lại 3 câu liên tiếp để kiểm tra độ mượt.\n            </div>\n          </div>"
+          "html_content": "<div class=\"slide-grid-2\">\n          <div class=\"slide-callout callout-green\" style=\"margin: 0;\">\n            <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-list-check\"></i> Quy trình 5 bước chuẩn phòng thi</span>\n            <ul class=\"p6-compact-list\">\n              <li><strong>Bước 1:</strong> Giải 3 câu ngắn trong đoạn trước để nắm trọn chủ đề đoạn văn.</li>\n              <li><strong>Bước 2:</strong> Đọc kỹ <strong>câu liền trước</strong> chỗ trống.</li>\n              <li><strong>Bước 3:</strong> Đọc kỹ <strong>câu liền sau</strong> chỗ trống (chú ý đại từ &amp; từ nối).</li>\n              <li><strong>Bước 4:</strong> Xác định đoạn đang thiếu thông tin/chức năng gì.</li>\n              <li><strong>Bước 5:</strong> Đối chiếu 4 phương án, loại bẫy và ghép đọc lại 3 câu liên tiếp.</li>\n            </ul>\n          </div>\n          <div class=\"slide-callout callout-red\" style=\"margin: 0;\">\n            <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-triangle-exclamation\"></i> 5 Lỗi học viên hay mắc nhất</span>\n            <ul class=\"p6-compact-list\">\n              <li>Chọn câu có <strong>từ vựng lặp giống bài</strong> nhưng lạc hướng nội dung.</li>\n              <li>Chỉ đọc câu trước mà <strong>quên đọc câu liền sau</strong>.</li>\n              <li>Chưa xác định chủ đề chính của đoạn đã vội chọn đáp án.</li>\n              <li>Bỏ qua <strong>đại từ tham chiếu</strong> (dính bẫy đại từ mồ côi không có đối tượng trước đó).</li>\n              <li>Chọn câu đúng ngữ pháp đứng riêng nhưng làm gãy mạch văn.</li>\n            </ul>\n          </div>\n        </div>"
         },
         {
           "slide_index": 5,
-          "title": "VÍ DỤ THỰC HÀNH 01: ĐIỀN CÂU GIỮA ĐOẠN",
+          "title": "VÍ DỤ THỰC HÀNH 01",
           "is_example": true,
           "is_multi": false,
-          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n            <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-puzzle-piece\"></i> Đọc kỹ câu liền trước và câu liền sau để chọn câu chèn liền mạch nhất</span>\n          </div>\n          <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n            <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.7;\">\n              We are pleased to announce that our annual company trip will take place next month. <span class=\"blank-space\">_ _ _ _</span> All employees are encouraged to participate in the outdoor team-building activities.\n            </div>\n          </div>",
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-puzzle-piece\"></i> Đọc kỹ toàn bộ ngữ cảnh trước và sau chỗ trống để chọn câu chèn phù hợp nhất</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.7;\">\n            The company will introduce a new employee training program next month. The program is designed to improve communication and leadership skills. <span class=\"blank-space\">_ _ _ _</span> Employees are encouraged to register before the end of this week.\n          </div>\n        </div>",
           "options": {
-            "A": "The accounting department is currently auditing the financial reports.",
-            "B": "This year, we will be staying at a beachfront resort in Da Nang.",
-            "C": "Please submit your revised budget proposal before Friday.",
-            "D": "The third-floor conference room has been booked for the meeting."
+            "A": "The company was established more than twenty years ago.",
+            "B": "All training materials will be provided free of charge.",
+            "C": "The company's products are sold in many countries.",
+            "D": "The manager recently attended an international conference."
           },
           "correct_answer": "B",
-          "explanation_html": "Câu trước báo lịch <em>chuyến du lịch công ty hàng năm</em>, câu sau khuyến khích tham gia <em>hoạt động ngoài trời</em> ➔ <strong class=\"hl-green\">B</strong> bổ sung địa điểm khu nghỉ dưỡng ven biển, nối liền mạch cả hai câu. A, C, D đều lạc đề."
+          "explanation_html": "• Câu 1 giới thiệu chương trình đào tạo mới; câu 2 nêu mục tiêu chương trình; câu cuối khuyến khích nhân viên đăng ký trước cuối tuần.<br>• Câu <strong class=\"hl-green\">B</strong> bổ sung thông tin quyền lợi trực tiếp về tài liệu đào tạo miễn phí, thúc đẩy tự nhiên sang lời mời đăng ký.<br>• Loại A, C, D vì đều lạc chủ đề dù lặp từ <em>company / manager</em>."
         },
         {
           "slide_index": 6,
-          "title": "VÍ DỤ THỰC HÀNH 02: ĐIỀN CÂU THEO DẤU HIỆU LIÊN KẾT",
+          "title": "VÍ DỤ THỰC HÀNH 02",
           "is_example": true,
           "is_multi": false,
-          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n            <span class=\"slide-badge-purple\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-link\"></i> Tìm dấu hiệu liên kết ở câu liền trước và câu liền sau chỗ trống</span>\n          </div>\n          <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n            <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.7;\">\n              Our downtown café has recently updated its weekday operating schedule. <span class=\"blank-space\">_ _ _ _</span> These adjustments will allow morning commuters to pick up coffee earlier on their way to work.\n            </div>\n          </div>",
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-purple\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-link\"></i> Soi dấu hiệu liên kết ở câu liền trước và câu liền sau chỗ trống</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.7;\">\n            Our downtown café has recently updated its weekday operating schedule. <span class=\"blank-space\">_ _ _ _</span> These adjustments will allow morning commuters to pick up coffee earlier on their way to work.\n          </div>\n        </div>",
           "options": {
             "A": "We will now open at 6:00 A.M. instead of 7:30 A.M. from Monday to Friday.",
             "B": "Our pastry chef won a national baking competition two years ago.",
@@ -532,7 +755,7 @@ const toeicPart6Data = {
             "D": "The café was originally established in a historic building downtown."
           },
           "correct_answer": "A",
-          "explanation_html": "Câu liền sau dùng cụm <code>These adjustments</code> (những điều chỉnh này) và nhắc <code>pick up coffee earlier</code> (mua cà phê sớm hơn) ➔ câu điền vào bắt buộc phải nêu chi tiết thay đổi giờ mở cửa sớm hơn ➔ chọn <strong class=\"hl-green\">A</strong>."
+          "explanation_html": "• Câu sau dùng cụm tham chiếu <code>These adjustments</code> (những điều chỉnh này) và nhắc <code>pick up coffee earlier</code> (mua cà phê sớm hơn).<br>➔ Câu điền vào phải nêu rõ thay đổi giờ mở cửa sớm hơn ➔ chọn <strong class=\"hl-green\">A</strong>. Loại B, C, D vì lệch hẳn chủ đề lịch mở cửa."
         }
       ],
       "questions": [
@@ -545,7 +768,7 @@ const toeicPart6Data = {
             "D": "The annual journalism award ceremony was held last Thursday."
           },
           "answer": "C",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Câu trước cảm ơn khách đăng ký tạp chí; câu sau hướng dẫn cập nhật <code>delivery address</code> (địa chỉ giao hàng) → câu ở giữa nối trực tiếp việc giao số báo đầu tiên → chọn <strong>C</strong>."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Câu trước cảm ơn khách đăng ký tạp chí; câu sau hướng dẫn cập nhật <code>delivery address</code> (địa chỉ giao hàng) → câu ở giữa phải nói về việc giao số tạp chí đầu tiên → chọn <strong>C</strong>."
         },
         {
           "question": "Read the context: 'The main elevator in Building B will undergo safety inspections this Saturday morning. ______ We apologize for any inconvenience this may cause.'",
@@ -556,7 +779,7 @@ const toeicPart6Data = {
             "D": "Office supplies can be requested through the internal portal."
           },
           "answer": "A",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Câu trước báo thang máy chính sẽ bảo trì sáng thứ Bảy; câu sau xin lỗi vì sự bất tiện → câu ở giữa đưa ra phương án thay thế (<code>During this time</code> = trong khoảng thời gian bảo trì đó) → chọn <strong>A</strong>."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Câu trước báo thang máy tạm dừng bảo trì; câu sau xin lỗi sự bất tiện → câu ở giữa đưa hướng dẫn thay thế với cụm neo thời gian <code>During this time</code> → chọn <strong>A</strong>."
         },
         {
           "question": "Read the context: 'GreenLeaf Organics is proud to introduce a new line of recyclable packaging for all its herbal teas. ______ However, retail prices for consumers will remain unchanged.'",
@@ -567,7 +790,7 @@ const toeicPart6Data = {
             "D": "The transition to eco-friendly materials required significant investment."
           },
           "answer": "D",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Câu sau bắt đầu bằng <code>However, retail prices will remain unchanged</code> (Tuy nhiên, giá bán lẻ vẫn không đổi) → câu điền trước đó phải nêu yếu tố lẽ ra có thể làm tăng giá (đầu tư chi phí lớn cho vật liệu thân thiện môi trường) → chọn <strong>D</strong>."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Câu sau mở đầu bằng từ nối tương phản <code>However, retail prices ... will remain unchanged</code> → câu trước đó phải nêu yếu tố lẽ ra làm tăng giá (đầu tư chi phí lớn cho vật liệu thân thiện môi trường) → chọn <strong>D</strong>."
         },
         {
           "question": "Read the context (End of an event invitation): 'Light refreshments will be served following the keynote presentation. ______'",
@@ -578,38 +801,66 @@ const toeicPart6Data = {
             "D": "Several local restaurants have recently updated their lunch menus."
           },
           "answer": "B",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B</span></strong><br><br><strong>Giải thích chi tiết:</strong><br>- Vị trí chỗ trống là <strong>câu kết của thư mời sự kiện</strong> → cần lời kêu gọi hành động (Call to Action: đăng ký giữ chỗ trước hạn) → chọn <strong>B</strong>."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Chỗ trống nằm ở <strong>vị trí kết thư mời sự kiện</strong> → cần lời kêu gọi hành động (Call to Action: phản hồi giữ chỗ trước hạn) → chọn <strong>B</strong>."
+        },
+        {
+          "question": "Read the context (Opening of paragraph 2 in a customer notice): '______ To help minimize disruption, our support team will extend live chat hours until 10:00 P.M. all week.'",
+          "options": {
+            "A": "Our company was founded in Chicago over thirty years ago.",
+            "B": "We understand that migrating to a new billing portal may raise questions.",
+            "C": "The annual picnic for employees will take place in July.",
+            "D": "Several new retail stores opened downtown earlier this spring."
+          },
+          "answer": "B",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Câu sau nêu giải pháp tăng giờ hỗ trợ trực tuyến nhằm giảm gián đoạn (<code>minimize disruption</code>) → câu mở đoạn phải nêu nguyên nhân gây thắc mắc/gián đoạn (chuyển đổi sang cổng thanh toán mới) → chọn <strong>B</strong>."
+        },
+        {
+          "question": "Read the context: 'Ms. Morales will step down as Chief Financial Officer at the end of June. ______ During her tenure, the company doubled its annual revenue and expanded into four new markets.'",
+          "options": {
+            "A": "We are deeply grateful for her twelve years of dedicated leadership.",
+            "B": "Please submit your travel reimbursement forms to accounting.",
+            "C": "The office kitchen will be repainted over the weekend.",
+            "D": "Parking fees in the central district have risen slightly."
+          },
+          "answer": "A",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Câu 1 báo tin bà Morales rời chức vụ CFO; câu 3 ca ngợi thành tựu trong nhiệm kỳ (<code>During her tenure...</code>) → câu ở giữa bày tỏ lời tri ân 12 năm lãnh đạo tận tâm, nối mượt hai vế → chọn <strong>A</strong>."
         }
       ]
     },
     {
       "id": 7,
-      "title": "ĐẠI TỪ & TỪ THAM CHIẾU XUYÊN CÂU (PRONOUNS & REFERENCE)",
+      "title": "ĐẠI TỪ & TỪ THAM CHIẾU (PRONOUN REFERENCE & TEXT COHESION)",
       "slides": [
         {
           "slide_index": 1,
-          "title": "CHUYÊN ĐỀ 07: ĐẠI TỪ & TỪ THAM CHIẾU (CHƯA CÓ Ở PART 5)",
+          "title": "CHUYÊN ĐỀ 07: ĐẠI TỪ & TỪ THAM CHIẾU XUYÊN CÂU",
           "is_html": true,
-          "html_content": "<div style=\"text-align: center; margin-top: 12px; padding: 20px 16px;\">\n        <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 16px;\">\n          <i class=\"fa-solid fa-people-arrows\"></i>\n        </div>\n        <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 12px;\">ĐẠI TỪ & TỪ THAM CHIẾU</h2>\n        <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 650px; margin: 0 auto 20px auto; line-height: 1.75; text-align: center !important;\">\n          Trong đề thi <strong>ETS 2024 Part 6</strong>, câu hỏi Đại từ xuất hiện xuyên suốt để kiểm tra khả năng <strong>quy chiếu về danh từ ở câu liền trước</strong> (số ít / số nhiều, người / vật) và phân biệt 5 dạng đại từ trong câu.\n        </p>\n        <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n          <span class=\"pos-tag\">6 Dạng Đại từ cơ bản</span>\n          <span class=\"pos-tag tag-gold\">Đại từ sở hữu vs Tính từ sở hữu</span>\n          <span class=\"pos-tag\">Từ tham chiếu (this / those / one / ones)</span>\n        </div>\n      </div>"
+          "html_content": "<div style=\"text-align: center; margin-top: 10px; padding: 18px 16px;\">\n          <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 14px;\">\n            <i class=\"fa-solid fa-people-arrows\"></i>\n          </div>\n          <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 10px;\">PRONOUN REFERENCE &amp; COHESION</h2>\n          <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 680px; margin: 0 auto 18px auto; line-height: 1.75; text-align: center !important;\">\n            Trong Part 6, học chuyên đề này <strong>không dừng ở việc thuộc bảng đại từ</strong>, mà trọng tâm là rèn kỹ năng <strong>lần dấu chính xác đối tượng được thay thế xuyên đoạn văn</strong> — kể cả khi đại từ thay cho <em>cả một mệnh đề hay một ý tưởng</em>!\n          </p>\n          <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n            <span class=\"pos-tag\">Nhân xưng / Sở hữu / Phản thân</span>\n            <span class=\"pos-tag tag-gold\">Chỉ định &amp; Bất định</span>\n            <span class=\"pos-tag\">Cụm tham chiếu Part 6 &amp; Kỹ năng 4 bước</span>\n          </div>\n        </div>"
         },
         {
           "slide_index": 2,
-          "title": "I. BẢNG 6 DẠNG ĐẠI TỪ & VỊ TRÍ VÀNG TRONG CÂU",
+          "title": "A & B. ĐẠI TỪ NHÂN XƯNG – SỞ HỮU – PHẢN THÂN & CHỈ ĐỊNH",
           "is_html": true,
-          "html_content": "<div class=\"suffix-header-badge\"><i class=\"fa-solid fa-table\" style=\"margin-right: 6px;\"></i> Phân biệt nhanh 6 chức năng của Đại từ</div>\n      <div class=\"verb-pattern-grid\">\n        <div class=\"verb-pattern-item\">\n          <div class=\"verb-phrase\"><span class=\"hl-core\">1. Đại từ Chủ ngữ (S)</span></div>\n          <div class=\"verb-meaning\"><code>I / you / he / she / it / we / they</code> + V</div>\n        </div>\n        <div class=\"verb-pattern-item\">\n          <div class=\"verb-phrase\"><span class=\"hl-core\">2. Đại từ Tân ngữ (O)</span></div>\n          <div class=\"verb-meaning\">Sau V / Giới từ: <code>me / you / him / her / it / us / them</code></div>\n        </div>\n        <div class=\"verb-pattern-item theme-orange\">\n          <div class=\"verb-phrase\"><span class=\"hl-vocab\">3. Tính từ Sở hữu</span></div>\n          <div class=\"verb-meaning\"><code>my / your / his / her / its / our / their</code> + <strong>Danh từ</strong></div>\n        </div>\n        <div class=\"verb-pattern-item theme-orange\">\n          <div class=\"verb-phrase\"><span class=\"hl-vocab\">4. Đại từ Sở hữu</span></div>\n          <div class=\"verb-meaning\">Đứng 1 mình (không + N): <code>mine / yours / his / hers / ours / theirs</code></div>\n        </div>\n        <div class=\"verb-pattern-item theme-purple\">\n          <div class=\"verb-phrase\"><span class=\"hl-core-purple\">5. Đại từ Phản thân</span></div>\n          <div class=\"verb-meaning\"><code>myself / yourself / himself / herself / itself / ourselves / themselves</code></div>\n        </div>\n        <div class=\"verb-pattern-item theme-purple\">\n          <div class=\"verb-phrase\"><span class=\"hl-core-purple\">6. Đại từ Hỗ tương</span></div>\n          <div class=\"verb-meaning\"><code>each other / one another</code> (lẫn nhau giữa các đối tượng)</div>\n        </div>\n      </div>\n      <div class=\"slide-callout callout-gold\" style=\"margin-top: 14px;\">\n        <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-bolt\"></i> Bẫy hay gặp nhất trong Part 6</span>\n        <div style=\"margin-top: 6px; line-height: 1.75;\">\n          • <code>their</code> (Tính từ sở hữu) <strong>bắt buộc có danh từ phía sau</strong> (<em>their proposal</em>).<br>\n          • <code>theirs / ours</code> (Đại từ sở hữu) <strong>đứng độc lập = Tính từ sở hữu + Danh từ đã nhắc trước đó</strong> (<em>similar to <strong>ours</strong></em> = <em>our company / our design</em>).<br>\n          • <code>by + Đại từ phản thân</code> = tự mình làm (<em>by himself / by themselves</em>).\n        </div>\n      </div>"
+          "html_content": "<div class=\"p6-table-wrap\" style=\"margin-bottom: 12px;\">\n          <table class=\"p6-table\">\n            <thead><tr><th>Chủ ngữ (S)</th><th>Tân ngữ (O)</th><th>TT Sở hữu (+ N)</th><th>ĐT Sở hữu (độc lập)</th><th>Phản thân (by + ...)</th></tr></thead>\n            <tbody>\n              <tr><td><code>I / We</code></td><td><code>me / us</code></td><td><code>my / our</code></td><td><code>mine / ours</code></td><td><code>myself / ourselves</code></td></tr>\n              <tr><td><code>You</code></td><td><code>you</code></td><td><code>your</code></td><td><code>yours</code></td><td><code>yourself / yourselves</code></td></tr>\n              <tr><td><code>He / She / It</code></td><td><code>him / her / it</code></td><td><code>his / her / its</code></td><td><code>his / hers / —</code></td><td><code>himself / herself / itself</code></td></tr>\n              <tr><td><code>They</code></td><td><code>them</code></td><td><code>their</code></td><td><code>theirs</code></td><td><code>themselves</code></td></tr>\n            </tbody>\n          </table>\n        </div>\n        <div class=\"slide-callout callout-gold\" style=\"padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-hand-point-right\"></i> B. Đại từ chỉ định (Demonstratives): This / That / These / Those</span>\n          <div style=\"margin-top: 6px; line-height: 1.7;\">\n            • <strong>Lưu ý vàng Part 6:</strong> <code>This / That</code> không chỉ thay thế 1 danh từ số ít mà thường thay cho <strong>CẢ MỘT SỰ VIỆC / Ý TƯỞNG</strong> vừa nêu ở câu trước!<br>\n            <em>VD: The company has introduced a new payment policy. <strong>This</strong> will help customers complete transactions more easily.</em> (<code>This</code> = việc áp dụng chính sách thanh toán mới).<br>\n            • Cấu trúc ETS kinh điển: <code>Those who + V (số nhiều)</code> = <em>Những người mà...</em>\n          </div>\n        </div>"
         },
         {
           "slide_index": 3,
-          "title": "II. TỪ THAM CHIẾU XUYÊN CÂU (REFERENCE WORDS)",
+          "title": "C & D. ĐẠI TỪ BẤT ĐỊNH & VAI TRÒ THAM CHIẾU CỦA ĐẠI TỪ QUAN HỆ",
           "is_html": true,
-          "html_content": "<div class=\"slide-grid-2\">\n        <div class=\"suffix-card\">\n          <div class=\"suffix-word-row\"><span class=\"suffix-word\">It / They / Them</span><span class=\"suffix-ipa\">Quy chiếu số ít / nhiều</span></div>\n          <div class=\"suffix-meaning\">Luôn dò ngược về câu trước xem danh từ gốc là <strong>số ít</strong> (<code>library card → It</code>) hay <strong>số nhiều</strong> (<code>rain gardens → They</code>).</div>\n        </div>\n        <div class=\"suffix-card card-gold\">\n          <div class=\"suffix-word-row\"><span class=\"suffix-word\">This / That / These / Those</span><span class=\"suffix-ipa\">Chỉ định</span></div>\n          <div class=\"suffix-meaning\"><code>This/That</code> (+ N số ít hoặc cả ý câu trước); <code>These/Those</code> (+ N số nhiều). Đặc biệt: <code>Those who + V</code> = <em>Những người mà...</em></div>\n        </div>\n        <div class=\"suffix-card card-green\">\n          <div class=\"suffix-word-row\"><span class=\"suffix-word\">One / Ones</span><span class=\"suffix-ipa\">Thay danh từ đếm được</span></div>\n          <div class=\"suffix-meaning\">Thay cho danh từ đếm được đã nhắc trước để tránh lặp: <code>a new one</code> (số ít), <code>the old ones</code> (số nhiều).</div>\n        </div>\n        <div class=\"suffix-card\">\n          <div class=\"suffix-word-row\"><span class=\"suffix-word\">Such (+ a/an) + N</span><span class=\"suffix-ipa\">Tóm ý câu trước</span></div>\n          <div class=\"suffix-meaning\">Nghĩa là <em>như vậy / như thế</em>: <code>such changes</code>, <code>such an event</code> — luôn ám chỉ sự việc vừa nêu ở câu liền trước.</div>\n        </div>\n      </div>"
+          "html_content": "<div class=\"slide-grid-2\">\n          <div class=\"slide-callout\" style=\"margin: 0;\">\n            <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-users\"></i> D. Đại từ Bất định (Indefinite Pronouns)</span>\n            <div style=\"margin-top: 8px; line-height: 1.75; font-size: var(--fs-body);\">\n              • <strong>Chỉ người:</strong> <code>someone / somebody</code>, <code>anyone / anybody</code>, <code>everyone / everybody</code>, <code>no one / nobody</code>.<br>\n              • <strong>Chỉ vật:</strong> <code>something</code>, <code>anything</code>, <code>everything</code>, <code>nothing</code>.<br>\n              • <strong>Quy tắc:</strong> Luôn chia động từ <strong>số ít</strong>. Xuất hiện trực tiếp trong <strong>ETS 2024 – Test 05 Q144</strong>: <em>To accommodate <strong>everyone</strong>, several workshops will be conducted.</em>\n            </div>\n          </div>\n          <div class=\"slide-callout callout-purple\" style=\"margin: 0;\">\n            <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-link\"></i> C. Đại từ Quan hệ trong ngữ cảnh Part 6</span>\n            <div style=\"margin-top: 8px; line-height: 1.75; font-size: var(--fs-body);\">\n              • <code>who</code> (người – S), <code>whom</code> (người – O), <code>which</code> (vật), <code>that</code> (người/vật – MĐ xác định), <code>whose + N</code> (sở hữu).<br>\n              • <strong>Điểm nhấn Part 6:</strong> <code>, which</code> sau dấu phẩy có thể thay cho <strong>cả mệnh đề trước</strong>.<br>\n              <span class=\"pos-tag\" style=\"cursor:pointer; margin-top:6px;\" onclick=\"document.querySelector('.submenu-item[data-id=&quot;6&quot;]').click()\">Ôn chi tiết Mệnh đề quan hệ ở PART 05 – CĐ 06</span>\n            </div>\n          </div>\n        </div>"
         },
         {
           "slide_index": 4,
-          "title": "VÍ DỤ THỰC HÀNH (TRÍCH ETS 2024 – TEST 01, CÂU 134)",
+          "title": "E & F. CỤM TỪ THAM CHIẾU PART 6 & KỸ NĂNG 4 BƯỚC",
+          "is_html": true,
+          "html_content": "<div class=\"p6-table-wrap\" style=\"margin-bottom: 12px;\">\n          <table class=\"p6-table\">\n            <thead><tr><th>Cụm tham chiếu (Reference Expressions)</th><th>Ý nghĩa</th><th>Cụm tham chiếu</th><th>Ý nghĩa</th></tr></thead>\n            <tbody>\n              <tr><td><strong>This decision / change / policy</strong></td><td>Quyết định / thay đổi / chính sách này</td><td><strong>The former / The latter</strong></td><td>Đối tượng nhắc trước / nhắc sau</td></tr>\n              <tr><td><strong>This procedure / arrangement</strong></td><td>Quy trình / sắp xếp này</td><td><strong>Such a measure / Such changes</strong></td><td>Biện pháp / thay đổi như vậy</td></tr>\n              <tr><td><strong>The above-mentioned</strong></td><td>Được đề cập ở trên</td><td><strong>The same / One – Ones</strong></td><td>Điều tương tự / thay N đếm được</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <div class=\"slide-callout callout-green\" style=\"padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-compass\"></i> F. Kỹ năng 4 bước xác định Reference &amp; Cảnh báo quan trọng</span>\n          <div style=\"margin-top: 6px; line-height: 1.75;\">\n            <strong>B1:</strong> Xác định đại từ ➔ <strong>B2:</strong> Dò danh từ / ý tưởng phía trước ➔ <strong>B3:</strong> Khớp số ít / số nhiều &amp; người / vật ➔ <strong>B4:</strong> Đọc lại xác nhận logic.<br>\n            <strong class=\"hl-red\">Lưu ý vàng:</strong> Không phải đại từ nào cũng thay cho danh từ đứng gần nhất! <em>VD: \"The company renovated its main office. <strong>The project</strong> required three months to complete. <strong>It</strong> has significantly improved the working environment.\"</em> ➔ <code>It</code> = <strong>The renovation project</strong> (không phải <em>three months</em>).\n          </div>\n        </div>"
+        },
+        {
+          "slide_index": 5,
+          "title": "VÍ DỤ THỰC HÀNH 01 (TRÍCH ETS 2024 – TEST 01, CÂU 134)",
           "is_example": true,
           "is_multi": false,
-          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n        <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-people-arrows\"></i> Xác định đối tượng quy chiếu ở câu liền trước để chọn đại từ đúng</span>\n      </div>\n      <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n        <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n          Best of all, rain gardens are always beneficial to the local environment. Among other things, <span class=\"blank-space\">_ _ _ _</span> improve drainage and protect rivers and streams.\n        </div>\n      </div>",
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-people-arrows\"></i> Xác định đối tượng quy chiếu ở câu liền trước để chọn đại từ đúng</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n            Best of all, rain gardens are always beneficial to the local environment. Among other things, <span class=\"blank-space\">_ _ _ _</span> improve drainage and protect rivers and streams.\n          </div>\n        </div>",
           "options": {
             "A": "we",
             "B": "they",
@@ -617,14 +868,14 @@ const toeicPart6Data = {
             "D": "yours"
           },
           "correct_answer": "B",
-          "explanation_html": "• Chỗ trống là chủ ngữ cho động từ số nhiều <code>improve</code>.<br>• Đối tượng đang được nói đến ở câu trước là <code>rain gardens</code> (những khu vườn mưa – danh từ số nhiều) ➔ dùng đại từ chủ ngữ ngôi thứ 3 số nhiều <strong class=\"hl-green\">B. they</strong>."
+          "explanation_html": "• Chỗ trống làm chủ ngữ cho động từ số nhiều <code>improve</code> và <code>protect</code>.<br>• Đối tượng thực hiện lợi ích môi trường được nhắc ở câu trước là danh từ số nhiều <code>rain gardens</code> ➔ chọn đại từ chủ ngữ ngôi 3 số nhiều <strong class=\"hl-green\">B. they</strong>."
         },
         {
-          "slide_index": 5,
-          "title": "VÍ DỤ THỰC HÀNH 02: PHÂN BIỆT DẠNG ĐẠI TỪ",
+          "slide_index": 6,
+          "title": "VÍ DỤ THỰC HÀNH 02",
           "is_example": true,
           "is_multi": false,
-          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n        <span class=\"slide-badge-purple\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-scale-balanced\"></i> Phân tích vị trí chỗ trống và cấu trúc vế sau để chọn đúng dạng đại từ</span>\n      </div>\n      <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n        <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n          Our competitor's warranty covers parts for only one year, whereas <span class=\"blank-space\">_ _ _ _</span> provides full coverage for three years.\n        </div>\n      </div>",
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-purple\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-scale-balanced\"></i> Phân tích vị trí chỗ trống và cấu trúc vế sau để chọn đúng dạng đại từ</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n            Our competitor's warranty covers parts for only one year, whereas <span class=\"blank-space\">_ _ _ _</span> provides full coverage for three years.\n          </div>\n        </div>",
           "options": {
             "A": "we",
             "B": "our",
@@ -632,7 +883,7 @@ const toeicPart6Data = {
             "D": "ourselves"
           },
           "correct_answer": "C",
-          "explanation_html": "• Sau chỗ trống là động từ số ít <code>provides</code> (không có danh từ đi kèm) ➔ loại <code>our</code> (tính từ sở hữu cần + N) và <code>we</code> (đi với động từ số nhiều).<br>• Cần đại từ sở hữu <strong>ours</strong> (= <em>our warranty</em>: chế độ bảo hành của chúng tôi) ➔ chọn <strong class=\"hl-green\">C. ours</strong>."
+          "explanation_html": "• Sau chỗ trống là động từ chia số ít <code>provides</code> (không có danh từ đi kèm) ➔ loại <code>our</code> (cần + N) và <code>we</code> (đi với động từ số nhiều).<br>• Cần đại từ sở hữu đứng độc lập <strong>ours</strong> (= <em>our warranty</em>: chế độ bảo hành của chúng tôi) ➔ chọn <strong class=\"hl-green\">C. ours</strong>."
         }
       ],
       "questions": [
@@ -645,7 +896,7 @@ const toeicPart6Data = {
             "D": "Itself"
           },
           "answer": "B",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. It</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Chỗ trống làm chủ ngữ thay thế cho danh từ số ít <code>your library card</code> ở câu liền trước → chọn <strong class=\"hl-vocab\">It</strong>.<br>• Loại A (số nhiều), C (tính từ sở hữu cần danh từ), D (đại từ phản thân không làm chủ ngữ)."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. It</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Quy chiếu về danh từ chỉ vật số ít <code>your library card</code> ở câu liền trước làm chủ ngữ → chọn <strong class=\"hl-vocab\">It</strong>.<br>• Loại A (số nhiều), C (tính từ sở hữu cần + N), D (đại từ phản thân không đứng làm chủ ngữ)."
         },
         {
           "question": "______ who wish to attend the afternoon workshop should sign up at the reception desk by noon.",
@@ -667,7 +918,7 @@ const toeicPart6Data = {
             "D": "themselves"
           },
           "answer": "D",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. themselves</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cấu trúc <code>by + đại từ phản thân</code> mang nghĩa <em>tự mình làm</em> (không cần ai giúp) → chủ ngữ số nhiều <code>The marketing specialists</code> (các chuyên viên tiếp thị) quy chiếu bằng <strong class=\"hl-vocab\">themselves</strong>."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. themselves</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cấu trúc <code>by + đại từ phản thân</code> = tự mình làm (không nhờ bên ngoài) → chủ ngữ số nhiều <code>The marketing specialists</code> quy chiếu bằng <strong class=\"hl-vocab\">themselves</strong>."
         },
         {
           "question": "If the printer on the second floor is out of service, staff members may use the ______ located in the east wing.",
@@ -678,44 +929,81 @@ const toeicPart6Data = {
             "D": "them"
           },
           "answer": "C",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. one</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Thay thế cho danh từ đếm được số ít <code>the printer</code> đã nhắc ở vế trước sau mạo từ <code>the</code> → chọn <strong class=\"hl-vocab\">one</strong> (chiếc máy in ở khu cánh đông). Loại A vì số nhiều."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. one</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Sau mạo từ <code>the</code> cần từ thay thế cho danh từ đếm được số ít <code>the printer</code> đã nêu ở vế trước → chọn <strong class=\"hl-vocab\">one</strong>. Loại A vì số nhiều."
+        },
+        {
+          "question": "To accommodate ______ in the company, four separate safety training sessions will be held across different shifts this week.",
+          "options": {
+            "A": "everyone",
+            "B": "his",
+            "C": "itself",
+            "D": "whose"
+          },
+          "answer": "A",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. everyone</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Sau ngoại động từ <code>accommodate</code> (đáp ứng, sắp xếp cho) cần đại từ bất định chỉ toàn bộ nhân viên trong công ty → chọn <strong class=\"hl-vocab\">everyone</strong> (mô phỏng trực tiếp ETS 2024 Test 05 Q144)."
+        },
+        {
+          "question": "The board reviewed two proposals: relocating to a suburban office park or renovating our current headquarters. After analyzing costs, management approved ______.",
+          "options": {
+            "A": "the latter",
+            "B": "the other one's",
+            "C": "themselves",
+            "D": "whose"
+          },
+          "answer": "A",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. the latter</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Câu trước nêu 2 phương án rõ ràng → cụm tham chiếu <code>the latter</code> (phương án được nhắc sau = cải tạo trụ sở hiện tại) đóng vai trò tân ngữ chuẩn xác về ngữ pháp và văn phong thương mại → chọn <strong class=\"hl-vocab\">the latter</strong>."
         }
       ]
     },
     {
       "id": 8,
-      "title": "CÂU ĐIỀU KIỆN, ĐẢO NGỮ & THỨC GIẢ ĐỊNH (CONDITIONALS & SUBJUNCTIVE)",
+      "title": "ĐIỀU KIỆN & GIẢ ĐỊNH TRONG VĂN BẢN CÔNG SỞ (CONDITIONALS & SUBJUNCTIVE)",
       "slides": [
         {
           "slide_index": 1,
-          "title": "CHUYÊN ĐỀ 08: ĐIỀU KIỆN, ĐẢO NGỮ & GIẢ ĐỊNH (CHƯA CÓ Ở PART 5)",
+          "title": "CHUYÊN ĐỀ 08: ĐIỀU KIỆN & GIẢ ĐỊNH TRONG VĂN BẢN PART 6",
           "is_html": true,
-          "html_content": "<div style=\"text-align: center; margin-top: 12px; padding: 20px 16px;\">\n        <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 16px;\">\n          <i class=\"fa-solid fa-code-branch\"></i>\n        </div>\n        <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 12px;\">ĐIỀU KIỆN • ĐẢO NGỮ • GIẢ ĐỊNH</h2>\n        <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 650px; margin: 0 auto 20px auto; line-height: 1.75; text-align: center !important;\">\n          Ba cấu trúc ngữ pháp trang trọng cực hay xuất hiện trong <strong>Email, Thông báo & Thư thương mại Part 6</strong> nhưng chưa được học ở Part 5 — nắm chắc công thức giúp ăn trọn điểm trong 5 giây!\n        </p>\n        <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n          <span class=\"pos-tag\">3 Loại Câu Điều Kiện</span>\n          <span class=\"pos-tag tag-gold\">Đảo ngữ Should / Were / Had</span>\n          <span class=\"pos-tag\">Thức Giả Định (that + S + V0)</span>\n        </div>\n      </div>"
+          "html_content": "<div style=\"text-align: center; margin-top: 10px; padding: 18px 16px;\">\n          <div style=\"width: 64px; height: 64px; border-radius: 18px; background: rgba(87, 144, 171, 0.16); border: 1px solid rgba(156, 205, 219, 0.35); display: inline-flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--color-cyan); margin-bottom: 14px;\">\n            <i class=\"fa-solid fa-code-branch\"></i>\n          </div>\n          <h2 class=\"hl-cyan\" style=\"font-size: var(--fs-title); font-family: var(--font-heading); margin-bottom: 10px;\">CONDITIONALS &amp; SUBJUNCTIVE</h2>\n          <p style=\"font-size: var(--fs-body); color: var(--text-secondary); max-width: 680px; margin: 0 auto 18px auto; line-height: 1.75; text-align: center !important;\">\n            Thay vì lặp lại lý thuyết ngữ pháp rời rạc, chuyên đề tập trung vào đúng những cấu trúc <strong>điều kiện, đảo ngữ trang trọng và thức giả định</strong> xuất hiện dày đặc trong <strong>Thông báo, Quy định, Email yêu cầu &amp; Đề xuất</strong> của TOEIC Part 6.\n          </p>\n          <div style=\"display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;\">\n            <span class=\"pos-tag\">4 Loại điều kiện &amp; 10 Từ nối</span>\n            <span class=\"pos-tag tag-gold\">Phân biệt 3 cặp dễ nhầm &amp; Đảo ngữ</span>\n            <span class=\"pos-tag\">Thức Giả Định (Subjunctive)</span>\n          </div>\n        </div>"
         },
         {
           "slide_index": 2,
-          "title": "I. 3 LOẠI CÂU ĐIỀU KIỆN & TỪ NỐI ĐIỀU KIỆN",
+          "title": "A & B. 4 LOẠI CÂU ĐIỀU KIỆN & 10 TỪ NỐI ĐIỀU KIỆN CÔNG SỞ",
           "is_html": true,
-          "html_content": "<div class=\"slide-grid-3\">\n        <div class=\"tense-card\">\n          <div class=\"tense-header\"><span class=\"tense-name\">Loại 1 (Có thể xảy ra)</span></div>\n          <div class=\"tense-formula\">If + Hiện tại đơn, will/can/V0</div>\n          <div style=\"font-size: var(--fs-body); line-height: 1.65; margin-top: 4px;\">\n            <em>If you have any questions, please contact us.</em>\n          </div>\n        </div>\n        <div class=\"tense-card tense-gold\">\n          <div class=\"tense-header\"><span class=\"tense-name\">Loại 2 (Trái hiện tại)</span></div>\n          <div class=\"tense-formula\">If + Quá khứ đơn (were), would + V0</div>\n          <div style=\"font-size: var(--fs-body); line-height: 1.65; margin-top: 4px;\">\n            <em>If we had a larger budget, we would expand faster.</em>\n          </div>\n        </div>\n        <div class=\"tense-card tense-green\">\n          <div class=\"tense-header\"><span class=\"tense-name\">Loại 3 (Trái quá khứ)</span></div>\n          <div class=\"tense-formula\">If + had V3, would have V3</div>\n          <div style=\"font-size: var(--fs-body); line-height: 1.65; margin-top: 4px;\">\n            <em>If they had ordered earlier, the items would have arrived.</em>\n          </div>\n        </div>\n      </div>\n      <div class=\"slide-callout\" style=\"margin-top: 14px;\">\n        <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-tags\"></i> Từ nối điều kiện hay thay thế cho IF trong Part 6</span>\n        <div class=\"pos-tag-group\" style=\"margin-top: 8px;\">\n          <span class=\"pos-tag\">Unless (= If... not: Trừ khi)</span>\n          <span class=\"pos-tag\">Provided (that) / As long as (Miễn là)</span>\n          <span class=\"pos-tag tag-gold\">In case (Phòng khi)</span>\n          <span class=\"pos-tag tag-gold\">On condition that (Với điều kiện là)</span>\n        </div>\n      </div>"
+          "html_content": "<div class=\"p6-table-wrap\" style=\"margin-bottom: 12px;\">\n          <table class=\"p6-table\">\n            <thead><tr><th>Loại</th><th>Cấu trúc chuẩn</th><th>Ứng dụng trong văn bản TOEIC</th></tr></thead>\n            <tbody>\n              <tr><td><strong>Zero Conditional</strong></td><td><code>If + Present Simple, Present Simple</code></td><td>Quy định, chính sách luôn đúng (<em>If a card expires, access stops.</em>)</td></tr>\n              <tr><td><strong>First Conditional</strong></td><td><code>If + Present Simple, will / can / V0</code></td><td>Hướng dẫn, thông báo khả thi (<em>If you need help, please contact us.</em>)</td></tr>\n              <tr><td><strong>Second Conditional</strong></td><td><code>If + Past Simple (were), would + V0</code></td><td>Giả định hiện tại / tương lai (<em>If we had more staff, we would expand.</em>)</td></tr>\n              <tr><td><strong>Third Conditional</strong></td><td><code>If + had + V3, would have + V3</code></td><td>Giả định trái quá khứ (<em>If it had arrived earlier, we would have shipped it.</em>)</td></tr>\n            </tbody>\n          </table>\n        </div>\n        <div class=\"slide-callout\" style=\"padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-tags\"></i> B. 10 Từ &amp; cụm từ điều kiện hay gặp trong Part 6</span>\n          <div class=\"pos-tag-group\" style=\"margin-top: 8px;\">\n            <span class=\"pos-tag\">If (Nếu)</span>\n            <span class=\"pos-tag\">Unless (Trừ khi)</span>\n            <span class=\"pos-tag\">Provided / Providing that (Với điều kiện là)</span>\n            <span class=\"pos-tag\">As long as (Miễn là)</span>\n            <span class=\"pos-tag tag-gold\">In case (Phòng khi)</span>\n            <span class=\"pos-tag tag-gold\">Even if (Ngay cả khi)</span>\n            <span class=\"pos-tag tag-gold\">Only if (Chỉ khi)</span>\n            <span class=\"pos-tag\">Otherwise (Nếu không thì)</span>\n            <span class=\"pos-tag\">Whether or not (Dù có hay không)</span>\n          </div>\n        </div>"
         },
         {
           "slide_index": 3,
-          "title": "II. ĐẢO NGỮ CÂU ĐIỀU KIỆN (ĐẶC SẢN EMAIL TOEIC)",
+          "title": "C. PHÂN BIỆT 3 CẶP DỄ NHẦM & ĐẢO NGỮ ĐIỀU KIỆN ĐẶC SẢN ETS",
           "is_html": true,
-          "html_content": "<div class=\"slide-callout callout-gold\" style=\"margin-bottom: 14px;\">\n        <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-star\"></i> Bỏ \"IF\" – Đưa trợ động từ lên đầu câu cho trang trọng</span>\n        <div style=\"margin-top: 6px;\">Khi thấy đầu câu là chỗ trống theo sau bởi <code>S + V0</code> (chủ ngữ + động từ nguyên mẫu không chia), hãy nghĩ ngay tới <strong>Should</strong>!</div>\n      </div>\n      <div class=\"slide-grid-3\">\n        <div class=\"tense-card\">\n          <div class=\"tense-header\"><span class=\"tense-name\">Đảo ngữ Loại 1 (Ra thi nhiều nhất!)</span></div>\n          <div class=\"tense-formula\">Should + S + V0, ...</div>\n        </div>\n        <div class=\"tense-card tense-gold\">\n          <div class=\"tense-header\"><span class=\"tense-name\">Đảo ngữ Loại 2</span></div>\n          <div class=\"tense-formula\">Were + S + (to V0 / N / Adj), S + would V0</div>\n        </div>\n        <div class=\"tense-card tense-green\">\n          <div class=\"tense-header\"><span class=\"tense-name\">Đảo ngữ Loại 3</span></div>\n          <div class=\"tense-formula\">Had + S + V3/ed, S + would have V3/ed</div>\n        </div>\n      </div>\n      <div class=\"slide-callout\" style=\"margin-top: 14px;\">\n        <strong>Ví dụ kinh điển:</strong> <code>Should</code> you need further assistance, please do not hesitate to contact us. <em>(= If you need further assistance...)</em>\n      </div>"
+          "html_content": "<div class=\"slide-callout\" style=\"margin-bottom: 12px; padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-scale-balanced\"></i> Phân biệt nhanh 3 cặp dễ nhầm trong quy định &amp; thông báo</span>\n          <ul class=\"p6-compact-list\">\n            <li><strong>If vs. Unless (= If... not):</strong> <em><strong>Unless</strong> you submit the form (= If you do not submit), your application will not be processed.</em></li>\n            <li><strong>In case vs. If:</strong> <code>In case</code> = làm sẵn để phòng hờ (<em>Bring an umbrella <strong>in case</strong> it rains</em>); <code>If</code> = xảy ra rồi mới làm (<em><strong>If</strong> it rains, we will cancel the event</em>).</li>\n            <li><strong>As long as vs. Provided (that):</strong> Đồng nghĩa (<em>miễn là / với điều kiện là</em>): <em>Employees may work remotely <strong>as long as / provided that</strong> they meet standards.</em></li>\n          </ul>\n        </div>\n        <div class=\"slide-grid-3\">\n          <div class=\"tense-card\">\n            <div class=\"tense-header\"><span class=\"tense-name\">Đảo ngữ Loại 1 (Ra nhiều!)</span></div>\n            <div class=\"tense-formula\">Should + S + V0, ...</div>\n            <div style=\"font-size: var(--fs-small); margin-top: 4px;\"><em><strong>Should</strong> you need help, call us.</em></div>\n          </div>\n          <div class=\"tense-card tense-gold\">\n            <div class=\"tense-header\"><span class=\"tense-name\">Đảo ngữ Loại 2</span></div>\n            <div class=\"tense-formula\">Were + S + (to V0 / N / Adj)...</div>\n            <div style=\"font-size: var(--fs-small); margin-top: 4px;\"><em><strong>Were</strong> we to expand, we would hire more staff.</em></div>\n          </div>\n          <div class=\"tense-card tense-green\">\n            <div class=\"tense-header\"><span class=\"tense-name\">Đảo ngữ Loại 3</span></div>\n            <div class=\"tense-formula\">Had + S + V3, S + would have V3</div>\n            <div style=\"font-size: var(--fs-small); margin-top: 4px;\"><em><strong>Had</strong> they ordered earlier, it would have arrived.</em></div>\n          </div>\n        </div>"
         },
         {
           "slide_index": 4,
-          "title": "III. THỨC GIẢ ĐỊNH (SUBJUNCTIVE MOOD – V0 KHÔNG CHIA)",
+          "title": "D & E. THỨC GIẢ ĐỊNH (SUBJUNCTIVE) & PHƯƠNG PHÁP 4 BƯỚC",
           "is_html": true,
-          "html_content": "<div class=\"slide-callout\">\n        <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-gavel\"></i> Công thức Thức Giả Định trong văn bản chính thức</span>\n        <div style=\"margin-top: 8px; line-height: 1.8;\">\n          Sau các <strong>động từ / tính từ mang tính đề xuất, yêu cầu, bắt buộc</strong> + <code>that</code>, động từ phía sau <strong>LUÔN Ở DẠNG NGUYÊN MẪU KHÔNG CHIA (V0 / be + V3)</strong> bất kể chủ ngữ là <em>he / she / it</em> hay câu ở thì quá khứ!\n        </div>\n        <div style=\"margin-top: 10px;\"><span class=\"hl-box\">V / Adj (yêu cầu, đề xuất) + that + S + (not) + V0 / be V3</span></div>\n        <div style=\"margin-top: 8px; font-size: var(--fs-body); color: var(--text-secondary);\">\n          • <strong>Lưu ý thể phủ định:</strong> Đặt <code>not</code> ngay trước <code>V0</code> (<strong>KHÔNG</strong> dùng <code>don't / doesn't / didn't</code>). <em>VD: The policy requires that employees <strong>not share</strong> their passwords.</em>\n        </div>\n      </div>\n      <div class=\"slide-grid-2\" style=\"margin-top: 12px;\">\n        <div class=\"slide-callout\" style=\"margin: 0;\">\n          <span class=\"slide-badge-cyan\">Động từ hay gặp</span>\n          <div class=\"pos-tag-group\" style=\"margin-top: 8px;\">\n            <span class=\"pos-tag\">ask / request</span>\n            <span class=\"pos-tag\">recommend / suggest</span>\n            <span class=\"pos-tag\">require / demand</span>\n            <span class=\"pos-tag\">insist / propose</span>\n          </div>\n        </div>\n        <div class=\"slide-callout callout-gold\" style=\"margin: 0;\">\n          <span class=\"slide-badge-purple\">Tính từ hay gặp</span>\n          <div class=\"pos-tag-group\" style=\"margin-top: 8px;\">\n            <span class=\"pos-tag\">imperative / essential</span>\n            <span class=\"pos-tag\">vital / crucial</span>\n            <span class=\"pos-tag\">important / necessary</span>\n            <span class=\"pos-tag\">advisable</span>\n          </div>\n        </div>\n      </div>\n      <div style=\"margin-top: 12px; font-style: italic; color: var(--text-secondary);\">\n        <strong>Ví dụ (trích Collins tr. 139):</strong> It is <strong>imperative that</strong> he <strong>call</strong> me immediately. <em>(Không chia calls!)</em>\n      </div>"
+          "html_content": "<div class=\"slide-callout\" style=\"margin-bottom: 12px; padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\"><i class=\"fa-solid fa-gavel\"></i> D. 3 Cấu trúc Giả định trong văn bản quy định / đề xuất</span>\n          <ul class=\"p6-compact-list\">\n            <li><strong>1. Sau Động từ yêu cầu / đề nghị</strong> (<code>suggest, recommend, request, require, insist, demand</code>) + <code>that + S + (not) + V0 / be V3</code>:<br><em>The manager recommends that every employee <strong>attend</strong> the session. / Policy requires that staff <strong>not share</strong> passwords.</em></li>\n            <li><strong>2. Sau Tính từ cấp thiết</strong> (<code>essential, important, necessary, vital, imperative</code>) + <code>that + S + (not) + V0 / be V3</code>:<br><em>It is essential that every applicant <strong>submit</strong> the form (bị động: <strong>be signed</strong>).</em></li>\n            <li><strong>3. Giả định trang trọng với Were to:</strong> <em>If the company <strong>were to expand</strong> its operations, it would need additional staff.</em></li>\n          </ul>\n        </div>\n        <div class=\"slide-callout callout-green\" style=\"padding: 12px 16px;\">\n          <span class=\"slide-badge-purple\"><i class=\"fa-solid fa-list-check\"></i> E. Phương pháp 4 bước giải nhanh trong Part 6</span>\n          <div style=\"margin-top: 6px; line-height: 1.75;\">\n            <strong>1.</strong> Xác định điều kiện đang được nêu là gì? ➔ <strong>2.</strong> Kết quả thuộc hiện tại, tương lai hay quá khứ? ➔ <strong>3.</strong> Điều kiện thực tế hay giả định? ➔ <strong>4.</strong> Có động từ/tính từ yêu cầu (<code>recommend/essential + that</code>) không để chia <strong>V0 không s/es</strong>!\n          </div>\n        </div>"
         },
         {
           "slide_index": 5,
-          "title": "VÍ DỤ THỰC HÀNH (TRÍCH ETS 2024 – TEST 01, CÂU 141)",
+          "title": "VÍ DỤ THỰC HÀNH 01",
           "is_example": true,
           "is_multi": false,
-          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n        <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-code-branch\"></i> Phân tích cấu trúc mệnh đề để chọn từ mở đầu chính xác</span>\n      </div>\n      <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n        <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n          <span class=\"blank-space\">_ _ _ _</span> you decide to close your account, no action is necessary.\n        </div>\n      </div>",
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-cyan\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-code-branch\"></i> Đọc kỹ hai mệnh đề để chọn từ nối điều kiện chính xác nhất</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n            Employees may receive additional benefits <span class=\"blank-space\">_ _ _ _</span> they complete the required training program.\n          </div>\n        </div>",
+          "options": {
+            "A": "unless",
+            "B": "provided that",
+            "C": "otherwise",
+            "D": "despite"
+          },
+          "correct_answer": "B",
+          "explanation_html": "• Quan hệ giữa hai vế là điều kiện thuận: nhân viên được hưởng thêm phúc lợi <strong>với điều kiện là</strong> họ hoàn thành chương trình đào tạo bắt buộc.<br>➔ Chọn <strong class=\"hl-green\">B. provided that</strong>.<br>• Loại A (<em>unless</em>: trừ khi — ngược nghĩa), C (<em>otherwise</em>: trạng từ liên kết, không nối 2 mệnh đề trực tiếp không dấu câu), D (<em>despite</em>: giới từ + N)."
+        },
+        {
+          "slide_index": 6,
+          "title": "VÍ DỤ THỰC HÀNH 02 (TRÍCH ETS 2024 – TEST 01, CÂU 141)",
+          "is_example": true,
+          "is_multi": false,
+          "question_html": "<div class=\"slide-callout\" style=\"margin-top: 0; margin-bottom: 14px; padding: 12px 16px;\">\n          <span class=\"slide-badge-purple\" style=\"margin-bottom: 0;\"><i class=\"fa-solid fa-code-branch\"></i> Phân tích cấu trúc mệnh đề để chọn từ mở đầu chính xác</span>\n        </div>\n        <div style=\"padding: 16px 20px; background: rgba(87, 144, 171, 0.08); border: 1px solid var(--border-color); border-left: 4px solid var(--color-cyan); border-radius: 14px;\">\n          <div style=\"font-size: var(--fs-lead); font-weight: 700; color: var(--text-primary); line-height: 1.65;\">\n            <span class=\"blank-space\">_ _ _ _</span> you decide to close your account, no action is necessary.\n          </div>\n        </div>",
           "options": {
             "A": "Also",
             "B": "Should",
@@ -723,7 +1011,7 @@ const toeicPart6Data = {
             "D": "Although"
           },
           "correct_answer": "B",
-          "explanation_html": "• Cấu trúc đảo ngữ điều kiện loại 1: <code>Should + S + V0, mệnh đề chính</code> (= <em>If you decide to close your account...</em>).<br>• Loại A (trạng từ), C & D (sai nghĩa: không phải vì/mặc dù quyết định đóng tài khoản) ➔ chọn <strong class=\"hl-green\">B. Should</strong>."
+          "explanation_html": "• Cấu trúc đảo ngữ Câu điều kiện loại 1 trang trọng: <code>Should + S + V0, mệnh đề chính</code> (= <em>If you decide to close your account...</em>).<br>• Loại A (trạng từ không nối 2 mệnh đề), C & D (sai nghĩa: thư viện không biết chắc khách có đóng tài khoản hay không nên phải nêu giả thiết).<br>➔ Chọn <strong class=\"hl-green\">B. Should</strong>."
         }
       ],
       "questions": [
@@ -736,7 +1024,7 @@ const toeicPart6Data = {
             "D": "Unless"
           },
           "answer": "A",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. Should</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Phía sau là <code>you require</code> (S + V0) và mệnh đề chính là câu mệnh lệnh hiện tại (<code>please notify</code>) → đảo ngữ Câu điều kiện loại 1: <code>Should + S + V0</code> → chọn <strong class=\"hl-vocab\">Should</strong>.<br>• Loại B (cần + V3), C (cần + to V/N/Adj), D (trừ khi – ngược nghĩa)."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. Should</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Theo sau chỗ trống là <code>you require</code> (S + V0) và mệnh đề chính là câu mệnh lệnh (<code>please notify</code>) → đảo ngữ Câu điều kiện loại 1: <code>Should + S + V0</code> → chọn <strong class=\"hl-vocab\">Should</strong>.<br>• Loại B (cần + V3), C (cần + to V / N / Adj), D (trừ khi — ngược nghĩa)."
         },
         {
           "question": "The safety committee strongly recommends that every technician ______ protective eyewear while operating the laser cutter.",
@@ -747,7 +1035,7 @@ const toeicPart6Data = {
             "D": "wearing"
           },
           "answer": "C",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. wear</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cấu trúc Thức giả định (Subjunctive): <code>recommend + that + S + V0</code>.<br>• Dù chủ ngữ <code>every technician</code> là số ít, động từ vẫn giữ nguyên mẫu không chia <code>s/es</code> → chọn <strong class=\"hl-vocab\">wear</strong>."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. wear</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cấu trúc Thức giả định (Subjunctive): <code>recommend + that + S + V0</code>.<br>• Dù chủ ngữ <code>every technician</code> là số ít, động từ luôn giữ nguyên mẫu không chia <code>s/es</code> → chọn <strong class=\"hl-vocab\">wear</strong>."
         },
         {
           "question": "______ the shipment arrived on schedule yesterday, the assembly line would not have experienced a four-hour delay.",
@@ -769,7 +1057,29 @@ const toeicPart6Data = {
             "D": "be signed"
           },
           "answer": "D",
-          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. be signed</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Cấu trúc Thức giả định ở thể bị động: <code>It is essential that + S + be + V3/ed</code>.<br>• Hợp đồng <em>được ký</em> bởi hai bên → chọn <strong class=\"hl-vocab\">be signed</strong> (không dùng <code>is signed</code>)."
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. be signed</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Thức giả định thể bị động: <code>It is essential that + S + be + V3/ed</code>.<br>• Hợp đồng <em>được ký</em> bởi hai bên → chọn <strong class=\"hl-vocab\">be signed</strong> (không chia <code>is signed</code>)."
+        },
+        {
+          "question": "Please keep a printed copy of your boarding pass in your folder ______ the mobile check-in system experiences a temporary outage.",
+          "options": {
+            "A": "unless",
+            "B": "in case",
+            "C": "otherwise",
+            "D": "despite"
+          },
+          "answer": "B",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. in case</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Hành động giữ bản in được thực hiện <strong>trước để phòng hờ</strong> sự cố mất mạng → dùng liên từ <strong class=\"hl-vocab\">in case</strong> (phòng khi).<br>• Loại A (trừ khi), C (trạng từ liên kết), D (giới từ + N)."
+        },
+        {
+          "question": "______ all required verification documents are submitted by May 15, your grant application cannot be reviewed by the committee.",
+          "options": {
+            "A": "Provided that",
+            "B": "As long as",
+            "C": "Unless",
+            "D": "In case"
+          },
+          "answer": "C",
+          "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. Unless</span></strong><br><br><strong>Phân tích chi tiết:</strong><br>• Mệnh đề chính mang nghĩa phủ định (<em>đơn không thể được xét duyệt</em>) → cần điều kiện phủ định <code>Unless (= If ... not)</code>: <em>Trừ khi mọi hồ sơ xác minh được nộp trước ngày 15/5...</em> → chọn <strong class=\"hl-vocab\">Unless</strong>."
         }
       ]
     }
