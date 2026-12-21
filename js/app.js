@@ -2023,7 +2023,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // --- Name & Class Entry Overlay Handling ---
-    const ALLOWED_STUDENT_CLASSES = ['TOEIC2026'];
+    const ALLOWED_STUDENT_CLASSES = ['TOEIC', 'TOEIC2026'];
     const nameEntryOverlay = document.getElementById('nameEntryOverlay');
     const studentNameInput = document.getElementById('studentNameInput');
     const nameInputError = document.getElementById('nameInputError');
