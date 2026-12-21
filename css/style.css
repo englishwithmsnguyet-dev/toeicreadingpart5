@@ -2979,6 +2979,21 @@ body.light-theme .p6-speak.is-speaking {
     font-size: var(--fs-small);
 }
 
+/* Prevent justified spacing artifacts inside cards, callouts, and tables */
+.slide-callout,
+.tense-card,
+.p6-vocab-card,
+.verb-pattern-item,
+.p6-table {
+    text-align: left !important;
+}
+
+.tense-card code,
+.slide-callout code,
+.p6-vocab-card code {
+    white-space: nowrap;
+}
+
 .p6-questions-col {
     display: flex;
     flex-direction: column;
