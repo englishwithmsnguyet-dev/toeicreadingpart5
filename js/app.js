@@ -768,7 +768,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         const topicData = toeicPart6Data.topics[topicIdx];
-        chapterSub.textContent = `PART 06 • NỘI DUNG KIẾN THỨC - Chuyên đề 0${topicId}`;
+        chapterSub.textContent = `PART 06 • NỘI DUNG KIẾN THỨC - MODULE 0${topicId}`;
         chapterTitle.textContent = topicData.title;
 
         document.querySelector('.tab-switcher').style.display = 'flex';
