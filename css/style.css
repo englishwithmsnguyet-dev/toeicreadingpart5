@@ -2786,6 +2786,89 @@ body.light-theme .p6-table td strong {
     line-height: 1.65;
 }
 
+/* Balanced Academic Vocab & Transition Cards (Zero jagged wrapping) */
+.p6-vocab-card {
+    background: rgba(7, 45, 68, 0.34);
+    border: 1px solid var(--border-color);
+    border-top: 3px solid #5790AB;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+body.light-theme .p6-vocab-card {
+    background: #ffffff;
+    border-color: #d0dbe6;
+    border-top-color: #064469;
+    box-shadow: 0 2px 10px rgba(7, 45, 68, 0.04);
+}
+
+.p6-vocab-head {
+    padding: 10px 15px;
+    background: rgba(87, 144, 171, 0.16);
+    border-bottom: 1px solid var(--border-color);
+    font-weight: 800;
+    font-size: var(--fs-body);
+    color: #9CCDDB;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+body.light-theme .p6-vocab-head {
+    background: #eef4f8;
+    border-bottom-color: #d0dbe6;
+    color: #072D44;
+}
+
+.p6-vocab-list {
+    padding: 6px 15px 10px 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.p6-vocab-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 6px 0;
+    border-bottom: 1px dashed rgba(156, 205, 219, 0.18);
+    font-size: var(--fs-body);
+    line-height: 1.45;
+}
+
+body.light-theme .p6-vocab-row {
+    border-bottom-color: #e4ecf3;
+}
+
+.p6-vocab-row:last-child {
+    border-bottom: none;
+}
+
+.p6-vocab-term {
+    font-weight: 700;
+    color: #9CCDDB;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+body.light-theme .p6-vocab-term {
+    color: #064469;
+}
+
+.p6-vocab-def {
+    color: var(--text-secondary);
+    text-align: right;
+    font-size: var(--fs-small);
+}
+
+.p6-table code {
+    white-space: nowrap;
+}
+
 .p6-questions-col {
     display: flex;
     flex-direction: column;
