@@ -2716,6 +2716,7 @@ body.light-theme .p6-mini-img-toggle summary {
     border-radius: 12px;
     border: 1px solid var(--border-color);
     background: rgba(7, 45, 68, 0.28);
+    align-self: start;
 }
 
 body.light-theme .p6-table-wrap {
@@ -2727,7 +2728,7 @@ body.light-theme .p6-table-wrap {
     width: 100%;
     border-collapse: collapse;
     font-size: var(--fs-body);
-    line-height: 1.55;
+    line-height: 1.5;
     text-align: left;
 }
 
@@ -2737,7 +2738,6 @@ body.light-theme .p6-table-wrap {
     font-weight: 700;
     padding: 10px 14px;
     border-bottom: 1.5px solid var(--border-color);
-    white-space: nowrap;
 }
 
 body.light-theme .p6-table th {
