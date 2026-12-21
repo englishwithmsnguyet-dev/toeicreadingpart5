@@ -107,8 +107,118 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    // Global Event Delegation for Mini-Challenge Quizzes & Part 6 Doc-Type Tabs
+    // Oxford-style Pronunciation Engine (Pre-generated Neural MP3 + Natural SpeechSynthesis fallback)
+    let activeAudioEl = null;
+    let activeSpeakTarget = null;
+    const audioCache = {};
+
+    function slugifySpeakTerm(text) {
+        return String(text || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/[^a-z0-9]+/g, '_')
+            .replace(/^_|_$/g, '');
+    }
+
+    function stopPronunciation() {
+        if (activeAudioEl) {
+            try {
+                activeAudioEl.pause();
+                activeAudioEl.currentTime = 0;
+            } catch (_) {}
+            activeAudioEl = null;
+        }
+        if (window.speechSynthesis) {
+            try { window.speechSynthesis.cancel(); } catch (_) {}
+        }
+        if (activeSpeakTarget) {
+            activeSpeakTarget.classList.remove('is-speaking');
+            activeSpeakTarget = null;
+        }
+    }
+
+    function speakWithSynthesis(text, targetEl) {
+        if (!window.speechSynthesis) {
+            if (targetEl) targetEl.classList.remove('is-speaking');
+            return;
+        }
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'en-US';
+        utter.rate = 0.92;
+        const voices = window.speechSynthesis.getVoices() || [];
+        const preferred = voices.find(v => /Jenny|Aria|Samantha|Ava|Google US English/i.test(v.name) && /^en/i.test(v.lang))
+            || voices.find(v => /^en[-_]US/i.test(v.lang))
+            || voices.find(v => /^en/i.test(v.lang));
+        if (preferred) utter.voice = preferred;
+        utter.onend = () => {
+            if (activeSpeakTarget === targetEl) {
+                targetEl.classList.remove('is-speaking');
+                activeSpeakTarget = null;
+            }
+        };
+        utter.onerror = utter.onend;
+        window.speechSynthesis.speak(utter);
+    }
+
+    function playPronunciation(text, targetEl) {
+        const cleanText = String(text || '').trim();
+        if (!cleanText) return;
+        stopPronunciation();
+
+        if (targetEl) {
+            targetEl.classList.add('is-speaking');
+            activeSpeakTarget = targetEl;
+        }
+
+        const slug = slugifySpeakTerm(cleanText);
+        if (!slug) {
+            speakWithSynthesis(cleanText, targetEl);
+            return;
+        }
+
+        const src = `audio/part6/${slug}.mp3`;
+        let audio = audioCache[slug];
+        if (!audio) {
+            audio = new Audio(src);
+            audio.preload = 'none';
+            audioCache[slug] = audio;
+        }
+        activeAudioEl = audio;
+
+        const clearState = () => {
+            if (activeSpeakTarget === targetEl) {
+                targetEl.classList.remove('is-speaking');
+                activeSpeakTarget = null;
+            }
+            if (activeAudioEl === audio) activeAudioEl = null;
+        };
+
+        audio.onended = clearState;
+        audio.onerror = () => {
+            delete audioCache[slug];
+            if (activeAudioEl === audio) activeAudioEl = null;
+            speakWithSynthesis(cleanText, targetEl);
+        };
+        audio.currentTime = 0;
+        const playPromise = audio.play();
+        if (playPromise && typeof playPromise.catch === 'function') {
+            playPromise.catch(() => {
+                delete audioCache[slug];
+                if (activeAudioEl === audio) activeAudioEl = null;
+                speakWithSynthesis(cleanText, targetEl);
+            });
+        }
+    }
+
+    // Global Event Delegation for Pronunciation, Mini-Challenge Quizzes & Part 6 Doc-Type Tabs
     document.addEventListener('click', (e) => {
+        const speakEl = e.target.closest('.p6-speak');
+        if (speakEl) {
+            const term = speakEl.getAttribute('data-speak') || speakEl.textContent.trim();
+            playPronunciation(term, speakEl);
+            return;
+        }
         const docTab = e.target.closest('.p6-doctype-tab');
         if (docTab) {
             const box = docTab.closest('.slide-callout');
@@ -1146,9 +1256,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- 3. Tabs Swapping ---
     // --- 3. Tabs Swapping ---
     function switchTab(tabType) {
-        if (window.speechSynthesis) {
-            window.speechSynthesis.cancel();
-        }
+        stopPronunciation();
         if (tabType === 'lesson') {
             tabLessonBtn.classList.add('active');
             tabPracticeBtn.classList.remove('active');
@@ -1176,7 +1284,37 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Enhance rendered slide with pill highlight synchronization
     function enhanceRenderedSlide() {
+        // Auto-attach pronunciation icons to Part 5 suffix word cards as well
+        slideContentArea.querySelectorAll('.suffix-word').forEach(el => {
+            if (el.classList.contains('p6-speak') || el.querySelector('.p6-speak')) return;
+            const raw = el.textContent.trim();
+            if (!raw || /^\d+\./.test(raw)) return;
+            el.classList.add('p6-speak');
+            el.setAttribute('data-speak', raw);
+            el.setAttribute('role', 'button');
+            el.setAttribute('tabindex', '0');
+            el.setAttribute('title', 'Nghe phát âm chuẩn');
+            const ico = document.createElement('i');
+            ico.className = 'fa-solid fa-volume-high p6-speak-ico';
+            el.appendChild(ico);
+        });
+
         // Setup dynamic Pill Tag highlighting synchronization
+
+        // Auto-attach pronunciation icons to Part 5 suffix word cards as well
+        slideContentArea.querySelectorAll('.suffix-word').forEach(el => {
+            if (el.classList.contains('p6-speak') || el.querySelector('.p6-speak')) return;
+            const raw = el.textContent.trim();
+            if (!raw || /^\d+\./.test(raw)) return;
+            el.classList.add('p6-speak');
+            el.setAttribute('data-speak', raw);
+            el.setAttribute('role', 'button');
+            el.setAttribute('tabindex', '0');
+            el.setAttribute('title', 'Nghe phát âm chuẩn');
+            const ico = document.createElement('i');
+            ico.className = 'fa-solid fa-volume-high p6-speak-ico';
+            el.appendChild(ico);
+        });
 
         // Setup dynamic Pill Tag highlighting synchronization
         const pillItems = slideContentArea.querySelectorAll('.pill-item');

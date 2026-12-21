@@ -2869,6 +2869,74 @@ body.light-theme .p6-vocab-term {
     white-space: nowrap;
 }
 
+/* Oxford-style Click-to-Pronounce Audio Pills */
+.p6-speak {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 700;
+    color: #9CCDDB;
+    cursor: pointer;
+    padding: 2px 7px 2px 4px;
+    margin: -2px -2px;
+    border-radius: 7px;
+    transition: background 0.16s ease, color 0.16s ease;
+    white-space: nowrap;
+}
+
+body.light-theme .p6-speak {
+    color: #064469;
+}
+
+.p6-speak:hover {
+    background: rgba(87, 144, 171, 0.22);
+    color: #ffffff;
+}
+
+body.light-theme .p6-speak:hover {
+    background: rgba(6, 68, 105, 0.10);
+    color: #072D44;
+}
+
+.p6-speak-ico {
+    font-size: 0.78em;
+    opacity: 0.65;
+    color: #5790AB;
+    transition: transform 0.16s ease, opacity 0.16s ease, color 0.16s ease;
+}
+
+.p6-speak:hover .p6-speak-ico {
+    opacity: 1;
+    transform: scale(1.12);
+    color: #9CCDDB;
+}
+
+body.light-theme .p6-speak:hover .p6-speak-ico {
+    color: #064469;
+}
+
+.p6-speak.is-speaking,
+body.light-theme .p6-speak.is-speaking {
+    background: #064469;
+    color: #ffffff;
+}
+
+.p6-speak.is-speaking .p6-speak-ico {
+    opacity: 1;
+    color: #9CCDDB;
+    transform: scale(1.18);
+}
+
+.p6-sep {
+    color: var(--text-muted);
+    font-weight: 400;
+    margin: 0 2px;
+}
+
+.suffix-word.p6-speak {
+    padding: 2px 6px 2px 2px;
+}
+
 .p6-questions-col {
     display: flex;
     flex-direction: column;
