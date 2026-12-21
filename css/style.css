@@ -2937,6 +2937,48 @@ body.light-theme .p6-speak.is-speaking {
     padding: 2px 6px 2px 2px;
 }
 
+/* Stacked 2-line layout for synonym & confusing-word pairs */
+.p6-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+.p6-stack-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.p6-pair-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 14px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.p6-pair-group:last-child {
+    border-bottom: none;
+}
+
+.p6-pair-line {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: var(--fs-body);
+    line-height: 1.5;
+}
+
+.p6-pair-meaning {
+    color: var(--text-secondary);
+    text-align: right;
+    font-size: var(--fs-small);
+}
+
 .p6-questions-col {
     display: flex;
     flex-direction: column;
