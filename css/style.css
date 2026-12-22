@@ -2837,6 +2837,114 @@ body.light-theme .p6-pv-pos {
     text-align: right;
 }
 
+/* Part 06 Post-Passage Knowledge Review Box */
+.p6-review-box {
+    margin-top: 14px;
+    padding: 13px 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(87, 144, 171, 0.35);
+    border-left: 4px solid #5790AB;
+    background: rgba(87, 144, 171, 0.08);
+}
+
+body.light-theme .p6-review-box {
+    background: #f4f9fc;
+    border-color: #c8dbe8;
+    border-left-color: #064469;
+}
+
+.p6-review-title {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    font-weight: 800;
+    font-size: 0.93rem;
+    color: var(--color-cyan);
+    margin-bottom: 10px;
+}
+
+body.light-theme .p6-review-title {
+    color: #064469;
+}
+
+.p6-review-sub {
+    font-weight: 500;
+    font-size: 0.82rem;
+    font-style: italic;
+    color: var(--text-muted);
+}
+
+.p6-review-pills {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.p6-review-pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 9px;
+    border: 1px solid rgba(156, 205, 219, 0.35);
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-primary);
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.16s ease;
+}
+
+body.light-theme .p6-review-pill {
+    background: #ffffff;
+    border-color: #cfe0ec;
+    color: #072D44;
+}
+
+.p6-review-pill:hover {
+    border-color: #5790AB;
+    transform: translateX(2px);
+}
+
+.p6-review-pill.needs-review {
+    border-color: rgba(245, 158, 11, 0.65);
+    background: rgba(245, 158, 11, 0.12);
+}
+
+body.light-theme .p6-review-pill.needs-review {
+    background: #fffbeb;
+    border-color: #f59e0b;
+    color: #92400e;
+}
+
+.p6-review-pill.needs-review i {
+    color: #d97706;
+}
+
+.p6-review-qtag {
+    margin-left: auto;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(87, 144, 171, 0.18);
+    color: var(--color-cyan);
+    font-size: 0.76rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+body.light-theme .p6-review-qtag {
+    background: #e2eff8;
+    color: #064469;
+}
+
+.p6-review-pill.needs-review .p6-review-qtag {
+    background: rgba(245, 158, 11, 0.2);
+    color: #b45309;
+}
+
 .p6-blank {
     display: inline-flex;
     align-items: baseline;

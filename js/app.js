@@ -1006,6 +1006,68 @@ document.addEventListener('DOMContentLoaded', () => {
             return count;
         }
 
+        function getPassageReviewLinks(p, answers) {
+            const itemsMap = new Map();
+            function add(key, kind, targetId, label, qNum, isWrong) {
+                if (!itemsMap.has(key)) {
+                    itemsMap.set(key, { key, kind, targetId, label, qNums: [], hasWrong: false });
+                }
+                const item = itemsMap.get(key);
+                if (!item.qNums.includes(qNum)) item.qNums.push(qNum);
+                if (isWrong) item.hasWrong = true;
+            }
+
+            p.questions.forEach(q => {
+                const t = (q.type || '').toLowerCase();
+                const isWrong = answers[q.num] && !answers[q.num].isCorrect;
+                if (t.includes('điền câu')) {
+                    add('p6-6', 'p6', 6, 'PART 06 – Module 06: Điền câu hoàn chỉnh', q.num, isWrong);
+                } else if (t.includes('từ nối') || (t.includes('đại từ') && !t.includes('quan hệ'))) {
+                    add('p6-5', 'p6', 5, 'PART 06 – Module 05: Từ nối & Đại từ thay thế', q.num, isWrong);
+                } else if (t.includes('rút gọn')) {
+                    add('p6-2', 'p6', 2, 'PART 06 – Module 02: Ngữ pháp đặc thù đoạn văn', q.num, isWrong);
+                } else if (t.includes('từ vựng')) {
+                    if (t.includes('collocation') || t.includes('cụm động từ')) {
+                        add('p6-3', 'p6', 3, 'PART 06 – Module 03: Từ vựng & Cụm từ', q.num, isWrong);
+                    } else {
+                        add('p6-4', 'p6', 4, 'PART 06 – Module 04: Ngữ cảnh & Sắc thái', q.num, isWrong);
+                    }
+                } else if (t.includes('từ loại')) {
+                    if (t.includes('danh từ')) {
+                        add('p5-1', 'p5', 1, 'PART 05 – Chủ điểm 01: Danh từ', q.num, isWrong);
+                        if (t.includes('ghép')) add('p6-3', 'p6', 3, 'PART 06 – Module 03: Từ vựng & Cụm từ', q.num, isWrong);
+                    } else if (t.includes('tính từ') || t.includes('phân từ')) {
+                        add('p5-3', 'p5', 3, 'PART 05 – Chủ điểm 03: Tính từ', q.num, isWrong);
+                        if (t.includes('-ing') || t.includes('phân từ')) add('p6-3', 'p6', 3, 'PART 06 – Module 03: Từ vựng & Cụm từ', q.num, isWrong);
+                    } else {
+                        add('p5-1', 'p5', 1, 'PART 05 – Chủ điểm 01–04: Từ loại', q.num, isWrong);
+                    }
+                } else if (t.includes('chia thì') || t.includes('khiếm khuyết')) {
+                    add('p6-2', 'p6', 2, 'PART 06 – Module 02: Ngữ pháp đặc thù đoạn văn', q.num, isWrong);
+                    if (t.includes('bị động')) add('p5-5', 'p5', 5, 'PART 05 – Chủ điểm 05: Câu bị động', q.num, isWrong);
+                    else if (t.includes('hòa hợp')) add('p5-7', 'p5', 7, 'PART 05 – Chủ điểm 07: Hòa hợp Chủ – Vị', q.num, isWrong);
+                    else if (t.includes('chia thì')) add('p5-2', 'p5', 2, 'PART 05 – Chủ điểm 02: Động từ & Các thì', q.num, isWrong);
+                } else if (t.includes('to-v') || t.includes('be able to') || t.includes('danh động từ')) {
+                    add('p5-8', 'p5', 8, 'PART 05 – Chủ điểm 08: V-ing & To V', q.num, isWrong);
+                } else if (t.includes('giới từ')) {
+                    add('p5-10', 'p5', 10, 'PART 05 – Chủ điểm 10: Giới từ', q.num, isWrong);
+                    if (t.includes('cụm giới từ')) add('p6-3', 'p6', 3, 'PART 06 – Module 03: Từ vựng & Cụm từ', q.num, isWrong);
+                } else if (t.includes('đảo ngữ') || t.includes('điều kiện')) {
+                    add('p6-2', 'p6', 2, 'PART 06 – Module 02: Ngữ pháp đặc thù đoạn văn', q.num, isWrong);
+                    if (t.includes('liên từ')) add('p5-9', 'p5', 9, 'PART 05 – Chủ điểm 09: Liên từ', q.num, isWrong);
+                } else if (t.includes('liên từ')) {
+                    add('p5-9', 'p5', 9, 'PART 05 – Chủ điểm 09: Liên từ', q.num, isWrong);
+                } else if (t.includes('quan hệ')) {
+                    add('p5-6', 'p5', 6, 'PART 05 – Chủ điểm 06: Mệnh đề quan hệ', q.num, isWrong);
+                } else if (t.includes('so sánh')) {
+                    add('p5-12', 'p5', 12, 'PART 05 – Chủ điểm 12: So sánh', q.num, isWrong);
+                }
+            });
+
+            // Put topics containing wrong answers first so learners know what to prioritize
+            return [...itemsMap.values()].sort((a, b) => (b.hasWrong ? 1 : 0) - (a.hasWrong ? 1 : 0));
+        }
+
         function renderPart6Passage(preserveScroll = false) {
             const prevQScroll = preserveScroll ? (partInfoContent.querySelector('.p6-questions-col')?.scrollTop || 0) : 0;
             const prevDocScroll = preserveScroll ? (partInfoContent.querySelector('.p6-doc-card')?.scrollTop || 0) : 0;
@@ -1084,6 +1146,21 @@ document.addEventListener('DOMContentLoaded', () => {
                     </details>`
                 : '';
 
+            const reviewLinks = allDoneInPassage ? getPassageReviewLinks(p, state.answers) : [];
+            const reviewBoxHtml = (allDoneInPassage && reviewLinks.length)
+                ? `<div class="p6-review-box">
+                        <div class="p6-review-title"><i class="fa-solid fa-rotate-left"></i> Lưu ý ôn lại chủ điểm kiến thức từ đoạn này <span class="p6-review-sub">(Bấm vào thẻ để mở bài ôn)</span></div>
+                        <div class="p6-review-pills">
+                            ${reviewLinks.map(item => `
+                                <button type="button" class="p6-review-pill ${item.hasWrong ? 'needs-review' : ''}" data-review-kind="${item.kind}" data-review-id="${item.targetId}" title="Mở bài học để ôn lại">
+                                    ${item.hasWrong ? '<i class="fa-solid fa-triangle-exclamation"></i>' : '<i class="fa-solid fa-book-open"></i>'}
+                                    <span>${item.label}</span>
+                                    <span class="p6-review-qtag">Câu ${item.qNums.join(', ')}</span>
+                                </button>`).join('')}
+                        </div>
+                    </div>`
+                : '';
+
             partInfoContent.innerHTML = `
                 <div class="chapter-header">
                     <div class="chapter-title-group">
@@ -1113,6 +1190,7 @@ document.addEventListener('DOMContentLoaded', () => {
                             <div class="p6-translation-text">${p.translation}</div>
                         </details>
                         ${vocabBoxHtml}
+                        ${reviewBoxHtml}
                     </div>
 
                     <div class="p6-questions-col">${questionsHtml}</div>
@@ -1214,6 +1292,19 @@ document.addEventListener('DOMContentLoaded', () => {
                     renderPart6Passage(true);
                 });
             }
+
+            // Review topic shortcut pills
+            partInfoContent.querySelectorAll('.p6-review-pill').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const kind = btn.getAttribute('data-review-kind');
+                    const id = btn.getAttribute('data-review-id');
+                    const selector = kind === 'p6'
+                        ? `.part6-topic-item[data-p6-topic="${id}"]`
+                        : `.submenu-item[data-id="${id}"]`;
+                    const targetNav = document.querySelector(selector);
+                    if (targetNav) targetNav.click();
+                });
+            });
 
             // Tab switching
             partInfoContent.querySelectorAll('.p6-passage-tab').forEach(btn => {
