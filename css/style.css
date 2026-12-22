@@ -2622,6 +2622,47 @@ body.light-theme .p6-clue-btn.active {
     box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.22);
 }
 
+.p6-opt-body {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    text-align: left;
+    flex: 1;
+}
+
+.p6-opt-vi {
+    display: block;
+    font-size: 0.88em;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    opacity: 0.92;
+}
+
+.p6-opt-vi i {
+    font-size: 0.78em;
+    margin-right: 4px;
+    opacity: 0.7;
+}
+
+.p6-opt-btn.correct .p6-opt-vi {
+    color: #065f46;
+    font-weight: 600;
+}
+
+body:not(.light-theme) .p6-opt-btn.correct .p6-opt-vi {
+    color: #a7f3d0;
+}
+
+.p6-opt-btn.incorrect .p6-opt-vi {
+    color: #991b1b;
+}
+
+body:not(.light-theme) .p6-opt-btn.incorrect .p6-opt-vi {
+    color: #fecaca;
+}
+
 /* Part 06 Hover Word Dictionary (active after answer reveal) */
 .p6-w {
     border-radius: 3px;

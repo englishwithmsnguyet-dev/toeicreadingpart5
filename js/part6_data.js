@@ -1144,7 +1144,13 @@ const toeicPart6Data = {
                 "Come to the Maxley Heights Center for Horticulture and learn how to create",
                 "We will teach you how to plant a rain garden",
                 "To register, visit"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Trẻ em ở mọi lứa tuổi sẽ thích thú với các khu trưng bày mới.",
+                "B": "Tìm hiểu về mô hình lượng mưa trên khắp khu vực.",
+                "C": "Tự đóng một bộ bàn ghế sân vườn đơn giản bằng những vật liệu dễ tìm.",
+                "D": "Thứ Bảy tới lúc 4 giờ chiều, chúng tôi sẽ tổ chức một buổi hội thảo miễn phí cho công chúng."
+              }
             },
             {
               "num": 132,
@@ -1160,7 +1166,13 @@ const toeicPart6Data = {
               "clues": [
                 "a shallow sunken garden",
                 "a special soil mix"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(to-V) để sử dụng",
+                "B": "(cấu trúc quá khứ/bị động) từng / được dùng để",
+                "C": "(giới từ + V-ing) bằng cách sử dụng",
+                "D": "(mệnh đề quan hệ) mà sử dụng"
+              }
             },
             {
               "num": 133,
@@ -1176,7 +1188,13 @@ const toeicPart6Data = {
               "clues": [
                 "These gardens can be landscaped with native plants and flowers.",
                 "rain gardens are always beneficial to the local environment."
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Tuyệt vời nhất là",
+                "B": "Ví dụ như",
+                "C": "Dù trong trường hợp nào / Dù sao đi nữa",
+                "D": "Trên thực tế / Thật ra thì"
+              }
             },
             {
               "num": 134,
@@ -1193,7 +1211,13 @@ const toeicPart6Data = {
                 "Among other things",
                 "improve",
                 "protect"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(đại từ chủ ngữ) chúng tôi / chúng ta",
+                "B": "(đại từ chủ ngữ số nhiều) chúng",
+                "C": "(đại từ) cả hai",
+                "D": "(đại từ sở hữu) cái của bạn"
+              }
             }
           ]
         },
@@ -1218,7 +1242,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. amazing</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng giữa tính từ sở hữu <code>your</code> và danh từ <code>support</code> (sự hỗ trợ) theo cấu trúc <code>your + [adj] + N</code>.<br>• <strong>Lý do chọn:</strong> Cần một tính từ mô tả tính chất của danh từ chỉ sự việc <code>support</code> (sự hỗ trợ tuyệt vời, đáng kinh ngạc) → chọn tính từ đuôi <code>-ing</code> là <strong>amazing</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. amazed</strong> (tính từ đuôi <code>-ed</code>: cảm thấy kinh ngạc — chỉ dùng cho cảm xúc của con người, không bổ nghĩa cho <code>support</code>)<br>&nbsp;&nbsp;– <strong>B. amazement</strong> (danh từ: sự kinh ngạc — không phù hợp bổ nghĩa trước <code>support</code>)<br>&nbsp;&nbsp;– <strong>D. amazingly</strong> (trạng từ: một cách đáng kinh ngạc — không đứng bổ nghĩa trực tiếp cho danh từ).<br><strong>Dịch câu:</strong> <em>Cảm ơn sự hỗ trợ tuyệt vời của ông trong việc giúp tôi lên kế hoạch cho đêm tiệc khai mạc tuần lễ thời trang Tokyo.</em>",
               "clues": [
                 "support"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adj -ed) cảm thấy kinh ngạc",
+                "B": "(n) sự kinh ngạc",
+                "C": "(adj -ing) tuyệt vời, đáng kinh ngạc",
+                "D": "(adv) một cách đáng kinh ngạc"
+              }
             },
             {
               "num": 136,
@@ -1235,7 +1265,13 @@ const toeicPart6Data = {
                 "received a lot of",
                 "on social media",
                 "they loved the designs"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(n) sự chú ý",
+                "B": "(n) các đề xuất",
+                "C": "(n) sự đổi mới",
+                "D": "(n) sự chỉ trích"
+              }
             },
             {
               "num": 137,
@@ -1251,7 +1287,13 @@ const toeicPart6Data = {
               "clues": [
                 "I realize that the multiple delays made the planning no easy task",
                 "Thank you for"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Một vài sự kiện khác đã diễn ra tốt đẹp đến bất ngờ.",
+                "B": "Cũng xin cảm ơn sự linh hoạt của ông trong quá trình lên kế hoạch cho sự kiện.",
+                "C": "Xin hãy ghé qua văn phòng của chúng tôi vào lần tới khi ông có dịp ở trong thành phố.",
+                "D": "Tokyo là một điểm đến du lịch hàng đầu vì nhiều lý do."
+              }
             },
             {
               "num": 138,
@@ -1267,7 +1309,13 @@ const toeicPart6Data = {
               "clues": [
                 "The auction",
                 "is coming up"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(động từ chia tương lai đơn) sẽ hỗ trợ / mang lại lợi ích cho",
+                "B": "(to-V chỉ mục đích) để / nhằm hỗ trợ",
+                "C": "(động từ chia hiện tại hoàn thành) đã hỗ trợ / mang lại lợi ích cho",
+                "D": "(động từ chia hiện tại đơn) hỗ trợ / mang lại lợi ích cho"
+              }
             }
           ]
         },
@@ -1293,7 +1341,13 @@ const toeicPart6Data = {
               "clues": [
                 "must be renewed",
                 "your Mena Chin Library card"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(đại từ chủ ngữ số ít) nó (tấm thẻ)",
+                "B": "(đại từ chủ ngữ) ông / bạn",
+                "C": "(tính từ sở hữu) của chúng tôi",
+                "D": "(đại từ/từ hạn định) mỗi cái"
+              }
             },
             {
               "num": 140,
@@ -1308,7 +1362,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu liền sau có đại từ chỉ định <code>This</code> (<em>This can be done at the information desk...</em> — Việc này có thể thực hiện tại quầy thông tin). Hơn nữa, đoạn 2 nhắc đến mốc thời gian đã nêu trước đó: <code>by the specified date</code> (trước ngày đã quy định).<br>• <strong>Lý do chọn:</strong> Câu <strong>C</strong> vừa nhắc đến việc hoàn tất gia hạn (<code>Renewal must be completed</code> — đúng là hành động mà <code>This</code> quy chiếu tới), vừa đưa ra mốc thời gian cụ thể (<em>ít nhất một tuần trước khi thẻ hết hạn</em>) để khớp với <code>the specified date</code> ở đoạn sau.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A</strong> (<em>để đăng ký thẻ mới, hãy đến chi nhánh địa phương</em> — ông Hughes đã là thành viên cũ cần gia hạn, không phải đăng ký mới)<br>&nbsp;&nbsp;– <strong>B</strong> (<em>mọi thắc mắc hãy xem trang web</em> — câu cuối thư đã nói trả lời email, và không liên kết với <code>This can be done at the information desk</code>)<br>&nbsp;&nbsp;– <strong>D</strong> (<em>ông có thể hủy chương trình bất cứ lúc nào</em> — sai mạch với việc gia hạn tại quầy thông tin).<br><strong>Dịch câu:</strong> <em>Việc gia hạn phải được hoàn tất ít nhất một tuần trước khi thẻ của ông hết hạn.</em>",
               "clues": [
                 "This can be done at the information desk"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Để đăng ký thẻ mới, hãy đến chi nhánh thư viện tại địa phương của ông.",
+                "B": "Nếu có thắc mắc về tư cách thành viên thư viện, vui lòng truy cập trang web của chúng tôi.",
+                "C": "Việc gia hạn phải được hoàn tất ít nhất một tuần trước khi thẻ của ông hết hạn.",
+                "D": "Ông có thể rút khỏi chương trình này bất cứ lúc nào."
+              }
             },
             {
               "num": 141,
@@ -1324,7 +1384,13 @@ const toeicPart6Data = {
               "clues": [
                 "decide",
                 "no action is necessary"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adv) cũng, ngoài ra",
+                "B": "(đảo ngữ câu điều kiện loại 1) nếu",
+                "C": "(liên từ) bởi vì",
+                "D": "(liên từ) mặc dù"
+              }
             },
             {
               "num": 142,
@@ -1339,7 +1405,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. specified</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng giữa mạo từ <code>the</code> và danh từ <code>date</code> (<code>by the [___] date</code>).<br>• <strong>Lý do chọn:</strong> Cần một tính từ bổ nghĩa cho danh từ <code>date</code>. Quá khứ phân từ <strong>specified</strong> đóng vai trò tính từ mang nghĩa bị động (đã được chỉ định/quy định), tạo cụm <code>by the specified date</code> (trước ngày đã quy định).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. specifically</strong> (trạng từ: một cách cụ thể — không đứng trực tiếp bổ nghĩa cho danh từ <code>date</code>)<br>&nbsp;&nbsp;– <strong>B. specifics</strong> (danh từ số nhiều: những chi tiết cụ thể — sai từ loại và nghĩa)<br>&nbsp;&nbsp;– <strong>D. specificity</strong> (danh từ không đếm được: tính cụ thể — sai từ loại).<br><strong>Dịch câu:</strong> <em>Việc không hoàn tất gia hạn trước ngày đã quy định sẽ dẫn đến việc chấm dứt các đặc quyền thư viện của ông.</em>",
               "clues": [
                 "date"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adv) một cách cụ thể",
+                "B": "(n) những chi tiết cụ thể",
+                "C": "(V3/ed làm adj) đã được chỉ định, đã quy định",
+                "D": "(n) tính cụ thể"
+              }
             }
           ]
         },
@@ -1365,7 +1437,13 @@ const toeicPart6Data = {
               "clues": [
                 "I am Omar Ridha, the manager of Droplight Studio",
                 "We offer a full range of photography services"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Tôi muốn giới thiệu doanh nghiệp của chúng tôi tới cô.",
+                "B": "Những bức ảnh đẹp có thể làm cho bất động sản của cô trở nên nổi bật.",
+                "C": "Chúng tôi rất mong được đón tiếp cô ghé thăm.",
+                "D": "Đây là studio đầu tiên thuộc loại hình này mở cửa tại khu vực này."
+              }
             },
             {
               "num": 144,
@@ -1381,7 +1459,13 @@ const toeicPart6Data = {
               "clues": [
                 "Droplight Studio",
                 "superior digital images"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(V-ing) nghiên cứu",
+                "B": "(V-ing) tạo ra",
+                "C": "(V-ing) mua",
+                "D": "(V-ing) trưng bày"
+              }
             },
             {
               "num": 145,
@@ -1397,7 +1481,13 @@ const toeicPart6Data = {
               "clues": [
                 "Droplight Studio spares no effort",
                 "our professional-grade equipment, lighting, and staging techniques allow us to highlight the best features of a property."
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Nếu không thì",
+                "B": "So sánh thì",
+                "C": "Nếu không thì / Mặt khác",
+                "D": "Quả thực / Thật vậy"
+              }
             },
             {
               "num": 146,
@@ -1414,7 +1504,13 @@ const toeicPart6Data = {
                 "once the photo shoot is over",
                 "All these services come standard",
                 "every image"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(động từ chia hiện tại đơn số ít) nhận được",
+                "B": "(động từ chia hiện tại tiếp diễn) đang nhận được",
+                "C": "(động từ chia quá khứ hoàn thành) đã nhận được",
+                "D": "(động từ chia quá khứ đơn với have to) đã phải nhận"
+              }
             }
           ]
         }
@@ -1446,7 +1542,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. special</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng giữa tính từ sở hữu <code>Your</code> và danh từ <code>order</code> (đơn đặt hàng) theo cấu trúc <code>Your + [adj] + N</code>.<br>• <strong>Lý do chọn:</strong> Cần một tính từ bổ nghĩa cho danh từ <code>order</code>. Cụm từ thương mại quen thuộc <code>special order</code> mang nghĩa đơn đặt hàng riêng/đặc biệt → chọn <strong>special</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. specially</strong> (trạng từ: một cách đặc biệt — không bổ nghĩa trực tiếp cho danh từ)<br>&nbsp;&nbsp;– <strong>B. specialize</strong> (động từ nguyên mẫu: chuyên về — sai từ loại)<br>&nbsp;&nbsp;– <strong>D. specializing</strong> (phân từ hiện tại: đang chuyên về — không mang nghĩa phù hợp khi đứng trước <code>order</code>).<br><strong>Dịch câu:</strong> <em>Đơn đặt hàng đặc biệt của cô gồm một bàn ăn gỗ sồi đỏ và sáu chiếc ghế đồng bộ đã về tới cửa hàng chúng tôi sáng nay.</em>",
               "clues": [
                 "order"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adv) một cách đặc biệt",
+                "B": "(v) chuyên về",
+                "C": "(adj) đặc biệt, riêng",
+                "D": "(V-ing/phân từ hiện tại) đang chuyên về"
+              }
             },
             {
               "num": 132,
@@ -1462,7 +1564,13 @@ const toeicPart6Data = {
               "clues": [
                 "a red oak dining table and six matching chairs",
                 "Dellwyn Home Store"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(n) đồ nội thất",
+                "B": "(n) thiết bị điện gia dụng",
+                "C": "(n) tiền hoàn lại",
+                "D": "(n) dụng cụ sửa chữa"
+              }
             },
             {
               "num": 133,
@@ -1478,7 +1586,13 @@ const toeicPart6Data = {
               "clues": [
                 "ask",
                 "to Coleman Cobb"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(V0) nói chuyện",
+                "B": "(V3/ed) đã nói",
+                "C": "(động từ chia hiện tại tiếp diễn) đang nói chuyện",
+                "D": "(to-V) được nói chuyện"
+              }
             },
             {
               "num": 134,
@@ -1494,7 +1608,13 @@ const toeicPart6Data = {
               "clues": [
                 "arrange for the delivery",
                 "Coleman Cobb, our delivery manager"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Anh ấy có thể lên lịch vào một thời điểm thuận tiện.",
+                "B": "Anh ấy mới bắt đầu làm việc tại đây từ hôm qua.",
+                "C": "Anh ấy có thể gặp cô vào lúc 11 giờ sáng.",
+                "D": "Anh ấy mới chuyển đến Dellwyn gần đây."
+              }
             }
           ]
         },
@@ -1519,7 +1639,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. safety</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng sau tính từ sở hữu <code>your</code> và nối song hành với danh từ <code>comfort</code> (sự thoải mái) bằng liên từ đẳng lập <code>and</code> (<code>your [___] and comfort</code>).<br>• <strong>Lý do chọn:</strong> Theo quy tắc cấu trúc song hành (parallelism) và vị trí sau tính từ sở hữu <code>your</code>, chỗ trống bắt buộc phải là một danh từ → chọn <strong>safety</strong> (sự an toàn).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. safe</strong> (tính từ: an toàn — không thể đứng sau <code>your</code> mà không có danh từ theo sau)<br>&nbsp;&nbsp;– <strong>B. safely</strong> (trạng từ: một cách an toàn — sai từ loại)<br>&nbsp;&nbsp;– <strong>C. safest</strong> (tính từ so sánh nhất: an toàn nhất — sai từ loại).<br><strong>Dịch câu:</strong> <em>Trong khuôn khổ hợp đồng hằng năm, chúng tôi sẽ bảo dưỡng hệ thống điều hòa không khí của bạn, đảm bảo sự an toàn và thoải mái cho bạn.</em>",
               "clues": [
                 "comfort"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adj) an toàn",
+                "B": "(adv) một cách an toàn",
+                "C": "(adj so sánh nhất) an toàn nhất",
+                "D": "(n) sự an toàn"
+              }
             },
             {
               "num": 136,
@@ -1535,7 +1661,13 @@ const toeicPart6Data = {
               "clues": [
                 "This includes inspecting the system, making repairs as needed, and professionally cleaning your air ducts.",
                 "we can replace your old air-conditioning system with a new, cost-efficient one."
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Một mặt thì",
+                "B": "Tuy nhiên / Dù vậy",
+                "C": "Hơn nữa / Thêm vào đó",
+                "D": "Thế nhưng"
+              }
             },
             {
               "num": 137,
@@ -1550,7 +1682,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu liền trước giới thiệu đội ngũ nhân sự: <em>Our workers are highly qualified licensed technicians who stay up-to-date with ongoing training</em> (Nhân viên của chúng tôi là những kỹ thuật viên có giấy phép trình độ cao, luôn cập nhật đào tạo).<br>• <strong>Lý do chọn:</strong> Câu <strong>C</strong> mở đầu bằng <code>Plus, they...</code> với đại từ <code>they</code> quy chiếu trực tiếp về <code>Our workers</code>, bổ sung thêm các phẩm chất tích cực của kỹ thuật viên (<em>thân thiện, gọn gàng và am hiểu chuyên môn</em>).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A</strong> (<em>tận dụng hàng chục công cụ trực tuyến hữu ích</em> — không liên quan đến đội ngũ kỹ thuật viên hay nội dung quảng cáo gọi điện báo giá)<br>&nbsp;&nbsp;– <strong>B</strong> (<em>hơn nữa, chiếc điều hòa bạn chọn rất phổ biến</em> — sai bối cảnh vì đây là tờ quảng cáo chung, khách chưa chọn mua máy nào)<br>&nbsp;&nbsp;– <strong>D</strong> (<em>cảm ơn bạn đã ghé showroom</em> — sai thể loại, đây là quảng cáo kêu gọi gọi điện lấy báo giá).<br><strong>Dịch câu:</strong> <em>Thêm vào đó, họ rất thân thiện, gọn gàng và am hiểu chuyên môn.</em>",
               "clues": [
                 "Our workers are highly qualified licensed technicians who stay up-to-date with ongoing training"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Hãy tận dụng hàng chục công cụ trực tuyến hữu ích.",
+                "B": "Hơn nữa, chiếc điều hòa mà bạn đã chọn rất phổ biến.",
+                "C": "Thêm vào đó, họ rất thân thiện, gọn gàng và am hiểu chuyên môn.",
+                "D": "Cảm ơn bạn đã ghé thăm phòng trưng bày của nhà thầu chúng tôi."
+              }
             },
             {
               "num": 138,
@@ -1566,7 +1704,13 @@ const toeicPart6Data = {
               "clues": [
                 "We promise you fair prices and professional work",
                 "by our Keep Cool guarantee"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(V3/ed bị động) được bảo đảm / hậu thuẫn",
+                "B": "(động từ chia hiện tại đơn số ít) bảo đảm / hậu thuẫn",
+                "C": "(V-ing chủ động) đang bảo đảm / hậu thuẫn",
+                "D": "(V0) bảo đảm / hậu thuẫn"
+              }
             }
           ]
         },
@@ -1592,7 +1736,13 @@ const toeicPart6Data = {
               "clues": [
                 "price increase on select energy-efficient products",
                 "for details"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(v) đồng ý",
+                "B": "(v) khác nhau, thay đổi tùy loại",
+                "C": "(v) chờ đợi",
+                "D": "(v) giảm xuống"
+              }
             },
             {
               "num": 140,
@@ -1609,7 +1759,13 @@ const toeicPart6Data = {
                 "All orders",
                 "will follow",
                 "after this date"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(V-ing chủ động) đang tiếp nhận",
+                "B": "(phân từ hoàn thành chủ động) đã tiếp nhận",
+                "C": "(V3/ed bị động) được tiếp nhận",
+                "D": "(động từ chia tương lai bị động) sẽ được tiếp nhận"
+              }
             },
             {
               "num": 141,
@@ -1625,7 +1781,13 @@ const toeicPart6Data = {
               "clues": [
                 "the new price list",
                 "March 6"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Bảng giá cập nhật sẽ có sẵn vào ngày 20 tháng 3.",
+                "B": "Chúng tôi xin lỗi vì sự bất tiện này.",
+                "C": "Các đơn hàng của bạn sẽ được giao sau ngày 17 tháng 4.",
+                "D": "Chúng tôi đang tăng giá do chi phí gia tăng."
+              }
             },
             {
               "num": 142,
@@ -1641,7 +1803,13 @@ const toeicPart6Data = {
               "clues": [
                 "service",
                 "quality products"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adv) một cách xuất sắc",
+                "B": "(n) ngoại lệ",
+                "C": "(adj) xuất sắc, vượt trội",
+                "D": "(n) chủ nghĩa biệt lệ"
+              }
             }
           ]
         },
@@ -1667,7 +1835,13 @@ const toeicPart6Data = {
               "clues": [
                 "Okim Jewelry",
                 "selling very well in my shop"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(n) bệnh nhân",
+                "B": "(n) học sinh, sinh viên",
+                "C": "(n) khách hàng",
+                "D": "(n) đồng đội"
+              }
             },
             {
               "num": 144,
@@ -1682,7 +1856,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Hai câu liền trước báo tin vui hàng bán rất chạy vì khách thích thiết kế và tay nghề (<em>love the colourful designs as well as the quality of your workmanship</em>). Đoạn kế tiếp người gửi đề nghị tăng số lượng đặt hàng.<br>• <strong>Lý do chọn:</strong> Câu <strong>D</strong> dùng trạng từ <code>also</code> (cũng) để bổ sung thêm một lý do tích cực nữa giúp sản phẩm hút khách (<em>Mức giá hợp lý cũng khiến các sản phẩm của bạn rất đáng tiền</em>), giữ nguyên mạch văn tích cực của đoạn.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A</strong> (<em>nếu bạn cần thêm thời gian, hãy báo tôi</em> — đột ngột, chưa đề cập yêu cầu đặt hàng hay giao hàng nào mới)<br>&nbsp;&nbsp;– <strong>B</strong> (<em>tiếc là tôi không đủ chỗ trên kệ lúc này</em> — mâu thuẫn trực tiếp với đoạn 2 muốn đặt tăng số lượng)<br>&nbsp;&nbsp;– <strong>C</strong> (<em>tôi muốn cho bạn xem vài thiết kế của riêng tôi</em> — lạc đề, đây là thư chủ tiệm đặt mua hàng từ nghệ nhân).<br><strong>Dịch câu:</strong> <em>Mức giá hợp lý cũng khiến các tác phẩm của bạn có giá trị tuyệt vời.</em>",
               "clues": [
                 "love the colourful designs as well as the quality of your workmanship"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Nếu bạn cần thêm thời gian, xin hãy cho tôi biết.",
+                "B": "Tiếc là hiện tại tôi không có đủ không gian trưng bày trên kệ.",
+                "C": "Tôi muốn cho bạn xem một vài thiết kế của riêng tôi.",
+                "D": "Mức giá hợp lý cũng khiến các tác phẩm của bạn có giá trị tuyệt vời."
+              }
             },
             {
               "num": 145,
@@ -1697,7 +1877,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. double</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu liền trước nêu rõ mong muốn tăng số lượng đặt hàng: <em>I would like to <strong>increase</strong> the number of units I order from you</em>. Câu chứa chỗ trống là lời đề nghị cho chuyến hàng tháng 9 (<code>Would you be able to [___] my order...</code>).<br>• <strong>Lý do chọn:</strong> Động từ thể hiện cụ thể hành động tăng số lượng đặt hàng (<code>increase</code>) là <strong>double</strong> (tăng gấp đôi — từ 80 sản phẩm lên 160 sản phẩm).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. include</strong> (bao gồm — sai nghĩa với <code>my order</code>)<br>&nbsp;&nbsp;– <strong>C. repeat</strong> (lặp lại — giữ nguyên số lượng 80 cũ, trái với ý muốn <code>increase</code> ở câu trước)<br>&nbsp;&nbsp;– <strong>D. insure</strong> (mua bảo hiểm — không liên quan tới việc tăng số lượng đặt hàng).<br><strong>Dịch câu:</strong> <em>Bạn có thể tăng gấp đôi đơn đặt hàng của tôi cho chuyến giao hàng tháng 9 không?</em>",
               "clues": [
                 "increase"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(v) bao gồm",
+                "B": "(v) tăng gấp đôi",
+                "C": "(v) lặp lại",
+                "D": "(v) mua bảo hiểm"
+              }
             },
             {
               "num": 146,
@@ -1714,7 +1900,13 @@ const toeicPart6Data = {
                 "serve",
                 "both",
                 "Kenneth"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(đại từ tân ngữ) chúng ta",
+                "B": "(đại từ) bạn / các bạn",
+                "C": "(đại từ chủ ngữ) chúng ta",
+                "D": "(đại từ chỉ định số nhiều) những cái này"
+              }
             }
           ]
         }
@@ -1746,7 +1938,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. change</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng sau mạo từ <code>a</code> và trước cụm giới từ <code>in the human resources department</code>. Các câu sau thông báo giám đốc nhân sự Florence Shawn nghỉ hưu và Makoto Ichise sẽ lên thay thế.<br>• <strong>Lý do chọn:</strong> Việc thay đổi người đứng đầu phòng ban là một <strong>sự thay đổi (change)</strong> nhân sự → chọn <strong>change</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. difference</strong> (sự khác biệt — dùng khi so sánh hai đối tượng, không dùng để báo tin thay đổi nhân sự)<br>&nbsp;&nbsp;– <strong>B. strategy</strong> (chiến lược — bài không nói về kế hoạch hay chiến lược kinh doanh)<br>&nbsp;&nbsp;– <strong>D. practice</strong> (thông lệ/tập quán — không khớp với sự kiện nghỉ hưu và bổ nhiệm).<br><strong>Dịch câu:</strong> <em>Tôi có một tin muốn chia sẻ về sự thay đổi trong phòng nhân sự.</em>",
               "clues": [
                 "in the human resources department"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(n) sự khác biệt",
+                "B": "(n) chiến lược",
+                "C": "(n) sự thay đổi",
+                "D": "(n) thông lệ, tập quán"
+              }
             },
             {
               "num": 132,
@@ -1761,7 +1959,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. has been mentoring</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Phía sau chỗ trống có mệnh đề mốc thời gian kinh điển <code>since he joined the company five years ago</code> (kể từ khi anh ấy gia nhập công ty cách đây năm năm). Cô Shawn hiện vẫn đang làm việc (ngày cuối là 22/2, trong khi thư gửi ngày 15/2).<br>• <strong>Lý do chọn:</strong> Hành động bắt đầu trong quá khứ (5 năm trước) và kéo dài liên tục đến hiện tại có dấu hiệu <code>since + quá khứ đơn</code> → bắt buộc chia thì <strong>Hiện tại hoàn thành (hoặc Hiện tại hoàn thành tiếp diễn)</strong> → chọn <strong>has been mentoring</strong> (đã và đang hướng dẫn).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. mentors</strong> (hiện tại đơn — không đi với <code>since + mốc quá khứ</code>)<br>&nbsp;&nbsp;– <strong>B. is mentoring</strong> (hiện tại tiếp diễn — không đi với <code>since</code>)<br>&nbsp;&nbsp;– <strong>C. will mentor</strong> (tương lai đơn — sai hoàn toàn mốc thời gian quá khứ kéo dài đến hiện tại).<br><strong>Dịch câu:</strong> <em>Cô Shawn đã và đang hướng dẫn anh Ichise kể từ khi anh ấy gia nhập công ty cách đây năm năm.</em>",
               "clues": [
                 "since he joined the company five years ago"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(động từ chia hiện tại đơn) hướng dẫn",
+                "B": "(động từ chia hiện tại tiếp diễn) đang hướng dẫn",
+                "C": "(động từ chia tương lai đơn) sẽ hướng dẫn",
+                "D": "(động từ chia hiện tại hoàn thành tiếp diễn) đã và đang hướng dẫn"
+              }
             },
             {
               "num": 133,
@@ -1777,7 +1981,13 @@ const toeicPart6Data = {
               "clues": [
                 "Ms. Shawn's",
                 "A retirement party will be held for her on that day"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adj) cuối cùng",
+                "B": "(adj) ban đầu, gốc",
+                "C": "(adj) linh hoạt",
+                "D": "(adj) thay thế, xen kẽ"
+              }
             },
             {
               "num": 134,
@@ -1793,7 +2003,13 @@ const toeicPart6Data = {
               "clues": [
                 "To: All Staff",
                 "A retirement party will be held for her on that day at 4:00 P.M. in the Terey Lobby"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Cometti Creative sẽ sớm tuyển người thay thế.",
+                "B": "Chúng tôi hy vọng tất cả mọi người đều có thể tham dự để gửi lời chúc tốt đẹp đến cô ấy.",
+                "C": "Cô Shawn từng là giám đốc nhân sự đầu tiên tại Cometti Creative.",
+                "D": "Dự án đầu tiên sẽ là xây dựng một chương trình phát triển nhân tài."
+              }
             }
           ]
         },
@@ -1818,7 +2034,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. owner</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống nằm trong cụm đồng vị ngữ kẹp giữa hai dấu phẩy giải thích chức danh cho tên riêng <code>Manuel Lovitt</code>, đứng ngay trước giới từ <code>of</code> (<code>Manuel Lovitt, [___] of Lovitt Real Estate, ...</code>).<br>• <strong>Lý do chọn:</strong> Cần một danh từ chỉ người/chức danh để giải thích Manuel Lovitt là ai → chọn <strong>owner</strong> (chủ sở hữu).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. own</strong> (động từ/tính từ: sở hữu / của riêng — không đứng một mình làm danh từ chỉ người)<br>&nbsp;&nbsp;– <strong>B. owned</strong> (động từ quá khứ/phân từ — nếu dùng bị động phải là <code>owned by</code>, không phải <code>owned of</code>)<br>&nbsp;&nbsp;– <strong>D. owning</strong> (V-ing — không đi với giới từ <code>of</code> theo dạng chức danh đồng vị ngữ).<br><strong>Dịch câu:</strong> <em>Manuel Lovitt, chủ sở hữu của Lovitt Real Estate, đã kinh doanh bất động sản hơn 17 năm.</em>",
               "clues": [
                 "Manuel Lovitt"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(v/adj) sở hữu / của riêng",
+                "B": "(V2/V3) đã sở hữu / được sở hữu",
+                "C": "(n) chủ sở hữu",
+                "D": "(V-ing) việc sở hữu"
+              }
             },
             {
               "num": 136,
@@ -1834,7 +2056,13 @@ const toeicPart6Data = {
               "clues": [
                 "Mr. Lovitt and his award-winning team",
                 "homes for families"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(v) thực hành, hành nghề",
+                "B": "(v) chuyên về",
+                "C": "(v) báo cáo",
+                "D": "(v) mua"
+              }
             },
             {
               "num": 137,
@@ -1849,7 +2077,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu liền trước khẳng định sự am hiểu sâu sắc của đội ngũ môi giới: <em>They know about the schools, parks, services, transportation, and activities that enhance family life in the area where you want to reside</em>.<br>• <strong>Lý do chọn:</strong> Câu <strong>B</strong> bắt đầu bằng cụm nối giải thích nguyên nhân <code>That is because...</code> (Đó là bởi vì họ sinh sống ngay tại các cộng đồng mà họ phục vụ), giải thích trực tiếp lý do vì sao họ lại tường tận địa phương đến vậy.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A</strong> (<em>họ có thể sắp xếp phương tiện đưa đón cho trường tiểu học</em> — sai chức năng của đại lý bất động sản)<br>&nbsp;&nbsp;– <strong>C</strong> (<em>họ sẽ đóng cửa vào mùa hè</em> — mâu thuẫn với câu sau kêu gọi <em>Contact Lovitt Real Estate today</em>)<br>&nbsp;&nbsp;– <strong>D</strong> (<em>do đó họ có thể giúp mọi nhu cầu ngân hàng của bạn</em> — sai chuyên môn và sai quan hệ nhân quả <code>Therefore</code>).<br><strong>Dịch câu:</strong> <em>Đó là bởi vì họ sinh sống ngay tại những cộng đồng mà họ phục vụ.</em>",
               "clues": [
                 "They know about the schools, parks, services, transportation, and activities that enhance family life in the area where you want to reside"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Họ có thể sắp xếp phương tiện đưa đón cho trường tiểu học tại địa phương của bạn.",
+                "B": "Đó là bởi vì họ sinh sống ngay tại những cộng đồng mà họ phục vụ.",
+                "C": "Họ sẽ đóng cửa trong mùa hè nhưng sẽ sớm hoạt động trở lại.",
+                "D": "Do đó, họ có thể hỗ trợ bạn với mọi nhu cầu ngân hàng của bạn."
+              }
             },
             {
               "num": 138,
@@ -1865,7 +2099,13 @@ const toeicPart6Data = {
               "clues": [
                 "guide you",
                 "the home of your dreams"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(giới từ) hướng tới, tới",
+                "B": "(V-ing) sửa chữa",
+                "C": "(liên từ) bởi vì",
+                "D": "(giới từ) dọc theo"
+              }
             }
           ]
         },
@@ -1890,7 +2130,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. presentation</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng sau cụm <code>This slide</code> và đứng ngay trước động từ chính <code>is</code> → cần một danh từ chính số ít hoàn thiện cụm chủ ngữ.<br>• <strong>Lý do chọn:</strong> Cụm danh từ ghép quen thuộc trong môi trường công sở/giáo dục là <code>slide presentation</code> (bài thuyết trình bằng slide) → chọn <strong>presentation</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. presenting</strong> (V-ing/tính từ — không tạo cụm danh từ chuẩn với <code>This slide</code>)<br>&nbsp;&nbsp;– <strong>B. presents</strong> (động từ chia ngôi 3 số ít hoặc danh từ số nhiều: các món quà — sai từ loại/số ít và sai nghĩa)<br>&nbsp;&nbsp;– <strong>D. presented</strong> (động từ quá khứ/phân từ — không làm danh từ chính).<br><strong>Dịch câu:</strong> <em>Bài thuyết trình dạng slide này là phần thứ ba trong chuỗi tài liệu giáo dục gồm mười hai phần mang tên “Chuẩn bị cho Nghỉ hưu”.</em>",
               "clues": [
                 "This slide"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(V-ing/adj) đang trình bày / trình chiếu",
+                "B": "(v/n) trình bày / các món quà",
+                "C": "(n) bài thuyết trình",
+                "D": "(V-ed/P2) đã trình bày"
+              }
             },
             {
               "num": 140,
@@ -1906,7 +2152,13 @@ const toeicPart6Data = {
               "clues": [
                 "This series provides",
                 "The series"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Bạn được khuyến khích đến văn phòng của chúng tôi để được đánh giá danh mục đầu tư miễn phí.",
+                "B": "Chuỗi tài liệu này được thiết kế để giúp bạn đưa ra các quyết định tài chính sáng suốt.",
+                "C": "Vui lòng hoàn tất giấy tờ trước cuộc hẹn của bạn.",
+                "D": "Phản hồi của bạn sẽ giúp chúng tôi phục vụ bạn tốt hơn trong tương lai."
+              }
             },
             {
               "num": 141,
@@ -1923,7 +2175,13 @@ const toeicPart6Data = {
                 "advice",
                 "only",
                 "It should not replace the guidance of your investment planner. The series has been developed as background material"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adj) thuộc khu vực, địa phương",
+                "B": "(adj) đắt đỏ",
+                "C": "(adj) mang tính bổ trợ, bổ sung",
+                "D": "(adj) vui tươi, nghịch ngợm"
+              }
             },
             {
               "num": 142,
@@ -1938,7 +2196,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. consulting</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống nằm trong mệnh đề trạng ngữ thời gian rút gọn chủ ngữ (<code>when [you are] + V-ing</code>), ngay sau là giới từ <code>with</code> + chuyên gia <code>your investment planner</code> (chuyên viên hoạch định đầu tư).<br>• <strong>Lý do chọn:</strong> Cấu trúc chuẩn <code>consult with someone</code> mang nghĩa tham vấn/trao đổi ý kiến với chuyên gia. Ngữ cảnh đặt câu hỏi trọng tâm khi trao đổi với chuyên viên đầu tư hoàn toàn khớp <strong>consulting</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>B. prescribing</strong> (kê đơn thuốc/quy định — không dùng với <code>with</code> và sai bối cảnh tài chính)<br>&nbsp;&nbsp;– <strong>C. listing</strong> (liệt kê — không đi với <code>with someone</code>)<br>&nbsp;&nbsp;– <strong>D. following</strong> (theo dõi/làm theo — là ngoại động từ đi thẳng tân ngữ, không dùng <code>following with someone</code>).<br><strong>Dịch câu:</strong> <em>Chuỗi tài liệu này được phát triển làm kiến thức nền nhằm giúp bạn đặt những câu hỏi trọng tâm khi tham vấn với chuyên viên hoạch định đầu tư của mình.</em>",
               "clues": [
                 "your investment planner"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(V-ing) tham vấn, trao đổi ý kiến",
+                "B": "(V-ing) kê đơn, quy định",
+                "C": "(V-ing) liệt kê",
+                "D": "(V-ing) theo dõi, làm theo"
+              }
             }
           ]
         },
@@ -1963,7 +2227,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Tiêu đề email là <code>Subject: My input</code> (Ý kiến đóng góp của tôi). Câu 1 nhắc tới phần thảo luận hôm qua về những khía cạnh của phòng khám ảnh hưởng đến sứ mệnh; đoạn 2 đưa ra đề xuất cụ thể nên thay đổi đồ ăn trong máy bán hàng tự động sang đồ lành mạnh hơn.<br>• <strong>Lý do chọn:</strong> Câu <strong>C</strong> (<em>Tôi muốn đưa ra một đề xuất về chủ đề này</em>) vừa khớp tiêu đề <code>My input</code>, vừa dùng <code>this topic</code> quy chiếu về cuộc thảo luận ở câu 1, đồng thời dẫn thẳng sang đề xuất ở đoạn 2.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A</strong> (<em>tôi thấy cuộc họp kéo dài hơn mức cần thiết</em> — phàn nàn lạc đề, không liên quan đến đoạn 2)<br>&nbsp;&nbsp;– <strong>B</strong> (<em>ước gì chúng tôi được báo về cuộc họp sớm hơn</em> — không khớp nội dung góp ý về máy bán hàng)<br>&nbsp;&nbsp;– <strong>D</strong> (<em>tôi rất vinh dự được chủ trì buổi họp tiếp theo</em> — tác giả chỉ gửi bài báo tham khảo, không xin chủ trì họp).<br><strong>Dịch câu:</strong> <em>Tôi muốn đưa ra một đề xuất về chủ đề này.</em>",
               "clues": [
                 "Subject: My input"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Tôi thấy buổi thảo luận kéo dài hơn mức cần thiết.",
+                "B": "Ước gì chúng tôi đã được thông báo về việc đó sớm hơn.",
+                "C": "Tôi muốn đưa ra một đề xuất về chủ đề này.",
+                "D": "Tôi rất vinh dự nếu được chủ trì một buổi họp tiếp theo."
+              }
             },
             {
               "num": 144,
@@ -1980,7 +2250,13 @@ const toeicPart6Data = {
                 "Currently, the vending machines",
                 "are stocked with sugary and salty products",
                 "As a health care provider"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(tương lai đơn) sẽ cung cấp",
+                "B": "(hiện tại hoàn thành) đã cung cấp",
+                "C": "(quá khứ tiếp diễn) đã đang cung cấp",
+                "D": "(khiếm khuyết tiếp diễn) nên cung cấp"
+              }
             },
             {
               "num": 145,
@@ -1996,7 +2272,13 @@ const toeicPart6Data = {
               "clues": [
                 "beverages and snacks that show our commitment to wellness.",
                 "our mission is focused on good health."
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Xét cho cùng, sau tất cả",
+                "B": "Nhân tiện",
+                "C": "Trong lúc đó",
+                "D": "Mặt khác"
+              }
             },
             {
               "num": 146,
@@ -2012,7 +2294,13 @@ const toeicPart6Data = {
               "clues": [
                 "an article",
                 "It details some easy and cost-effective changes we could consider"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adj) hữu ích",
+                "B": "(adj) nhiều sự kiện đáng nhớ",
+                "C": "(adj) sinh lời, có lãi",
+                "D": "(adj) thoải mái"
+              }
             }
           ]
         }
@@ -2046,7 +2334,13 @@ const toeicPart6Data = {
                 "the latest",
                 "in the world of fashion",
                 "what apparel and clothing accessories are popular right now"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(n) các cuộc tranh cãi",
+                "B": "(n) người tiêu dùng",
+                "C": "(n) những xu hướng",
+                "D": "(n) các phiên bản"
+              }
             },
             {
               "num": 132,
@@ -2062,7 +2356,13 @@ const toeicPart6Data = {
               "clues": [
                 "What started as a social media experiment",
                 "into a content platform with subscribers in seventeen countries worldwide"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(V-ing) đang phát triển",
+                "B": "(n) sự phát triển, tiến hóa",
+                "C": "(tương lai tiếp diễn) sẽ đang phát triển",
+                "D": "(hiện tại hoàn thành) đã phát triển"
+              }
             },
             {
               "num": 133,
@@ -2079,7 +2379,13 @@ const toeicPart6Data = {
                 "Subscribers'",
                 "access to content",
                 "access"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(v) tiếp tục",
+                "B": "(adj) liên tục, tiếp diễn",
+                "C": "(n) sự tiếp diễn",
+                "D": "(v chia ngôi 3 số ít) tiếp tục"
+              }
             },
             {
               "num": 134,
@@ -2094,7 +2400,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu liền trước đưa ra lời kêu gọi liên hệ bộ phận chăm sóc khách hàng: <em>\"Contact our customer service team at support@dzinepop.com if you have any questions.\"</em> Chỗ trống nằm ở câu kết đoạn.<br>• <strong>Lý do chọn:</strong> Phương án <strong>A</strong> (<em>Representatives are available 24 hours a day to assist you</em>) liên kết trực tiếp với <code>our customer service team</code> bằng từ tham chiếu đồng trường nghĩa <code>Representatives</code> (các nhân viên đại diện) và bổ sung khung giờ hỗ trợ khách hàng.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <code>B</code> (<em>Các thay đổi trong chính sách quyền riêng tư không còn hiệu lực</em>) — mâu thuẫn hoàn toàn với câu trước đó yêu cầu người dùng chấp thuận điều khoản cập nhật<br>&nbsp;&nbsp;– <code>C</code> (<em>Nội dung mới có thể truy cập qua ứng dụng điện thoại và máy tính</em>) — lạc mạch với câu mời liên hệ CSKH ngay trước đó<br>&nbsp;&nbsp;– <code>D</code> (<em>Chúng tôi không còn ưu đãi giảm giá khi gia hạn gói đăng ký</em>) — đưa thông tin khuyến mãi hoàn toàn không liên quan đến đoạn văn.<br><strong>Dịch câu:</strong> <em>Các nhân viên đại diện luôn sẵn sàng 24 giờ mỗi ngày để hỗ trợ bạn.</em>",
               "clues": [
                 "Contact our customer service team at support@dzinepop.com if you have any questions."
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Các nhân viên đại diện luôn sẵn sàng 24 giờ mỗi ngày để hỗ trợ bạn.",
+                "B": "Những thay đổi đối với chính sách quyền riêng tư người dùng của chúng tôi không còn hiệu lực.",
+                "C": "Nội dung mới có thể truy cập thông qua các ứng dụng trên điện thoại và máy tính.",
+                "D": "Chúng tôi không còn áp dụng mức giá ưu đãi nếu bạn gia hạn gói đăng ký."
+              }
             }
           ]
         },
@@ -2121,7 +2433,13 @@ const toeicPart6Data = {
                 "The experts at Phone Tune-Up can help!",
                 "Is your smartphone screen scratched or cracked?",
                 "Do your apps freeze or crash?"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Máy in của bạn có cần nạp mực thường xuyên không?",
+                "B": "Pin của bạn có mất cả ngày để sạc lại không?",
+                "C": "Bạn có muốn hoàn thành một bản khảo sát ngắn không?",
+                "D": "Bạn có đang phải trả quá nhiều cho gói cước dữ liệu của mình không?"
+              }
             },
             {
               "num": 136,
@@ -2138,7 +2456,13 @@ const toeicPart6Data = {
                 "We use nothing but the best quality parts to",
                 "your mobile phone",
                 "replacing your phone with a new one"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(v) gỡ bỏ, loại bỏ",
+                "B": "(v) mượn",
+                "C": "(v) kiểm tra",
+                "D": "(v) sửa chữa"
+              }
             },
             {
               "num": 137,
@@ -2154,7 +2478,13 @@ const toeicPart6Data = {
               "clues": [
                 "When we are",
                 "you will think your old phone is brand new"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adj/P2) được đào tạo",
+                "B": "(adj) sẵn sàng, rảnh rỗi",
+                "C": "(adj) hoàn tất, làm xong",
+                "D": "(adj/P2) bị sa thải, cho giải tán"
+              }
             },
             {
               "num": 138,
@@ -2170,7 +2500,13 @@ const toeicPart6Data = {
               "clues": [
                 "Same-day service is often available",
                 "needed parts are in stock"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(đại từ quan hệ sở hữu) của ai / của cái gì",
+                "B": "(động từ khiếm khuyết) phải",
+                "C": "(liên từ) nếu",
+                "D": "(giới từ) của"
+              }
             }
           ]
         },
@@ -2196,7 +2532,13 @@ const toeicPart6Data = {
               "clues": [
                 "opening a branch",
                 "in San Jose in October"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(n) địa điểm, cơ sở",
+                "B": "(v) định vị, đặt tại",
+                "C": "(to-V) để định vị, đặt tại",
+                "D": "(V-ing) việc định vị, đặt tại"
+              }
             },
             {
               "num": 140,
@@ -2212,7 +2554,13 @@ const toeicPart6Data = {
               "clues": [
                 "We are very excited to",
                 "open a store in San Jose"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adv) cuối cùng cũng",
+                "B": "(adv) thay vào đó",
+                "C": "(adv) tương tự như vậy",
+                "D": "(adv) đột ngột"
+              }
             },
             {
               "num": 141,
@@ -2227,7 +2575,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu trước là lời CEO bày tỏ sự hào hứng khi cuối cùng cũng mở cửa hàng ở San Jose; câu liền sau giải thích hành động nhanh chóng: <em>\"When the Watson building became available, we jumped on the opportunity to move in.\"</em><br>• <strong>Lý do chọn:</strong> Phương án <strong>C</strong> (<em>We have had our eyes on the city for quite some time</em>) dùng cụm tham chiếu <code>the city</code> (= San Jose) và giải thích hợp lý lý do vì sao họ lập tức chớp cơ hội thuê tòa nhà Watson ngay khi nó trống.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <code>A</code> (<em>Cửa hàng có nhiều thực phẩm tươi sống và chế biến sẵn</em>) — cắt ngang mạch kể về quá trình tìm mặt bằng tại San Jose<br>&nbsp;&nbsp;– <code>B</code> (<em>Chúng tôi hy vọng bạn sẽ tham dự lễ khai trương</em>) — quá sớm để kết lời mời trước khi nói về tòa nhà Watson<br>&nbsp;&nbsp;– <code>D</code> (<em>Trụ sở chính công ty sẽ sớm được cải tạo</em>) — lạc đề vì trụ sở ở Sacramento, còn đoạn này đang nói về chi nhánh San Jose.<br><strong>Dịch câu:</strong> <em>Chúng tôi đã để mắt tới thành phố này suốt một thời gian khá dài.</em>",
               "clues": [
                 "When the Watson building became available, we jumped on the opportunity to move in."
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Cửa hàng cung cấp đa dạng các loại thực phẩm tươi sống và chế biến sẵn.",
+                "B": "Chúng tôi hy vọng bạn sẽ có thể tham gia cùng chúng tôi tại lễ khai trương.",
+                "C": "Chúng tôi đã để mắt tới thành phố này suốt một thời gian khá dài.",
+                "D": "Trụ sở chính của công ty chúng tôi sẽ sớm được cải tạo."
+              }
             },
             {
               "num": 142,
@@ -2243,7 +2597,13 @@ const toeicPart6Data = {
               "clues": [
                 "Hsing Market prides itself on hiring applicants from the local community.",
                 "all employees live within two miles of the store where they"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(v) tiết kiệm, lưu giữ",
+                "B": "(v) làm việc",
+                "C": "(v) mua sắm",
+                "D": "(v) đăng ký"
+              }
             }
           ]
         },
@@ -2270,7 +2630,13 @@ const toeicPart6Data = {
                 "expanded the",
                 "of fabrics available on the market",
                 "Leafi Cloth"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(n) chủng loại, danh mục",
+                "B": "(n) chi phí",
+                "C": "(n) độ bền, sức mạnh",
+                "D": "(n) vẻ bề ngoài, diện mạo"
+              }
             },
             {
               "num": 144,
@@ -2287,7 +2653,13 @@ const toeicPart6Data = {
                 "the company",
                 "a new fiber",
                 "recently expanded"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(bị động hiện tại đơn) được phát triển",
+                "B": "(hiện tại hoàn thành) đã phát triển",
+                "C": "(tương lai đơn) sẽ phát triển",
+                "D": "(to-V) để phát triển"
+              }
             },
             {
               "num": 145,
@@ -2303,7 +2675,13 @@ const toeicPart6Data = {
               "clues": [
                 "The plants' leaves are ordinarily disposed of",
                 "the fruit is harvested"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adv) bây giờ",
+                "B": "(adv) do đó, vì vậy",
+                "C": "(adv) thậm chí",
+                "D": "(liên từ) ngay khi, sau khi"
+              }
             },
             {
               "num": 146,
@@ -2319,7 +2697,13 @@ const toeicPart6Data = {
               "clues": [
                 "converting them instead into usable material",
                 "alternatives to cotton"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Loại vải bền chắc thu được là vật liệu thay thế phù hợp cho vải bông.",
+                "B": "Các thắc mắc liên quan đến Leafi Cloth đã được chuyển tới bộ phận bán hàng.",
+                "C": "Tropick Textiles sẽ kỷ niệm 100 năm thành lập vào năm nay.",
+                "D": "Chi phí sản xuất của Tropick Textiles gần đây đang tăng lên."
+              }
             }
           ]
         }
@@ -2354,7 +2738,13 @@ const toeicPart6Data = {
                 "For that reason",
                 "holding a",
                 "event"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(n/adj) sản xuất",
+                "B": "(n/adj) tuyển dụng",
+                "C": "(adj) thuộc chính trị",
+                "D": "(adj) thuộc thể thao"
+              }
             },
             {
               "num": 132,
@@ -2370,7 +2760,13 @@ const toeicPart6Data = {
               "clues": [
                 "all fourteen of Ohale's current stores",
                 "its new Westside location"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Nếu không thì",
+                "B": "Suy cho cùng, dù sao đi nữa",
+                "C": "Ngoài ra, thêm vào đó",
+                "D": "Ví dụ như"
+              }
             },
             {
               "num": 133,
@@ -2385,7 +2781,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu liền trước nhắc tới cơ sở Westside mới đang trong quá trình thi công (<em>its new Westside location, which is still under construction</em>), trong bản tin đề ngày 8 tháng 10.<br>• <strong>Lý do chọn:</strong> Phương án <strong>A</strong> (<em>Its grand opening is scheduled for mid-November</em>) sử dụng tính từ sở hữu <code>Its</code> quy chiếu chính xác về <code>its new Westside location</code> và cung cấp mốc thời gian khai trương ngay sau thông tin đang xây dựng.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <code>B</code> (<em>Hầu hết ứng viên đều đã có kinh nghiệm trước đó</em>) — dùng thì quá khứ trong khi ngày hội tuyển dụng (20/10) còn chưa diễn ra<br>&nbsp;&nbsp;– <code>C</code> (<em>Việc bổ nhiệm Linda Okumu làm CEO gây bất ngờ cho giới phân tích</em>) — lạc đề sang nhân sự cấp cao<br>&nbsp;&nbsp;– <code>D</code> (<em>Các đối thủ địa phương không thể cạnh tranh mức giá</em>) — chuyển sang chuyện giá bán, không ăn nhập với tin tuyển dụng.<br><strong>Dịch câu:</strong> <em>Lễ khai trương của cơ sở này dự kiến diễn ra vào giữa tháng 11.</em>",
               "clues": [
                 "its new Westside location, which is still under construction"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Lễ khai trương của cơ sở này dự kiến diễn ra vào giữa tháng 11.",
+                "B": "Hầu hết các ứng viên đều đã có kinh nghiệm trước đó.",
+                "C": "Việc bổ nhiệm bà Linda Okumu làm Giám đốc điều hành đã gây bất ngờ cho giới phân tích.",
+                "D": "Các đối thủ địa phương không thể sánh kịp mức giá của cơ sở này."
+              }
             },
             {
               "num": 134,
@@ -2401,7 +2803,13 @@ const toeicPart6Data = {
               "clues": [
                 "Those who",
                 "the event"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(V-ing) tham dự",
+                "B": "(to-V) để tham dự",
+                "C": "(quá khứ đơn) đã tham dự",
+                "D": "(hiện tại tiếp diễn) sẽ tham dự"
+              }
             }
           ]
         },
@@ -2427,7 +2835,13 @@ const toeicPart6Data = {
               "clues": [
                 "Thank you for your purchase",
                 "priming the filter before the first use"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(v quá khứ) đã thử",
+                "B": "(v) khuyên, khuyến nghị",
+                "C": "(v) cân nhắc",
+                "D": "(v quá khứ) đã bắt đầu"
+              }
             },
             {
               "num": 136,
@@ -2443,7 +2857,13 @@ const toeicPart6Data = {
               "clues": [
                 "priming the filter before the first use",
                 "Then screw the filter clockwise into the lid"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Hệ thống lọc của chúng tôi sẽ được thiết kế lại trong năm tới.",
+                "B": "Lượng nước sử dụng có thể được giảm bớt bằng cách chạy máy rửa bát ít thường xuyên hơn.",
+                "C": "Để làm điều này, hãy xả nước máy mát chảy qua lõi lọc trong ba phút.",
+                "D": "Luôn có 150 lít nước trong bể chứa chính tại mọi thời điểm."
+              }
             },
             {
               "num": 137,
@@ -2458,7 +2878,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. tightly</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng cuối câu bổ nghĩa cho động từ <code>fits</code> trong hướng dẫn lắp lõi lọc: <code>screw the filter clockwise into the lid of the pitcher until it fits ___</code>.<br>• <strong>Lý do chọn:</strong> Collocation tự nhiên khi lắp ráp/vặn khớp chi tiết là <code>fit tightly</code> (khớp chặt / vừa khít), đảm bảo nước không bị rò rỉ quanh lõi lọc.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <code>A. extremely</code> (adv: cực kỳ) — là trạng từ chỉ mức độ, dùng trước tính từ/trạng từ chứ không đứng sau động từ <em>fit</em><br>&nbsp;&nbsp;– <code>B. highly</code> (adv: ở mức cao/rất) — tương tự, không bổ nghĩa cho <em>fit</em><br>&nbsp;&nbsp;– <code>D. steadily</code> (adv: đều đặn, ổn định) — dùng cho tốc độ hay xu hướng tăng giảm, không dùng để mô tả độ khít khi vặn nắp.<br><strong>Dịch câu:</strong> <em>Sau đó vặn lõi lọc theo chiều kim đồng hồ vào nắp bình cho đến khi khớp chặt.</em>",
               "clues": [
                 "screw the filter clockwise into the lid of the pitcher until it fits"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adv) cực kỳ",
+                "B": "(adv) ở mức cao, rất",
+                "C": "(adv) chặt chẽ, vừa khít",
+                "D": "(adv) đều đặn, ổn định"
+              }
             },
             {
               "num": 138,
@@ -2475,7 +2901,13 @@ const toeicPart6Data = {
                 "that",
                 "water flow is a signal",
                 "becoming clogged"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adj/P2) bị giảm sút, yếu đi",
+                "B": "(v chia ngôi 3 số ít) làm giảm",
+                "C": "(v) làm giảm",
+                "D": "(adj) có thể bị giảm bớt"
+              }
             }
           ]
         },
@@ -2501,7 +2933,13 @@ const toeicPart6Data = {
               "clues": [
                 "we guarantee the",
                 "of all the products in our catalog"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(n) tình trạng, trạng thái",
+                "B": "(n) đồ vật, mục tiêu",
+                "C": "(n) lời giải thích",
+                "D": "(n) bản xem trước"
+              }
             },
             {
               "num": 140,
@@ -2517,7 +2955,13 @@ const toeicPart6Data = {
               "clues": [
                 "If you are not satisfied with a purchase, call our customer service line",
                 "you for the invoice number"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(quá khứ đơn) đã hỏi",
+                "B": "(hiện tại tiếp diễn) đang hỏi",
+                "C": "(hiện tại hoàn thành) đã hỏi",
+                "D": "(tương lai đơn) sẽ hỏi"
+              }
             },
             {
               "num": 141,
@@ -2533,7 +2977,13 @@ const toeicPart6Data = {
               "clues": [
                 "return authorization code",
                 "postage on merchandise returns"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Nhân viên của chúng tôi được đào tạo về phần mềm và thành thạo trong việc giải quyết vấn đề.",
+                "B": "Để hủy lịch giao đồ nội thất, vui lòng gọi trong vòng 24 giờ sau khi đặt hàng.",
+                "C": "Khi gửi trả sản phẩm, hãy nhớ đính kèm mã ủy quyền.",
+                "D": "Danh mục sản phẩm có các mục đồ bếp, đèn chiếu sáng, thiết bị gia dụng và nhiều mặt hàng khác."
+              }
             },
             {
               "num": 142,
@@ -2549,7 +2999,13 @@ const toeicPart6Data = {
               "clues": [
                 "Abney Home Products is not",
                 "for postage on merchandise returns"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(adv) một cách có trách nhiệm",
+                "B": "(adj) chịu trách nhiệm",
+                "C": "(n) trách nhiệm",
+                "D": "(n) tính có trách nhiệm"
+              }
             }
           ]
         },
@@ -2576,7 +3032,13 @@ const toeicPart6Data = {
                 "already have installed new programs",
                 "to reduce risk",
                 "we all need to understand"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Nếu vậy thì",
+                "B": "Tuy nhiên",
+                "C": "Nếu không thì",
+                "D": "Trong trường hợp đó"
+              }
             },
             {
               "num": 144,
@@ -2592,7 +3054,13 @@ const toeicPart6Data = {
               "clues": [
                 "accommodate",
                 "To: All Employees"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(đại từ phản thân) chính nó",
+                "B": "(sở hữu) của anh ấy",
+                "C": "(đại từ quan hệ sở hữu) của ai / của cái gì",
+                "D": "(đại từ bất định) tất cả mọi người"
+              }
             },
             {
               "num": 145,
@@ -2608,7 +3076,13 @@ const toeicPart6Data = {
               "clues": [
                 "any one of these",
                 "several workshops"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "(n) các buổi tập huấn, phiên họp",
+                "B": "(n) các vị trí công việc",
+                "C": "(n) các hội nghị",
+                "D": "(n) các cuộc thi"
+              }
             },
             {
               "num": 146,
@@ -2623,7 +3097,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Đoạn 2 vừa hướng dẫn cách bấm link đăng ký trên mạng nội bộ; câu liền sau chỗ trống nêu quy định cho trường hợp ngoại lệ: <em>\"If you are unable to take part in any of the scheduled workshops for any reason, you must inform your supervisor.\"</em><br>• <strong>Lý do chọn:</strong> Phương án <strong>C</strong> (<em>Please make every effort to sign up</em>) đóng vai trò lời kêu gọi đăng ký tham gia, tạo bước chuyển cực kỳ tự nhiên sang câu điều kiện ngoại lệ nếu không thể tham dự.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <code>A</code> (<em>Các cuộc tấn công mạng đang gia tăng</em>) — lặp lại ý bối cảnh của đoạn 1, không nối với quy định báo cáo cấp trên ở đoạn cuối<br>&nbsp;&nbsp;– <code>B</code> (<em>Khóa đào tạo được tổ chức mỗi mùa hè</em>) — mâu thuẫn trực tiếp với ngày gửi thông báo <code>Date: November 12</code> (tháng 11)<br>&nbsp;&nbsp;– <code>D</code> (<em>Chương trình năm ngoái đã bị hủy</em>) — thông tin thừa, không liên kết với yêu cầu bắt buộc ở câu sau.<br><strong>Dịch câu:</strong> <em>Vui lòng cố gắng hết sức để đăng ký tham gia.</em>",
               "clues": [
                 "If you are unable to take part in any of the scheduled workshops for any reason, you must inform your supervisor."
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Các cuộc tấn công mạng đang gia tăng.",
+                "B": "Khóa đào tạo được tổ chức vào mỗi mùa hè.",
+                "C": "Vui lòng cố gắng hết sức để đăng ký tham gia.",
+                "D": "Chương trình năm ngoái đã bị hủy bỏ."
+              }
             }
           ]
         }
@@ -2657,7 +3137,13 @@ const toeicPart6Data = {
                 "Whether",
                 "acoustic guitar",
                 "electric"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "là / thì (động từ to-be)",
+                "B": "hoặc / hay (liên từ tương quan whether ... or)",
+                "C": "có khả năng / có lẽ (tính từ / trạng từ)",
+                "D": "từ (giới từ)"
+              }
             },
             {
               "num": 132,
@@ -2673,7 +3159,13 @@ const toeicPart6Data = {
               "clues": [
                 "qualified instructors",
                 "At Estella Guitar, we believe"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "của chúng tôi (tính từ sở hữu)",
+                "B": "chính chúng tôi (đại từ phản thân)",
+                "C": "cái của chúng tôi (đại từ sở hữu)",
+                "D": "chúng tôi (đại từ tân ngữ)"
+              }
             },
             {
               "num": 133,
@@ -2689,7 +3181,13 @@ const toeicPart6Data = {
               "clues": [
                 "overcome the challenges that cause many players to get discouraged",
                 "An Estella Guitar teacher will help boost your confidence."
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Hãy liên hệ với kỹ thuật viên nếu bạn có thắc mắc về việc sửa chữa.",
+                "B": "Một nhạc cụ chất lượng cao sẽ giúp bạn biểu diễn với phong độ tốt nhất.",
+                "C": "Nguồn hỗ trợ tốt nhất dành cho bạn với tư cách người học là một chuyên gia hướng dẫn quá trình tiến bộ của bạn.",
+                "D": "Họ đã mất nhiều năm để thành thạo nhạc cụ của mình."
+              }
             },
             {
               "num": 134,
@@ -2704,7 +3202,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. With that in mind</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu trước nêu triết lý giảng dạy của trung tâm (<em>playing music is a way of expressing yourself</em> — chơi nhạc là cách thể hiện bản thân). Câu chứa chỗ trống nêu hành động cụ thể dựa trên triết lý đó (giúp học viên xây dựng bản sắc âm nhạc riêng).<br>• <strong>Lý do chọn:</strong> Cụm chuyển ý <code>With that in mind</code> (Với suy nghĩ / tinh thần đó) sử dụng <code>that</code> quy chiếu về quan điểm ở câu trước, thể hiện rõ hành động phía sau được thực hiện dựa trên niềm tin ấy.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <code>A. So far</code> (Cho đến nay) — thường đi với thì hiện tại hoàn thành, không hợp với thì tương lai <em>we will help</em><br>&nbsp;&nbsp;– <code>C. On a different note</code> (Chuyển sang một chủ đề khác) — trái ngược vì hai câu đang phát triển cùng một ý tưởng<br>&nbsp;&nbsp;– <code>D. At that point</code> (Tại thời điểm đó) — dùng cho mốc thời gian cụ thể trong mạch kể chuyện, không phù hợp triết lý chung.<br><strong>Dịch câu:</strong> <em>Với tinh thần đó, chúng tôi sẽ giúp bạn vượt ra khỏi những hợp âm và đoạn riff quen thuộc để xây dựng bản sắc âm nhạc riêng.</em>",
               "clues": [
                 "playing music is a way of expressing yourself"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "cho đến nay (trạng ngữ chỉ thời gian)",
+                "B": "với tinh thần / suy nghĩ đó (cụm từ chuyển ý)",
+                "C": "chuyển sang một chủ đề khác (cụm từ chuyển ý)",
+                "D": "tại thời điểm đó (cụm trạng ngữ)"
+              }
             }
           ]
         },
@@ -2731,7 +3235,13 @@ const toeicPart6Data = {
                 "In-home Delivery Policy",
                 "Upon arrival at your home",
                 "the location of your"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "khu vườn (danh từ)",
+                "B": "hồ sơ / bản ghi (danh từ số nhiều)",
+                "C": "nơi cư trú / nhà ở (danh từ)",
+                "D": "tổ chức (danh từ)"
+              }
             },
             {
               "num": 136,
@@ -2747,7 +3257,13 @@ const toeicPart6Data = {
               "clues": [
                 "Vernico Furniture will work with a carrier",
                 "an appointment that is convenient for you"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "để sắp xếp / lên lịch (to-V chỉ mục đích)",
+                "B": "đang sắp xếp (động từ chia thì hiện tại tiếp diễn)",
+                "C": "như một lịch trình (cụm giới từ + danh từ)",
+                "D": "đã sắp xếp (mệnh đề quan hệ quá khứ)"
+              }
             },
             {
               "num": 137,
@@ -2763,7 +3279,13 @@ const toeicPart6Data = {
               "clues": [
                 "Monday through Friday between 8 A.M. and 5 P.M.",
                 "evening appointments can often be arranged"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "nếu vậy (cụm trạng từ điều kiện)",
+                "B": "khi (liên từ chỉ thời gian)",
+                "C": "mặc dù / tuy nhiên (liên từ nhượng bộ)",
+                "D": "trong lúc đó (cụm trạng từ)"
+              }
             },
             {
               "num": 138,
@@ -2779,7 +3301,13 @@ const toeicPart6Data = {
               "clues": [
                 "the item will be placed in the location you desire",
                 "Assembly is included as well"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Khi mua nhà, vị trí là yếu tố cực kỳ quan trọng.",
+                "B": "Việc tân trang đồ nội thất là một loại hình nghệ thuật.",
+                "C": "Có thể tìm thấy các căn hộ đầy đủ nội thất trên mạng.",
+                "D": "Toàn bộ vật liệu đóng gói sẽ được thu dọn sạch sẽ."
+              }
             }
           ]
         },
@@ -2806,7 +3334,13 @@ const toeicPart6Data = {
                 "Your subscription to",
                 "Medical Innovations Quarterly",
                 "has been canceled"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Cảm ơn đơn đặt hàng kịp thời của ông.",
+                "B": "Chúng tôi đã xử lý yêu cầu của ông.",
+                "C": "Đây là thông báo nhắc thanh toán.",
+                "D": "Vui lòng liên hệ với chúng tôi để cập nhật thông tin của ông."
+              }
             },
             {
               "num": 140,
@@ -2822,7 +3356,13 @@ const toeicPart6Data = {
               "clues": [
                 "May 1",
                 "you will no longer receive the print edition"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "bắt đầu (động từ chia ngôi thứ 3 số ít)",
+                "B": "đã bắt đầu (động từ quá khứ / phân từ quá khứ)",
+                "C": "người khởi xướng / món khai vị (danh từ)",
+                "D": "bắt đầu từ / kể từ (phân từ / giới từ chỉ thời gian)"
+              }
             },
             {
               "num": 141,
@@ -2839,7 +3379,13 @@ const toeicPart6Data = {
                 "once again becoming a",
                 "of our publications",
                 "scientific journals"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "nhà phân phối (danh từ)",
+                "B": "nhà sản xuất (danh từ)",
+                "C": "độc giả (danh từ)",
+                "D": "giáo viên (danh từ)"
+              }
             },
             {
               "num": 142,
@@ -2855,7 +3401,13 @@ const toeicPart6Data = {
               "clues": [
                 "enter the code DOUBLE",
                 "checkout"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "cho đến tận khi (giới từ)",
+                "B": "ngay khi / lúc (giới từ)",
+                "C": "không có (giới từ)",
+                "D": "tiếp theo / kế bên (tính từ / trạng từ)"
+              }
             }
           ]
         },
@@ -2882,7 +3434,13 @@ const toeicPart6Data = {
                 "that",
                 "from 0°F (-18°C) to 220°F (104°C",
                 "a thermometer"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "dao động (động từ chia hiện tại đơn số ít)",
+                "B": "kiểm lâm / người canh rừng (danh từ)",
+                "C": "đã dao động (động từ quá khứ đơn / V-ed)",
+                "D": "đang dao động (phân từ hiện tại V-ing)"
+              }
             },
             {
               "num": 144,
@@ -2899,7 +3457,13 @@ const toeicPart6Data = {
                 "Also important to consider is",
                 "Thermometers should always be located in the warmest spot in the refrigerator.",
                 "This location"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "kích thước (danh từ)",
+                "B": "sự an toàn (danh từ)",
+                "C": "độ tin cậy (danh từ)",
+                "D": "sự bố trí / vị trí đặt (danh từ)"
+              }
             },
             {
               "num": 145,
@@ -2916,7 +3480,13 @@ const toeicPart6Data = {
                 "the warmest spot in the refrigerator",
                 "This location",
                 "as soon as the door is opened"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Hãy tháo chúng ra một cách cẩn thận.",
+                "B": "Vị trí này thường nằm ở mặt trong của cánh cửa.",
+                "C": "Nó cần luôn được giữ mát mọi lúc.",
+                "D": "Chúng cũng có thể được mua với số lượng lớn."
+              }
             },
             {
               "num": 146,
@@ -2933,7 +3503,13 @@ const toeicPart6Data = {
                 "checking these thermometers throughout the day",
                 "allows the thermometer to be easily",
                 "as soon as the door is opened"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "được bán (quá khứ phân từ V3/ed)",
+                "B": "được nhìn thấy (quá khứ phân từ V3/ed)",
+                "C": "được sửa chữa (quá khứ phân từ V3/ed)",
+                "D": "bị tháo rời / loại bỏ (quá khứ phân từ V3/ed)"
+              }
             }
           ]
         }
@@ -2966,7 +3542,13 @@ const toeicPart6Data = {
               "clues": [
                 "we are moving ahead with another candidate",
                 "we would like to offer you a different position"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "đúng hơn là / thay vào đó (trạng từ)",
+                "B": "mặc dù (liên từ phụ thuộc)",
+                "C": "tương tự như vậy (trạng từ liên kết)",
+                "D": "do đó / hậu quả là (trạng từ liên kết)"
+              }
             },
             {
               "num": 132,
@@ -2983,7 +3565,13 @@ const toeicPart6Data = {
                 "credentials and enthusiasm",
                 "logistics coordinator",
                 "The attached document contains the detailed job description and pay rate"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Có một vài ứng viên nội bộ khác.",
+                "B": "Rất tiếc, vị trí này hiện không còn trống nữa.",
+                "C": "Trợ lý của tôi sẽ sắp xếp buổi phỏng vấn thứ hai cho cô.",
+                "D": "Kinh nghiệm và bộ kỹ năng của cô khiến cô trở thành một ứng viên rất phù hợp."
+              }
             },
             {
               "num": 133,
@@ -2998,7 +3586,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. opportunity</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng sau từ hạn định <code>This</code> và trước cụm động từ bị động <code>has not yet been posted publicly</code> (vẫn chưa được đăng công khai), đang quy chiếu về vị trí điều phối viên hậu cần vừa mới mở.<br>• <strong>Lý do chọn:</strong> Trong văn phong tuyển dụng TOEIC, danh từ <strong>opportunity</strong> (cơ hội việc làm / vị trí tuyển dụng) thường được dùng thay cho <code>position/job</code> và kết hợp rất tự nhiên với động từ <code>post publicly</code> (đăng tuyển công khai).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>B. authorization</strong> (n: sự ủy quyền / giấy phép — không đi với \"đăng tuyển công khai\")<br>&nbsp;&nbsp;– <strong>C. application</strong> (n: đơn ứng tuyển / ứng dụng — đơn xin việc là do ứng viên nộp, không phải thứ công ty đăng công khai)<br>&nbsp;&nbsp;– <strong>D. capacity</strong> (n: sức chứa / công suất / năng lực — sai nghĩa ngữ cảnh).<br><strong>Dịch câu:</strong> <em>Cơ hội việc làm này vẫn chưa được đăng tuyển công khai.</em>",
               "clues": [
                 "has not yet been posted publicly"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "cơ hội việc làm / vị trí tuyển dụng (danh từ)",
+                "B": "sự ủy quyền / giấy phép (danh từ)",
+                "C": "đơn ứng tuyển / ứng dụng (danh từ)",
+                "D": "sức chứa / công suất / năng lực (danh từ)"
+              }
             },
             {
               "num": 134,
@@ -3014,7 +3608,13 @@ const toeicPart6Data = {
               "clues": [
                 "If you are",
                 "please let me know by the end of this week"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "sự quan tâm / làm ai quan tâm (danh từ / động từ)",
+                "B": "các mối quan tâm / lợi ích (danh từ số nhiều / động từ số ít)",
+                "C": "quan tâm / hứng thú (tính từ đuôi -ed)",
+                "D": "thú vị / hấp dẫn (tính từ đuôi -ing)"
+              }
             }
           ]
         },
@@ -3041,7 +3641,13 @@ const toeicPart6Data = {
                 "The Oakville Horticulture Club",
                 "The sale will be held",
                 "There will be great deals"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "tổ chức (động từ nguyên mẫu / số nhiều)",
+                "B": "đã tổ chức (động từ quá khứ đơn)",
+                "C": "sẽ tổ chức (hiện tại tiếp diễn chỉ lịch trình tương lai gần)",
+                "D": "đã tổ chức (động từ hiện tại hoàn thành)"
+              }
             },
             {
               "num": 136,
@@ -3057,7 +3663,13 @@ const toeicPart6Data = {
               "clues": [
                 "There will be great deals on hanging baskets, grasses, and herbs",
                 "selection"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Hãy đến sớm để có được lựa chọn tốt nhất.",
+                "B": "Cây xanh giúp ngôi nhà của bạn trở nên tươi đẹp hơn.",
+                "C": "Hãy tham gia câu lạc bộ để được giảm giá các tour tham quan vườn địa phương.",
+                "D": "Trung tâm cộng đồng vừa mới được cải tạo."
+              }
             },
             {
               "num": 137,
@@ -3073,7 +3685,13 @@ const toeicPart6Data = {
               "clues": [
                 "hanging baskets, grasses, and herbs",
                 "a delicious selection of fruits and vegetables"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "sau đó / muộn hơn (trạng từ)",
+                "B": "cũng (trạng từ)",
+                "C": "gần như / suýt (trạng từ)",
+                "D": "chỉ đơn thuần là (trạng từ)"
+              }
             },
             {
               "num": 138,
@@ -3088,7 +3706,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. throughout</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng trước cụm danh từ chỉ khoảng thời gian <code>the day</code> (cả ngày) trong câu mời gọi tham gia các hoạt động của buổi bán hàng kéo dài từ 9 giờ sáng đến 4 giờ chiều.<br>• <strong>Lý do chọn:</strong> Cụm giới từ cố định <code>throughout the day</code> có nghĩa là \"trong suốt cả ngày\", diễn tả các buổi trò chuyện và trình diễn diễn ra xuyên suốt thời gian sự kiện.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. within</strong> (giới từ: trong vòng — dùng cho thời hạn giới hạn như <code>within 24 hours</code>, không dùng <code>within the day</code> cho hoạt động trải dài suốt ngày hội)<br>&nbsp;&nbsp;– <strong>B. forward</strong> (adv/adj: về phía trước — không phải giới từ đứng trước <code>the day</code>)<br>&nbsp;&nbsp;– <strong>C. following</strong> (giới từ: sau / tiếp theo sau — \"sau ngày hôm đó\" sai logic vì hoạt động diễn ra ngay trong ngày sự kiện).<br><strong>Dịch câu:</strong> <em>Hãy thưởng thức các buổi trò chuyện và trình diễn trực tiếp trong suốt cả ngày.</em>",
               "clues": [
                 "the day"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "trong vòng (giới từ)",
+                "B": "về phía trước (trạng từ / tính từ)",
+                "C": "sau / tiếp theo sau (giới từ)",
+                "D": "trong suốt (giới từ)"
+              }
             }
           ]
         },
@@ -3115,7 +3739,13 @@ const toeicPart6Data = {
                 "July 2",
                 "Beginning on July 15",
                 "reduced"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "đã bị (trợ động từ bị động quá khứ đơn)",
+                "B": "sẽ bị (trợ động từ bị động tương lai đơn)",
+                "C": "có thể bị (động từ khiếm khuyết bị động)",
+                "D": "đã bị (trợ động từ bị động hiện tại hoàn thành)"
+              }
             },
             {
               "num": 140,
@@ -3131,7 +3761,13 @@ const toeicPart6Data = {
               "clues": [
                 "from Elm Street to Bay Road",
                 "Enclosure"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Đại lộ Briggs chỉ cách đây hai dặm.",
+                "B": "Sự kiện sẽ diễn ra trên Phố Elm.",
+                "C": "Vui lòng xem bản đồ đính kèm về khu vực bị ảnh hưởng.",
+                "D": "Tuy nhiên, tất cả các dịch vụ của thành phố sẽ đóng cửa trong thời gian này."
+              }
             },
             {
               "num": 141,
@@ -3147,7 +3783,13 @@ const toeicPart6Data = {
               "clues": [
                 "is not located",
                 "advising your employees to take alternate routes to work"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "hộp thư (danh từ)",
+                "B": "trường học (danh từ)",
+                "C": "hệ thống biển hiệu (danh từ)",
+                "D": "doanh nghiệp / cơ sở kinh doanh (danh từ)"
+              }
             },
             {
               "num": 142,
@@ -3164,7 +3806,13 @@ const toeicPart6Data = {
                 "traffic",
                 "will move more slowly than usual",
                 "consider advising your employees to take alternate routes"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "may mắn thay (trạng từ)",
+                "B": "thay vào đó (trạng từ)",
+                "C": "tương tự như vậy (trạng từ)",
+                "D": "do đó / vì vậy (trạng từ liên kết)"
+              }
             }
           ]
         },
@@ -3191,7 +3839,13 @@ const toeicPart6Data = {
                 "the downtown facility",
                 "the new Natural History Museum",
                 "Both"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "các đường mòn (danh từ số nhiều)",
+                "B": "các tòa nhà (danh từ số nhiều)",
+                "C": "các khuôn viên (danh từ số nhiều)",
+                "D": "các buổi biểu diễn (danh từ số nhiều)"
+              }
             },
             {
               "num": 144,
@@ -3207,7 +3861,13 @@ const toeicPart6Data = {
               "clues": [
                 "a larger theater",
                 "the new planetarium will feature an upgraded digital projection system"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "bên cạnh / ngoài ... ra (cụm giới từ)",
+                "B": "đặc biệt là (cụm trạng từ)",
+                "C": "đồng tình / phù hợp với (cụm giới từ)",
+                "D": "ví dụ như (cụm trạng từ)"
+              }
             },
             {
               "num": 145,
@@ -3224,7 +3884,13 @@ const toeicPart6Data = {
                 "will feature an upgraded digital projection system",
                 "and explore",
                 "through new, interactive displays"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Hiện có ba bảo tàng khác trong khu vực Mayfield.",
+                "B": "Lượng khách đến cung thiên văn đã tăng lên trong những năm gần đây.",
+                "C": "Việc lập kế hoạch cho cung thiên văn mới đã bắt đầu từ năm năm trước.",
+                "D": "Cũng sẽ có không gian cho ba triển lãm ngắn hạn nữa."
+              }
             },
             {
               "num": 146,
@@ -3240,7 +3906,13 @@ const toeicPart6Data = {
               "clues": [
                 "Visitors will be able",
                 "the night sky more clearly and explore"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "ngắm nhìn / thấy (động từ nguyên mẫu có to)",
+                "B": "sẽ thấy (động từ thì tương lai đơn)",
+                "C": "người đã thấy (mệnh đề quan hệ quá khứ)",
+                "D": "bằng cách nhìn thấy (giới từ + V-ing)"
+              }
             }
           ]
         }
@@ -3273,7 +3945,13 @@ const toeicPart6Data = {
               "clues": [
                 "AUTOMATIC REPLY",
                 "I will be out of the office until 31 January"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "bình phục / hồi phục (động từ)",
+                "B": "quay trở lại (động từ)",
+                "C": "bắt đầu (động từ)",
+                "D": "hoàn thành (động từ)"
+              }
             },
             {
               "num": 132,
@@ -3289,7 +3967,13 @@ const toeicPart6Data = {
               "clues": [
                 "need",
                 "assistance"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "ngay lập tức / khẩn cấp (tính từ)",
+                "B": "ngay lập tức (trạng từ)",
+                "C": "tính cấp bách (danh từ số ít)",
+                "D": "những tính cấp bách (danh từ số nhiều)"
+              }
             },
             {
               "num": 133,
@@ -3305,7 +3989,13 @@ const toeicPart6Data = {
               "clues": [
                 "at slewis@blaireaccounting.ca",
                 "call her directly at 416-555-0193"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "cũng (trạng từ)",
+                "B": "một cách nhẹ nhàng (trạng từ)",
+                "C": "tương tự như vậy (trạng từ)",
+                "D": "một lần nữa (trạng từ)"
+              }
             },
             {
               "num": 134,
@@ -3321,7 +4011,13 @@ const toeicPart6Data = {
               "clues": [
                 "Susan Lewis",
                 "her"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Bà Blaire sẽ quay lại văn phòng sớm hơn dự kiến.",
+                "B": "Hãy ghé thăm chúng tôi nếu bạn có dịp đến Toronto.",
+                "C": "Việc thuê một kế toán tiền lương và thuế có năng lực là rất cần thiết.",
+                "D": "Cô Lewis làm việc tại văn phòng vào các ngày trong tuần từ 9 giờ sáng đến 5 giờ chiều."
+              }
             }
           ]
         },
@@ -3346,7 +4042,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. have opened</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Phải đọc xuyên suốt tới hai câu cuối của thông báo: <code>Our new space is substantially larger but offers the same wide selection of items</code> (chia hiện tại đơn) và <code>Make sure to stop by and check out our new location today!</code> (Hãy nhớ ghé thăm địa điểm mới <strong>ngay hôm nay</strong>!). Điều này khẳng định cửa hàng thứ hai <strong>đã khai trương và đang hoạt động rồi</strong>.<br>• <strong>Lý do chọn:</strong> Thì <strong>Hiện tại hoàn thành</strong> (<strong>have opened</strong>) được dùng để thông báo một tin tức vừa mới hoàn tất và có kết quả ngay ở hiện tại (khách có thể ghé thăm ngay hôm nay).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. will open</strong> (tương lai đơn: sẽ mở — mâu thuẫn vì cửa hàng đã mở và đón khách ngay hôm nay)<br>&nbsp;&nbsp;– <strong>B. can open</strong> (có thể mở — sai sắc thái vì đây là thông báo chính thức đã mở cửa)<br>&nbsp;&nbsp;– <strong>C. are opening</strong> (hiện tại tiếp diễn chỉ dự định sắp mở — không khớp bằng <code>have opened</code> khi câu sau dùng hiện tại đơn <code>offers</code> và mời khách ghé <code>today</code>).<br><strong>Dịch câu:</strong> <em>Chúng tôi rất vui mừng thông báo rằng chúng tôi đã khai trương cửa hàng Metro Coffee thứ hai!</em>",
               "clues": [
                 "Make sure to stop by and check out our new location today!"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "sẽ khai trương / mở cửa (tương lai đơn)",
+                "B": "có thể mở cửa (động từ khiếm khuyết)",
+                "C": "sắp mở cửa (hiện tại tiếp diễn)",
+                "D": "đã khai trương / mở cửa (hiện tại hoàn thành)"
+              }
             },
             {
               "num": 136,
@@ -3362,7 +4064,13 @@ const toeicPart6Data = {
               "clues": [
                 "we recently expanded our offerings to include baked goods as well as coffee.",
                 "has increased significantly. To keep up with demand"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "khoản nợ (danh từ)",
+                "B": "bảng lương / quỹ lương (danh từ)",
+                "C": "hoạt động kinh doanh / lượng khách (danh từ)",
+                "D": "khoản đầu tư (danh từ)"
+              }
             },
             {
               "num": 137,
@@ -3379,7 +4087,13 @@ const toeicPart6Data = {
                 "a second store",
                 "Our new space",
                 "check out our new location today"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Metro Coffee đã gắn bó với cộng đồng suốt chín năm qua.",
+                "B": "Chúng tôi rang hạt cà phê ngay tại chỗ.",
+                "C": "Nhiều người thích ăn bánh ngọt khi thưởng thức một tách cà phê.",
+                "D": "Cửa hàng tọa lạc cách đây hai dặm tại khu phố cổ."
+              }
             },
             {
               "num": 138,
@@ -3394,7 +4108,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. larger</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng sau động từ liên kết <code>is</code> và trạng từ chỉ mức độ <code>substantially</code> (đáng kể) trong câu đối chiếu không gian cửa hàng mới với cửa hàng cũ: <code>Our new space is substantially [138] but offers the same wide selection of items</code>.<br>• <strong>Lý do chọn:</strong> Trạng từ nhấn mạnh mức độ như <code>substantially / significantly / much / far</code> chuyên đứng trước <strong>tính từ so sánh hơn</strong> để làm rõ mức độ chênh lệch. Do đang so sánh ngầm không gian mới với cửa hàng đầu tiên, ta chọn <strong>larger</strong> (<code>substantially larger</code> = rộng lớn hơn đáng kể).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. large</strong> (adj nguyên thể — không đi cùng trạng từ bổ trợ so sánh <code>substantially</code> trong ngữ cảnh so sánh hai cửa hàng)<br>&nbsp;&nbsp;– <strong>C. largely</strong> (adv: phần lớn / chủ yếu — sai từ loại sau động từ liên kết <code>is</code>)<br>&nbsp;&nbsp;– <strong>D. largest</strong> (adj so sánh nhất — thiếu mạo từ <code>the</code> và chỉ có 2 cửa hàng nên không dùng so sánh nhất).<br><strong>Dịch câu:</strong> <em>Không gian mới của chúng tôi rộng lớn hơn đáng kể nhưng vẫn phục vụ đầy đủ các mặt hàng phong phú như cũ.</em>",
               "clues": [
                 "substantially"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "rộng lớn (tính từ nguyên thể)",
+                "B": "rộng lớn hơn (tính từ so sánh hơn)",
+                "C": "phần lớn / chủ yếu (trạng từ)",
+                "D": "rộng lớn nhất (tính từ so sánh nhất)"
+              }
             }
           ]
         },
@@ -3420,7 +4140,13 @@ const toeicPart6Data = {
               "clues": [
                 "will be hosting the Global Shipping Partners Conference next week",
                 "expects to see many more customers"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Nếu không thì (liên từ điều kiện phủ định)",
+                "B": "Suy cho cùng / Dù sao đi nữa (trạng từ liên kết)",
+                "C": "Do đó / Vì vậy (trạng từ liên kết)",
+                "D": "Trong lúc chờ đợi / Trong khi đó (cụm trạng từ)"
+              }
             },
             {
               "num": 140,
@@ -3436,7 +4162,13 @@ const toeicPart6Data = {
               "clues": [
                 "the hotel's restaurants and gift shops",
                 "these increased demands"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Việc cải tạo nhà hàng gần như đã hoàn tất.",
+                "B": "Các mẫu đơn đăng ký hội nghị đã được đăng trực tuyến.",
+                "C": "Các đơn ứng tuyển sẽ được xét duyệt vào cuối tuần này.",
+                "D": "Trung tâm dịch vụ doanh nhân cũng sẽ bận rộn hơn thường lệ."
+              }
             },
             {
               "num": 141,
@@ -3451,7 +4183,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. we</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Tiêu đề bản ghi nhớ ghi rõ <code>To: All Ferrese Hotel Employees • From: Sergio Prieto, Hotel Manager</code> (Quản lý khách sạn gửi toàn thể nhân viên). Câu liền sau tiếp tục dùng tính từ sở hữu ngôi thứ nhất số nhiều <code>our</code> (<code>help them learn our routines</code>).<br>• <strong>Lý do chọn:</strong> Chỗ trống làm chủ ngữ trong mệnh đề <code>to ensure that [141] can meet these increased demands</code>. Vì người quản lý đang nói thay mặt toàn thể tập thể khách sạn (bao gồm cả mình và các nhân viên), đại từ nhân xưng chính xác là <strong>we</strong> (chúng ta).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. it</strong> (nó — đại từ số ít không có danh từ thay thế phù hợp gần nhất và lệch với tính từ sở hữu <code>our</code> ở câu sau)<br>&nbsp;&nbsp;– <strong>C. both</strong> (cả hai — không quy chiếu về hai đối tượng cụ thể nào)<br>&nbsp;&nbsp;– <strong>D. something</strong> (một thứ gì đó — sai nghĩa hoàn toàn, không thể làm chủ thể đáp ứng nhu cầu khách hàng).<br><strong>Dịch câu:</strong> <em>Tôi sẽ thuê nhân viên thời vụ để đảm bảo rằng chúng ta có thể đáp ứng những nhu cầu gia tăng này.</em>",
               "clues": [
                 "To: All Ferrese Hotel Employees • From: Sergio Prieto, Hotel Manager"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "nó (đại từ ngôi thứ 3 số ít)",
+                "B": "chúng ta (đại từ nhân xưng chủ ngữ)",
+                "C": "cả hai (đại từ)",
+                "D": "một thứ gì đó (đại từ bất định)"
+              }
             },
             {
               "num": 142,
@@ -3467,7 +4205,13 @@ const toeicPart6Data = {
               "clues": [
                 "learn our",
                 "ensure that all operations run smoothly"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "hàng ngũ / dòng chữ (n số nhiều)",
+                "B": "các bước đi / bậc thang (n số nhiều)",
+                "C": "tên gọi (n số nhiều)",
+                "D": "các quy trình / nề nếp thường ngày (n số nhiều)"
+              }
             }
           ]
         },
@@ -3492,7 +4236,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. purchase</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng trong cụm <code>completed the [143] of an office building</code>. Đọc tiếp các câu sau có hai manh mối then chốt: tòa nhà này từng là trụ sở của Brickhall Insurance (tức là tòa nhà có sẵn) và lời CEO Gloria Rubirosa khẳng định <code>Our decision to acquire the building</code> (quyết định mua lại tòa nhà).<br>• <strong>Lý do chọn:</strong> Động từ <code>acquire</code> (mua lại / thâu tóm) ở câu sau đồng nghĩa trực tiếp với danh từ <strong>purchase</strong> (việc mua lại) → chọn <strong>purchase</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. construction</strong> (n: việc xây dựng — mâu thuẫn vì tòa nhà trước đó đã là trụ sở của Brickhall Insurance)<br>&nbsp;&nbsp;– <strong>B. cleaning</strong> (n: việc dọn dẹp vệ sinh — không khớp với thông cáo chuyển trụ sở và động từ <code>acquire</code>)<br>&nbsp;&nbsp;– <strong>C. inspection</strong> (n: việc kiểm tra / thanh tra — không tương ứng với <code>acquire the building</code>).<br><strong>Dịch câu:</strong> <em>Zura Technology Solutions (ZTS) hôm nay thông báo rằng công ty đã hoàn tất việc mua lại một tòa nhà văn phòng tọa lạc tại số 425 đường Van Kirk ở Dallas.</em>",
               "clues": [
                 "Our decision to acquire the building"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "việc xây dựng (n)",
+                "B": "việc dọn dẹp vệ sinh (n)",
+                "C": "việc kiểm tra / thanh tra (n)",
+                "D": "việc mua lại (n)"
+              }
             },
             {
               "num": 144,
@@ -3509,7 +4259,13 @@ const toeicPart6Data = {
                 "ZTS's",
                 "base of operations",
                 "relocation from Fort Worth"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "tự nguyện (adj)",
+                "B": "chính / chủ yếu (adj)",
+                "C": "ngắn hạn (adj)",
+                "D": "thỉnh thoảng / không thường xuyên (adj)"
+              }
             },
             {
               "num": 145,
@@ -3525,7 +4281,13 @@ const toeicPart6Data = {
               "clues": [
                 "The company's relocation from Fort Worth is expected to be complete",
                 "said Gloria Rubirosa, ZTS's CEO"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Đội ngũ lãnh đạo của ZTS xem bước chuyển dời này mang tính chiến lược.",
+                "B": "Ví dụ, công ty cung cấp nhiều dịch vụ cho các doanh nghiệp nhỏ.",
+                "C": "Chỉ có vài địa điểm trống ở khu phố Main Street.",
+                "D": "Hơn 15.000 người đang làm việc cho ZTS trên toàn thế giới."
+              }
             },
             {
               "num": 146,
@@ -3542,7 +4304,13 @@ const toeicPart6Data = {
                 "will serve",
                 "is expected to be complete by the end of the calendar year",
                 "will enable"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "đã tiếp tục (V-ed / quá khứ đơn)",
+                "B": "đang tiếp tục (V-ing / hiện tại phân từ)",
+                "C": "đã có thể tiếp tục (điều kiện loại 3)",
+                "D": "sẽ tiếp tục (tương lai đơn)"
+              }
             }
           ]
         }
@@ -3576,7 +4344,13 @@ const toeicPart6Data = {
                 "We hope",
                 "our best prices",
                 "our exclusive travelers' lounge"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "họ (đại từ tân ngữ ngôi thứ 3 số nhiều)",
+                "B": "của họ (đại từ sở hữu ngôi thứ 3 số nhiều)",
+                "C": "chúng tôi (đại từ tân ngữ ngôi thứ 1 số nhiều)",
+                "D": "của chúng tôi (đại từ sở hữu ngôi thứ 1 số nhiều)"
+              }
             },
             {
               "num": 132,
@@ -3592,7 +4366,13 @@ const toeicPart6Data = {
               "clues": [
                 "take advantage of our best prices on future flights",
                 "purchasing a Sky Air First Pass"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "tại / ở (giới từ)",
+                "B": "trên / ngay khi (giới từ)",
+                "C": "bằng cách (giới từ chỉ phương thức)",
+                "D": "tới / để (giới từ)"
+              }
             },
             {
               "num": 133,
@@ -3607,7 +4387,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. low</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng sau mạo từ bất định <code>a</code> và trước cụm danh từ <code>annual fee</code> (phí thường niên).<br>• <strong>Lý do chọn:</strong> Vị trí giữa mạo từ <code>a</code> và danh từ cần một tính từ dạng nguyên mẫu để bổ nghĩa → <code>a low annual fee</code> (một mức phí thường niên thấp).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. lowers</strong> (động từ chia ngôi thứ 3 số ít – \"hạ thấp\", sai từ loại)<br>&nbsp;&nbsp;– <strong>C. lowly</strong> (tính từ – \"thấp hèn, bình dân về địa vị/thứ bậc\", không dùng để mô tả chi phí/giá cả)<br>&nbsp;&nbsp;– <strong>D. lowest</strong> (tính từ so sánh nhất – \"thấp nhất\", phải đi kèm mạo từ xác định <code>the</code>, không đi với <code>a</code>).<br><strong>Dịch câu:</strong> <em>Chỉ với một mức phí thường niên thấp, quý khách sẽ nhận được các ưu đãi giảm giá đặc biệt, nâng hạng ghế và quyền sử dụng phòng chờ riêng biệt dành cho hành khách của chúng tôi.</em>",
               "clues": [
                 "annual fee"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "hạ thấp (V chia ngôi thứ 3 số ít)",
+                "B": "thấp (adj)",
+                "C": "thấp hèn / bình dân (adj)",
+                "D": "thấp nhất (adj so sánh nhất)"
+              }
             },
             {
               "num": 134,
@@ -3622,7 +4408,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu liền trước đang liệt kê các quyền lợi khi sở hữu thẻ Sky Air First Pass (<code>you will get special discounts, seat upgrades, and the use of our exclusive travelers' lounge</code>); câu liền sau hướng dẫn hành khách hỏi tiếp viên để biết thêm thông tin và lấy đơn đăng ký.<br>• <strong>Lý do chọn:</strong> Phương án <strong>B</strong> (<em>You will also get priority boarding.</em>) lặp lại cấu trúc song song <code>You will also get...</code> với từ nối bổ sung <code>also</code>, tiếp nối hoàn hảo danh sách quyền lợi của thẻ trước lời kêu gọi đăng ký.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A</strong> (<em>Chúng tôi hy vọng quý khách sẽ lại bay Sky Air First</em> – lặp ý câu chúc đầu bài và không bổ sung thông tin về thẻ Pass)<br>&nbsp;&nbsp;– <strong>C</strong> (<em>Vui lòng tìm chỗ ngồi ngay lập tức</em> – câu hướng dẫn an toàn, lạc đề so với đoạn quảng cáo thẻ)<br>&nbsp;&nbsp;– <strong>D</strong> (<em>Thời gian hoãn chuyến bay sẽ ở mức tối thiểu</em> – nội dung hoàn toàn không liên quan).<br><strong>Dịch câu:</strong> <em>Quý khách cũng sẽ được ưu tiên lên máy bay.</em>",
               "clues": [
                 "you will get special discounts, seat upgrades, and the use of our exclusive travelers' lounge"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Chúng tôi hy vọng quý khách sẽ lại bay cùng hạng Sky Air First.",
+                "B": "Quý khách cũng sẽ được ưu tiên lên máy bay.",
+                "C": "Vui lòng tìm chỗ ngồi của quý khách ngay lập tức.",
+                "D": "Thời gian hoãn chuyến bay sẽ ở mức tối thiểu."
+              }
             }
           ]
         },
@@ -3648,7 +4440,13 @@ const toeicPart6Data = {
               "clues": [
                 "is now",
                 "coordinating schedules, booking guests"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "phản hồi nhanh / nhạy bén (adj)",
+                "B": "một cách có trách nhiệm (adv)",
+                "C": "đang phản hồi (V-ing / phân từ hiện tại)",
+                "D": "chịu trách nhiệm (adj)"
+              }
             },
             {
               "num": 136,
@@ -3664,7 +4462,13 @@ const toeicPart6Data = {
               "clues": [
                 "announced Katherine Dees as the new producer",
                 "the station hired sound editor Virginia Thacker and production assistant Reggie Dietrich"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Mặc dù vậy (cụm từ nối tương phản)",
+                "B": "Thực tế là (cụm trạng từ)",
+                "C": "Ví dụ như (cụm từ nối minh họa)",
+                "D": "Ngoài ra / Thêm vào đó (cụm từ nối bổ sung)"
+              }
             },
             {
               "num": 137,
@@ -3680,7 +4484,13 @@ const toeicPart6Data = {
               "clues": [
                 "Katherine Dees as the new producer",
                 "hired sound editor Virginia Thacker and production assistant Reggie Dietrich"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Đài CJOK được thành lập cách đây 60 năm.",
+                "B": "Các đợt tuyển dụng gần đây này diễn ra sau khi nhà sản xuất Ed Evans nghỉ hưu.",
+                "C": "Bà Dees sinh ra và lớn lên ở Cedarburg.",
+                "D": "Đài CJOK có nhiều hơn một chương trình nổi tiếng trong lịch phát sóng."
+              }
             },
             {
               "num": 138,
@@ -3696,7 +4506,13 @@ const toeicPart6Data = {
               "clues": [
                 "The show",
                 "musical guests, writers, and storytellers"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "cho / tặng (V)",
+                "B": "đánh dấu / kỷ niệm (V)",
+                "C": "có sự góp mặt của / giới thiệu nổi bật (V)",
+                "D": "tổ chức / chứa đựng (V)"
+              }
             }
           ]
         },
@@ -3721,7 +4537,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C. of course</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu trước xác nhận đã nhận đơn hàng thêu tên lên túi xách; chỗ trống nằm giữa hai dấu phẩy làm thành phần chêm xen trong câu khẳng định thiện chí (<code>We are, [139], eager to complete your order</code>), ngay trước câu báo tin không vui (<code>Unfortunately...</code>).<br>• <strong>Lý do chọn:</strong> Cụm trạng ngữ <strong>of course</strong> (tất nhiên, dĩ nhiên) diễn tả sắc thái hiển nhiên, nhằm trấn an và thể hiện thiện chí của cửa hàng trước khi thông báo sự cố chậm trễ.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. still</strong> (vẫn/tuy vậy – mang sắc thái tương phản với ý trước, nhưng câu đầu không có ý tiêu cực nào để tương phản)<br>&nbsp;&nbsp;– <strong>B. besides</strong> (ngoài ra/hơn nữa – dùng để bổ sung lý do/luận điểm, không khớp mạch dẫn nhập)<br>&nbsp;&nbsp;– <strong>D. nevertheless</strong> (tuy nhiên – chỉ sự đối lập mạnh với câu trước, sai logic).<br><strong>Dịch câu:</strong> <em>Tất nhiên, chúng tôi rất mong muốn hoàn thành đơn hàng cho cô.</em>",
               "clues": [
                 "Unfortunately"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "vẫn / tuy vậy (adv)",
+                "B": "ngoài ra / hơn nữa (adv)",
+                "C": "tất nhiên / dĩ nhiên (cụm trạng từ)",
+                "D": "tuy nhiên (adv)"
+              }
             },
             {
               "num": 140,
@@ -3738,7 +4560,13 @@ const toeicPart6Data = {
                 "our seamstress",
                 "will be on leave for the next three days",
                 "her"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "sự vắng mặt (n)",
+                "B": "sự đến nơi (n)",
+                "C": "yêu cầu / đề nghị (n)",
+                "D": "cuộc điều tra (n)"
+              }
             },
             {
               "num": 141,
@@ -3754,7 +4582,13 @@ const toeicPart6Data = {
               "clues": [
                 "for the wait",
                 "we would like to offer you a 10 percent discount"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "được bù đắp (V-ed / phân từ quá khứ)",
+                "B": "để bù đắp (To-V chỉ mục đích)",
+                "C": "cho việc bù đắp (For + V-ing)",
+                "D": "đó là sự bù đắp (mệnh đề)"
+              }
             },
             {
               "num": 142,
@@ -3769,7 +4603,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Hai câu liền trước đưa ra đúng 2 phương án đền bù để khách hàng cân nhắc: giảm 10% đơn hiện tại <em>hoặc</em> miễn phí cá nhân hóa cho đơn tiếp theo (<code>Or, if you prefer, you can opt for...</code>).<br>• <strong>Lý do chọn:</strong> Câu chốt ngắn gọn <strong>A</strong> (<em>The choice is yours.</em> – Quyền lựa chọn thuộc về cô) khép lại hai phương án vừa đề xuất một cách tự nhiên, trước câu khẩu hiệu chăm sóc khách hàng ở cuối đoạn.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>B</strong> (<em>Chúng tôi trân trọng đánh giá của cô</em> – khách hàng thậm chí chưa nhận được túi nên chưa thể đánh giá)<br>&nbsp;&nbsp;– <strong>C</strong> (<em>Chiếc túi sẽ rất đẹp với chữ viết tắt tên cô</em> – không nối tiếp hai lựa chọn đền bù, đồng thời sai chi tiết vì đoạn 1 nói thêu tên <code>your name</code> chứ không phải chữ viết tắt <code>initials</code>)<br>&nbsp;&nbsp;– <strong>D</strong> (<em>Chúng tôi là nhà bán lẻ địa phương duy nhất cung cấp dịch vụ tùy chỉnh</em> – mang tính quảng cáo lệch mạch với nội dung xin lỗi và bồi thường).<br><strong>Dịch câu:</strong> <em>Quyền lựa chọn thuộc về cô.</em>",
               "clues": [
                 "Or, if you prefer, you can opt for"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Quyền lựa chọn thuộc về cô.",
+                "B": "Chúng tôi rất trân trọng đánh giá của cô.",
+                "C": "Chiếc túi sẽ rất đẹp với chữ viết tắt tên cô trên đó.",
+                "D": "Chúng tôi là nhà bán lẻ địa phương duy nhất cung cấp dịch vụ tùy chỉnh."
+              }
             }
           ]
         },
@@ -3794,7 +4634,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. plant</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng ở cuối cụm danh từ <code>a 500-megawatt wind-solar hybrid power [143]</code>, làm tân ngữ cho <code>begin construction on</code> (khởi công xây dựng).<br>• <strong>Lý do chọn:</strong> Cụm danh từ ghép cố định trong lĩnh vực năng lượng là <code>power plant</code> (nhà máy điện) → chọn danh từ <strong>plant</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>B. planter</strong> (danh từ – \"chậu trồng cây / người trồng trọt\", sai nghĩa)<br>&nbsp;&nbsp;– <strong>C. planting</strong> (danh động từ/danh từ – \"việc trồng cây\", sai nghĩa)<br>&nbsp;&nbsp;– <strong>D. planted</strong> (động từ quá khứ / phân từ quá khứ – không thể đóng vai trò danh từ chính của cụm danh từ).<br><strong>Dịch câu:</strong> <em>Công ty Sehelec Ltd. thông báo sẽ khởi công xây dựng một nhà máy điện lai gió – mặt trời công suất 500 megawatt ở ngoại ô Bangalore, Ấn Độ.</em>",
               "clues": [
                 "begin construction on"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "nhà máy / cơ sở sản xuất (n)",
+                "B": "chậu trồng cây / người trồng trọt (n)",
+                "C": "việc trồng cây (V-ing / n)",
+                "D": "đã trồng (V-ed / phân từ quá khứ)"
+              }
             },
             {
               "num": 144,
@@ -3810,7 +4656,13 @@ const toeicPart6Data = {
               "clues": [
                 "500-megawatt wind-solar hybrid power",
                 "Sehelec expects to begin operations within 24 months"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Điều kiện gió lớn có thể gây hư hại cho các tòa nhà cao tầng.",
+                "B": "Cơ sở này sẽ bao gồm sự kết hợp giữa các tấm pin mặt trời và tua-bin gió.",
+                "C": "Xe điện thải ra ít khí thải hơn các phương tiện khác.",
+                "D": "Tốc độ nâng cấp lưới điện của Ấn Độ đã chậm lại đôi chút trong năm nay."
+              }
             },
             {
               "num": 145,
@@ -3826,7 +4678,13 @@ const toeicPart6Data = {
               "clues": [
                 "provide",
                 "power"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "gia hạn / làm mới (V nguyên mẫu)",
+                "B": "những người gia hạn (n số nhiều)",
+                "C": "có thể tái tạo (adj)",
+                "D": "để gia hạn (To-V)"
+              }
             },
             {
               "num": 146,
@@ -3841,7 +4699,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. reach</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống nằm trong cấu trúc <code>help + O + V0</code> (<code>help the country [146] its carbon-reduction target</code>), với tân ngữ là <code>target</code> (mục tiêu).<br>• <strong>Lý do chọn:</strong> Collocation kinh điển trong TOEIC là <code>reach a target / goal</code> (đạt được mục tiêu) → chọn động từ <strong>reach</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. understand</strong> (hiểu – không kết hợp với mục tiêu cắt giảm phát thải theo ngữ cảnh này)<br>&nbsp;&nbsp;– <strong>B. explain</strong> (giải thích – sai nghĩa)<br>&nbsp;&nbsp;– <strong>C. block</strong> (ngăn chặn, cản trở – trái ngược hoàn toàn với tác động tích cực của năng lượng xanh).<br><strong>Dịch câu:</strong> <em>Và đổi lại, điều đó sẽ giúp đất nước đạt được mục tiêu cắt giảm khí thải carbon.</em>",
               "clues": [
                 "target"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "hiểu (V)",
+                "B": "giải thích (V)",
+                "C": "ngăn chặn / cản trở (V)",
+                "D": "đạt được (V)"
+              }
             }
           ]
         }
@@ -3875,7 +4739,13 @@ const toeicPart6Data = {
                 "The official opening of the Kray Villa Museum will take place on May 29 at 10 A.M.",
                 "various festivities will be held throughout the day.",
                 "Visit www.krayvillamuseum.org for details."
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Lễ kỷ niệm năm nay là một phần của chiến dịch toàn quốc kéo dài một tuần.",
+                "B": "Kết quả khảo sát sẽ được trình bày vào lúc 6 giờ chiều.",
+                "C": "Chương trình sẽ được phát tại cuộc họp tiếp theo.",
+                "D": "Vé vào cửa miễn phí, nhưng khuyến khích đóng góp tự nguyện."
+              }
             },
             {
               "num": 132,
@@ -3891,7 +4761,13 @@ const toeicPart6Data = {
               "clues": [
                 "the imposing structure",
                 "was home to"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "như vậy / như thế (từ hạn định / đại từ)",
+                "B": "cái mà / nơi mà (đại từ quan hệ)",
+                "C": "điều mà / cái mà (đại từ quan hệ không tiền ngữ)",
+                "D": "tất cả (từ hạn định / đại từ)"
+              }
             },
             {
               "num": 133,
@@ -3907,7 +4783,13 @@ const toeicPart6Data = {
               "clues": [
                 "the gardens were restored to appear as they did when the first generation of Krays moved into the villa.",
                 "furnishings of the kind most likely used by the family are on display."
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Ngược lại (trạng từ liên kết)",
+                "B": "Ngoài ra / Thêm vào đó (trạng từ liên kết)",
+                "C": "Trong lúc đó (cụm trạng từ)",
+                "D": "Vì mục đích này (cụm trạng từ)"
+              }
             },
             {
               "num": 134,
@@ -3924,7 +4806,13 @@ const toeicPart6Data = {
                 "May 29",
                 "will take place",
                 "will be held"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "sẽ biểu diễn (tương lai đơn)",
+                "B": "đã phải biểu diễn (quá khứ đơn)",
+                "C": "đang biểu diễn (quá khứ tiếp diễn)",
+                "D": "đã có thể biểu diễn (khiếm khuyết hoàn thành)"
+              }
             }
           ]
         },
@@ -3950,7 +4838,13 @@ const toeicPart6Data = {
               "clues": [
                 "company Web site",
                 "local network"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "tiếp thu / nội tâm hóa (V-ing / phân từ hiện tại)",
+                "B": "nội tâm hóa (V nguyên mẫu)",
+                "C": "về mặt nội bộ (adv)",
+                "D": "nội bộ (adj)"
+              }
             },
             {
               "num": 136,
@@ -3966,7 +4860,13 @@ const toeicPart6Data = {
               "clues": [
                 "information",
                 "network data becoming corrupted and files not saving properly"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "như là (giới từ / liên từ)",
+                "B": "trong (giới từ)",
+                "C": "về (giới từ)",
+                "D": "với (giới từ)"
+              }
             },
             {
               "num": 137,
@@ -3982,7 +4882,13 @@ const toeicPart6Data = {
               "clues": [
                 "addresses these",
                 "some problems"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "các vấn đề / sự cố (n số nhiều)",
+                "B": "khách hàng (n số nhiều)",
+                "C": "bài báo / món đồ (n số nhiều)",
+                "D": "bản đề xuất (n số nhiều)"
+              }
             },
             {
               "num": 138,
@@ -3998,7 +4904,13 @@ const toeicPart6Data = {
               "clues": [
                 "please avoid using the network this morning",
                 "We anticipate that the systems will be fully functional by this afternoon."
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Máy chủ mạng sẽ rất đắt đỏ.",
+                "B": "Máy tính của bạn có thể bị lỗi dữ liệu.",
+                "C": "Cảm ơn sự kiên nhẫn của các bạn.",
+                "D": "Hãy liên hệ với bộ phận hỗ trợ IT."
+              }
             }
           ]
         },
@@ -4024,7 +4936,13 @@ const toeicPart6Data = {
               "clues": [
                 "dependable electricity service",
                 "upgrading transformers"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "văn phòng (n)",
+                "B": "hệ thống (n)",
+                "C": "xe cộ / phương tiện (n số nhiều)",
+                "D": "hồ sơ / sổ sách (n số nhiều)"
+              }
             },
             {
               "num": 140,
@@ -4040,7 +4958,13 @@ const toeicPart6Data = {
               "clues": [
                 "A maintenance crew will be upgrading transformers in your neighbourhood",
                 "we will need to shut off the electricity to residences in your area"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Nếu không thì (liên từ điều kiện phủ định)",
+                "B": "Tuy nhiên / Dẫu vậy (trạng từ liên kết)",
+                "C": "Rất tiếc / Không may là (trạng từ)",
+                "D": "Mặt khác (cụm từ nối tương phản)"
+              }
             },
             {
               "num": 141,
@@ -4056,7 +4980,13 @@ const toeicPart6Data = {
               "clues": [
                 "shut off the electricity to residences in your area from approximately 10 A.M. to 1 P.M.",
                 "any disruptions caused by the planned outage will be minimized."
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Chúng tôi thành thật xin lỗi vì sự bất tiện tạm thời này.",
+                "B": "Chúng tôi phản hồi hầu hết các yêu cầu dịch vụ trong vòng 24 giờ.",
+                "C": "Các công ty khác chuyên về lắp đặt hệ thống chiếu sáng.",
+                "D": "Dưới đây là một vài mẹo giúp giảm hóa đơn tiền điện của quý khách."
+              }
             },
             {
               "num": 142,
@@ -4071,7 +5001,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">D. sending</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng ngay sau giới từ <code>by</code> và trước tân ngữ <code>this notice</code> (<code>by [142] this notice</code>).<br>• <strong>Lý do chọn:</strong> Sau giới từ <code>by</code> cần danh động từ <code>V-ing</code> để diễn tả phương thức/cách thức → <code>by sending this notice</code> (bằng việc gửi thông báo này) → chọn <strong>sending</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. sent</strong> (quá khứ đơn / phân từ quá khứ – không dùng trực tiếp sau giới từ <code>by</code> khi có tân ngữ phía sau)<br>&nbsp;&nbsp;– <strong>B. to send</strong> (động từ nguyên mẫu có <code>to</code> – sau giới từ không dùng <code>to-V</code>)<br>&nbsp;&nbsp;– <strong>C. will send</strong> (động từ chia thì tương lai đơn – sai ngữ pháp sau giới từ).<br><strong>Dịch câu:</strong> <em>Chúng tôi hy vọng rằng bằng việc gửi thông báo này, mọi gián đoạn do đợt cắt điện theo kế hoạch gây ra sẽ được giảm thiểu tối đa.</em>",
               "clues": [
                 "this notice"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "đã gửi / được gửi (V-ed / phân từ quá khứ)",
+                "B": "để gửi (To-V)",
+                "C": "sẽ gửi (tương lai đơn)",
+                "D": "việc gửi (V-ing / danh động từ)"
+              }
             }
           ]
         },
@@ -4097,7 +5033,13 @@ const toeicPart6Data = {
               "clues": [
                 "has recently rolled out",
                 "You are invited"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "đã được dự định / thiết kế (hiện tại hoàn thành bị động)",
+                "B": "sẽ được dự định / thiết kế (tương lai đơn bị động)",
+                "C": "đã được dự định / thiết kế (quá khứ đơn bị động)",
+                "D": "được thiết kế / nhằm mục đích (hiện tại đơn bị động)"
+              }
             },
             {
               "num": 144,
@@ -4112,7 +5054,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">A. Furthermore</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu liền trước liệt kê loạt tính năng của cổng thông tin (đặt lịch hẹn bác sĩ, xem hồ sơ bệnh án, yêu cầu đơn thuốc); câu chứa chỗ trống bổ sung thêm khả năng nhắn tin trực tiếp cho bác sĩ (<code>send messages to your doctor</code>).<br>• <strong>Lý do chọn:</strong> Cần trạng từ nối mang ý nghĩa bổ sung thêm tiện ích song song → chọn <strong>Furthermore</strong> (Hơn nữa / Thêm vào đó).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>B. Instead</strong> (thay vào đó – chỉ sự thay thế, sai logic)<br>&nbsp;&nbsp;– <strong>C. However</strong> (tuy nhiên – chỉ sự tương phản, không phù hợp vì hai câu cùng liệt kê ưu điểm)<br>&nbsp;&nbsp;– <strong>D. Otherwise</strong> (nếu không thì – diễn tả hệ quả trái ngược nếu không làm điều trước đó, sai nghĩa).<br><strong>Dịch câu:</strong> <em>Hơn nữa, cô còn có thể sử dụng Burmed Connect để nhắn tin cho bác sĩ của mình.</em>",
               "clues": [
                 "send messages to your doctor"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Hơn nữa / Thêm vào đó (trạng từ liên kết)",
+                "B": "Thay vào đó (trạng từ liên kết)",
+                "C": "Tuy nhiên (trạng từ liên kết)",
+                "D": "Nếu không thì (trạng từ liên kết)"
+              }
             },
             {
               "num": 145,
@@ -4127,7 +5075,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">C</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu liền trước nhấn mạnh quyền riêng tư và tính bảo mật của tính năng nhắn tin: <em>Only you and your doctor will be able to see any messages exchanged between the two of you.</em> (Chỉ có cô và bác sĩ mới xem được các tin nhắn trao đổi giữa hai người).<br>• <strong>Lý do chọn:</strong> Đáp án <strong>C</strong> (<em>Protecting your privacy is a responsibility we take seriously.</em>) trực tiếp củng cố và khái quát hóa cam kết bảo mật quyền riêng tư vừa nêu ở câu trước, tạo mạch kết đoạn chặt chẽ.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A</strong> (<em>Cổng thông tin cũ của chúng tôi sẽ không còn được cập nhật</em> – lệch khỏi mạch bảo mật tin nhắn)<br>&nbsp;&nbsp;– <strong>B</strong> (<em>Ứng dụng sức khỏe có thể được tải xuống từ trang web</em> – đoạn văn đang nói về cổng web <code>patient portal</code> và tính riêng tư, không nhắc đến app)<br>&nbsp;&nbsp;– <strong>D</strong> (<em>Cô sẽ bị khóa tài khoản sau ba lần đăng nhập sai</em> – nói về lỗi đăng nhập, không nối ý bảo mật tin nhắn với bác sĩ).<br><strong>Dịch câu:</strong> <em>Bảo vệ quyền riêng tư của cô là trách nhiệm mà chúng tôi luôn đặt lên hàng đầu.</em>",
               "clues": [
                 "Only you and your doctor will be able to see any messages exchanged between the two of you."
-              ]
+              ],
+              "optionMeanings": {
+                "A": "Cổng thông tin cũ của chúng tôi sẽ không còn được cập nhật nữa.",
+                "B": "Ứng dụng sức khỏe có thể được tải xuống từ trang web của chúng tôi.",
+                "C": "Bảo vệ quyền riêng tư của cô là trách nhiệm mà chúng tôi luôn đặt lên hàng đầu.",
+                "D": "Cô sẽ bị khóa tài khoản sau lần đăng nhập sai thứ ba."
+              }
             },
             {
               "num": 146,
@@ -4142,7 +5096,13 @@ const toeicPart6Data = {
               "explanation": "<strong>Đáp án đúng: <span class=\"hl-green\">B. registration</span></strong><br><strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu liền trước hướng dẫn các bước tạo tài khoản mới (<code>To create an account, start by going to...</code>); câu này cung cấp số điện thoại hỗ trợ nếu gặp khó khăn với <code>the [146] process</code>.<br>• <strong>Lý do chọn:</strong> Hành động tạo tài khoản (<code>create an account</code>) tương ứng trực tiếp với quy trình <strong>đăng ký</strong> → cụm danh từ ghép chuẩn là <code>the registration process</code> → chọn <strong>registration</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. selection</strong> (sự lựa chọn – không khớp ngữ cảnh tạo tài khoản)<br>&nbsp;&nbsp;– <strong>C. invention</strong> (sự phát minh – sai nghĩa hoàn toàn)<br>&nbsp;&nbsp;– <strong>D. deletion</strong> (sự xóa bỏ – trái ngược với việc đang hướng dẫn tạo tài khoản mới).<br><strong>Dịch câu:</strong> <em>Nếu cô gặp bất kỳ khó khăn nào trong quy trình đăng ký, vui lòng gọi số 20 5550 0169.</em>",
               "clues": [
                 "To create an account, start by going to"
-              ]
+              ],
+              "optionMeanings": {
+                "A": "sự lựa chọn (n)",
+                "B": "sự đăng ký (n)",
+                "C": "sự phát minh (n)",
+                "D": "sự xóa bỏ (n)"
+              }
             }
           ]
         }

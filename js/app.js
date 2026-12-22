@@ -877,7 +877,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
                     acceptNode(node) {
                         if (!node.nodeValue || !/[A-Za-z]{2}/.test(node.nodeValue)) return NodeFilter.FILTER_REJECT;
-                        if (node.parentElement && node.parentElement.closest('.p6-w, .p6-blank-num, .p6-blank-dashes, .p6-opt-letter')) return NodeFilter.FILTER_REJECT;
+                        if (node.parentElement && node.parentElement.closest('.p6-w, .p6-blank-num, .p6-blank-dashes, .p6-opt-letter, .p6-opt-vi')) return NodeFilter.FILTER_REJECT;
                         return NodeFilter.FILTER_ACCEPT;
                     }
                 });
@@ -1032,10 +1032,16 @@ document.addEventListener('DOMContentLoaded', () => {
                         if (letter === q.answer) cls = 'correct';
                         else if (letter === saved.choice) cls = 'incorrect';
                     }
+                    const viMeaning = (saved && q.optionMeanings && q.optionMeanings[letter])
+                        ? `<span class="p6-opt-vi"><i class="fa-solid fa-turn-up fa-rotate-90"></i> ${q.optionMeanings[letter]}</span>`
+                        : '';
                     return `
                         <button type="button" class="p6-opt-btn ${cls}" data-qnum="${q.num}" data-opt="${letter}" ${saved ? 'disabled' : ''}>
                             <span class="p6-opt-letter">${letter}</span>
-                            <span>${text}</span>
+                            <span class="p6-opt-body">
+                                <span class="p6-opt-en">${text}</span>
+                                ${viMeaning}
+                            </span>
                         </button>`;
                 }).join('');
 
