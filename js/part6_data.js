@@ -1219,6 +1219,48 @@ const toeicPart6Data = {
                 "D": "(đại từ sở hữu) cái của bạn"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "horticulture",
+              "pos": "n",
+              "m": "nghề làm vườn, ngành trồng trọt"
+            },
+            {
+              "w": "eco-friendly",
+              "pos": "adj",
+              "m": "thân thiện với môi trường"
+            },
+            {
+              "w": "shallow",
+              "pos": "adj",
+              "m": "nông, cạn"
+            },
+            {
+              "w": "filter pollutants",
+              "pos": "phr",
+              "m": "lọc chất gây ô nhiễm"
+            },
+            {
+              "w": "landscape",
+              "pos": "v",
+              "m": "thiết kế cảnh quan"
+            },
+            {
+              "w": "native",
+              "pos": "adj",
+              "m": "bản địa, tự nhiên ở địa phương"
+            },
+            {
+              "w": "beneficial",
+              "pos": "adj",
+              "m": "có lợi, hữu ích"
+            },
+            {
+              "w": "drainage",
+              "pos": "n",
+              "m": "sự thoát nước, hệ thống thoát nước"
+            }
           ]
         },
         {
@@ -1317,6 +1359,48 @@ const toeicPart6Data = {
                 "D": "(động từ chia hiện tại đơn) hỗ trợ / mang lại lợi ích cho"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "be honored to",
+              "pos": "phr",
+              "m": "vinh dự được (làm gì)"
+            },
+            {
+              "w": "attendee",
+              "pos": "n",
+              "m": "người tham dự"
+            },
+            {
+              "w": "contribute",
+              "pos": "v",
+              "m": "đóng góp"
+            },
+            {
+              "w": "premier",
+              "pos": "adj",
+              "m": "hàng đầu, danh tiếng nhất"
+            },
+            {
+              "w": "flexibility",
+              "pos": "n",
+              "m": "sự linh hoạt"
+            },
+            {
+              "w": "no easy task",
+              "pos": "phr",
+              "m": "không phải việc dễ dàng"
+            },
+            {
+              "w": "auction",
+              "pos": "n",
+              "m": "buổi đấu giá"
+            },
+            {
+              "w": "look forward to",
+              "pos": "phr",
+              "m": "mong đợi, trông chờ"
+            }
           ]
         },
         {
@@ -1412,6 +1496,48 @@ const toeicPart6Data = {
                 "C": "(V3/ed làm adj) đã được chỉ định, đã quy định",
                 "D": "(n) tính cụ thể"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "please be advised that",
+              "pos": "phr",
+              "m": "xin lưu ý rằng, xin thông báo rằng"
+            },
+            {
+              "w": "expire",
+              "pos": "v",
+              "m": "hết hạn"
+            },
+            {
+              "w": "intend to",
+              "pos": "phr",
+              "m": "dự định, có ý định"
+            },
+            {
+              "w": "renewal",
+              "pos": "n",
+              "m": "sự gia hạn"
+            },
+            {
+              "w": "branch location",
+              "pos": "phr",
+              "m": "địa điểm chi nhánh"
+            },
+            {
+              "w": "specified",
+              "pos": "adj",
+              "m": "được quy định, được chỉ định"
+            },
+            {
+              "w": "result in",
+              "pos": "phr",
+              "m": "dẫn đến, gây ra"
+            },
+            {
+              "w": "privilege",
+              "pos": "n",
+              "m": "đặc quyền, quyền lợi"
             }
           ]
         },
@@ -1511,6 +1637,48 @@ const toeicPart6Data = {
                 "C": "(động từ chia quá khứ hoàn thành) đã nhận được",
                 "D": "(động từ chia quá khứ đơn với have to) đã phải nhận"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "a full range of",
+              "pos": "phr",
+              "m": "đầy đủ các loại, đa dạng các"
+            },
+            {
+              "w": "real estate",
+              "pos": "n",
+              "m": "bất động sản"
+            },
+            {
+              "w": "take pride in",
+              "pos": "phr",
+              "m": "tự hào về"
+            },
+            {
+              "w": "spare no effort",
+              "pos": "phr",
+              "m": "nỗ lực hết mình, không tiếc công sức"
+            },
+            {
+              "w": "superior",
+              "pos": "adj",
+              "m": "vượt trội, chất lượng cao"
+            },
+            {
+              "w": "professional-grade",
+              "pos": "adj",
+              "m": "đạt chuẩn chuyên nghiệp"
+            },
+            {
+              "w": "come standard",
+              "pos": "phr",
+              "m": "được bao gồm mặc định theo tiêu chuẩn"
+            },
+            {
+              "w": "customize",
+              "pos": "v",
+              "m": "tùy chỉnh, điều chỉnh theo yêu cầu"
             }
           ]
         }
@@ -1616,6 +1784,38 @@ const toeicPart6Data = {
                 "D": "Anh ấy mới chuyển đến Dellwyn gần đây."
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "special order",
+              "pos": "phr",
+              "m": "đơn đặt hàng riêng"
+            },
+            {
+              "w": "matching",
+              "pos": "adj",
+              "m": "đồng bộ, hợp bộ"
+            },
+            {
+              "w": "arrange for",
+              "pos": "phr",
+              "m": "thu xếp, sắp xếp cho"
+            },
+            {
+              "w": "delivery",
+              "pos": "n",
+              "m": "việc giao hàng"
+            },
+            {
+              "w": "schedule",
+              "pos": "v",
+              "m": "lên lịch, ấn định thời gian"
+            },
+            {
+              "w": "convenient",
+              "pos": "adj",
+              "m": "thuận tiện"
+            }
           ]
         },
         {
@@ -1711,6 +1911,48 @@ const toeicPart6Data = {
                 "C": "(V-ing chủ động) đang bảo đảm / hậu thuẫn",
                 "D": "(V0) bảo đảm / hậu thuẫn"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "peace of mind",
+              "pos": "phr",
+              "m": "sự an tâm"
+            },
+            {
+              "w": "annual contract",
+              "pos": "phr",
+              "m": "hợp đồng hằng năm"
+            },
+            {
+              "w": "inspect",
+              "pos": "v",
+              "m": "kiểm tra, kiểm định"
+            },
+            {
+              "w": "cost-efficient",
+              "pos": "adj",
+              "m": "tiết kiệm chi phí"
+            },
+            {
+              "w": "highly qualified",
+              "pos": "phr",
+              "m": "có trình độ chuyên môn cao"
+            },
+            {
+              "w": "stay up-to-date",
+              "pos": "phr",
+              "m": "luôn cập nhật (kiến thức, kỹ năng mới)"
+            },
+            {
+              "w": "ongoing training",
+              "pos": "phr",
+              "m": "đào tạo liên tục"
+            },
+            {
+              "w": "free quote",
+              "pos": "phr",
+              "m": "báo giá miễn phí"
             }
           ]
         },
@@ -1811,6 +2053,48 @@ const toeicPart6Data = {
                 "D": "(n) chủ nghĩa biệt lệ"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "enact",
+              "pos": "v",
+              "m": "ban hành, áp dụng"
+            },
+            {
+              "w": "effective",
+              "pos": "adj",
+              "m": "có hiệu lực (từ ngày)"
+            },
+            {
+              "w": "energy-efficient",
+              "pos": "adj",
+              "m": "tiết kiệm năng lượng"
+            },
+            {
+              "w": "vary",
+              "pos": "v",
+              "m": "thay đổi, khác nhau tùy loại"
+            },
+            {
+              "w": "sales representative",
+              "pos": "phr",
+              "m": "đại diện bán hàng, nhân viên kinh doanh"
+            },
+            {
+              "w": "current",
+              "pos": "adj",
+              "m": "hiện tại, hiện hành"
+            },
+            {
+              "w": "exceptional",
+              "pos": "adj",
+              "m": "xuất sắc, vượt trội"
+            },
+            {
+              "w": "valued customer",
+              "pos": "phr",
+              "m": "khách hàng thân thiết, quý khách hàng"
+            }
           ]
         },
         {
@@ -1907,6 +2191,48 @@ const toeicPart6Data = {
                 "C": "(đại từ chủ ngữ) chúng ta",
                 "D": "(đại từ chỉ định số nhiều) những cái này"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "shipment",
+              "pos": "n",
+              "m": "lô hàng, đợt giao hàng"
+            },
+            {
+              "w": "workmanship",
+              "pos": "n",
+              "m": "tay nghề, kỹ thuật chế tác"
+            },
+            {
+              "w": "reasonable",
+              "pos": "adj",
+              "m": "hợp lý (giá cả)"
+            },
+            {
+              "w": "double",
+              "pos": "v",
+              "m": "tăng gấp đôi"
+            },
+            {
+              "w": "feature",
+              "pos": "v",
+              "m": "trưng bày nổi bật, giới thiệu"
+            },
+            {
+              "w": "exclusively",
+              "pos": "adv",
+              "m": "độc quyền, riêng biệt"
+            },
+            {
+              "w": "target audience",
+              "pos": "phr",
+              "m": "đối tượng khách hàng mục tiêu"
+            },
+            {
+              "w": "agreement",
+              "pos": "n",
+              "m": "thỏa thuận, hợp đồng"
             }
           ]
         }
@@ -2011,6 +2337,48 @@ const toeicPart6Data = {
                 "D": "Dự án đầu tiên sẽ là xây dựng một chương trình phát triển nhân tài."
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "human resources",
+              "pos": "phr",
+              "m": "nhân sự, phòng nhân sự"
+            },
+            {
+              "w": "retire",
+              "pos": "v",
+              "m": "nghỉ hưu"
+            },
+            {
+              "w": "senior",
+              "pos": "adj",
+              "m": "cấp cao, thâm niên"
+            },
+            {
+              "w": "replace",
+              "pos": "v",
+              "m": "thay thế"
+            },
+            {
+              "w": "mentor",
+              "pos": "v",
+              "m": "hướng dẫn, cố vấn"
+            },
+            {
+              "w": "hold",
+              "pos": "v",
+              "m": "tổ chức (sự kiện, buổi tiệc)"
+            },
+            {
+              "w": "attend",
+              "pos": "v",
+              "m": "tham dự"
+            },
+            {
+              "w": "wish someone well",
+              "pos": "phr",
+              "m": "chúc ai đó những điều tốt đẹp"
+            }
           ]
         },
         {
@@ -2106,6 +2474,48 @@ const toeicPart6Data = {
                 "C": "(liên từ) bởi vì",
                 "D": "(giới từ) dọc theo"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "award-winning",
+              "pos": "adj",
+              "m": "từng đoạt giải thưởng"
+            },
+            {
+              "w": "specialize in",
+              "pos": "phr",
+              "m": "chuyên về"
+            },
+            {
+              "w": "enhance",
+              "pos": "v",
+              "m": "nâng cao, cải thiện"
+            },
+            {
+              "w": "reside",
+              "pos": "v",
+              "m": "sinh sống, cư trú"
+            },
+            {
+              "w": "community",
+              "pos": "n",
+              "m": "cộng đồng, khu dân cư"
+            },
+            {
+              "w": "negotiate",
+              "pos": "v",
+              "m": "thương lượng, đàm phán"
+            },
+            {
+              "w": "on someone's behalf",
+              "pos": "phr",
+              "m": "thay mặt cho ai đó"
+            },
+            {
+              "w": "hard-earned",
+              "pos": "adj",
+              "m": "khó nhọc mới kiếm được"
             }
           ]
         },
@@ -2204,6 +2614,43 @@ const toeicPart6Data = {
                 "D": "(V-ing) theo dõi, làm theo"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "distribute",
+              "pos": "v",
+              "m": "phân bổ, phân phối"
+            },
+            {
+              "w": "segment",
+              "pos": "n",
+              "m": "phần, đoạn (trong chuỗi bài)"
+            },
+            {
+              "w": "informed",
+              "pos": "adj",
+              "m": "có đầy đủ thông tin, sáng suốt"
+            },
+            {
+              "w": "supplemental",
+              "pos": "adj",
+              "m": "bổ sung, phụ thêm"
+            },
+            {
+              "w": "guidance",
+              "pos": "n",
+              "m": "sự hướng dẫn, lời khuyên chuyên môn"
+            },
+            {
+              "w": "investment planner",
+              "pos": "n",
+              "m": "chuyên viên hoạch định đầu tư"
+            },
+            {
+              "w": "consult with",
+              "pos": "phr",
+              "m": "tham vấn, trao đổi với"
+            }
           ]
         },
         {
@@ -2301,6 +2748,43 @@ const toeicPart6Data = {
                 "C": "(adj) sinh lời, có lãi",
                 "D": "(adj) thoải mái"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "in response to",
+              "pos": "phr",
+              "m": "để phản hồi, đáp lại"
+            },
+            {
+              "w": "vending machine",
+              "pos": "n",
+              "m": "máy bán hàng tự động"
+            },
+            {
+              "w": "be stocked with",
+              "pos": "phr",
+              "m": "được chất đầy, có sẵn hàng"
+            },
+            {
+              "w": "beverage",
+              "pos": "n",
+              "m": "đồ uống, thức uống"
+            },
+            {
+              "w": "commitment",
+              "pos": "n",
+              "m": "sự cam kết, tận tâm"
+            },
+            {
+              "w": "wellness",
+              "pos": "n",
+              "m": "sức khỏe toàn diện, thể trạng tốt"
+            },
+            {
+              "w": "cost-effective",
+              "pos": "adj",
+              "m": "hiệu quả về chi phí, tiết kiệm"
             }
           ]
         }
@@ -2408,6 +2892,48 @@ const toeicPart6Data = {
                 "D": "Chúng tôi không còn áp dụng mức giá ưu đãi nếu bạn gia hạn gói đăng ký."
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "evolve into",
+              "pos": "phr",
+              "m": "phát triển thành, chuyển mình thành"
+            },
+            {
+              "w": "subscriber",
+              "pos": "n",
+              "m": "người đăng ký theo dõi"
+            },
+            {
+              "w": "apparel",
+              "pos": "n",
+              "m": "trang phục, quần áo"
+            },
+            {
+              "w": "periodic",
+              "pos": "adj",
+              "m": "định kỳ, theo chu kỳ"
+            },
+            {
+              "w": "terms of service",
+              "pos": "phr",
+              "m": "điều khoản dịch vụ"
+            },
+            {
+              "w": "contingent upon",
+              "pos": "phr",
+              "m": "tùy thuộc vào, có điều kiện là"
+            },
+            {
+              "w": "consent to",
+              "pos": "phr",
+              "m": "đồng ý, chấp thuận"
+            },
+            {
+              "w": "representative",
+              "pos": "n",
+              "m": "nhân viên đại diện (chăm sóc khách hàng)"
+            }
           ]
         },
         {
@@ -2508,6 +3034,43 @@ const toeicPart6Data = {
                 "D": "(giới từ) của"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "scratched",
+              "pos": "adj",
+              "m": "bị trầy xước"
+            },
+            {
+              "w": "recharge",
+              "pos": "v",
+              "m": "sạc lại (pin)"
+            },
+            {
+              "w": "certified technician",
+              "pos": "n",
+              "m": "kỹ thuật viên có chứng chỉ"
+            },
+            {
+              "w": "expense",
+              "pos": "n",
+              "m": "chi phí, khoản tốn kém"
+            },
+            {
+              "w": "make an appointment",
+              "pos": "phr",
+              "m": "đặt lịch hẹn"
+            },
+            {
+              "w": "same-day service",
+              "pos": "n",
+              "m": "dịch vụ hoàn thành trong ngày"
+            },
+            {
+              "w": "in stock",
+              "pos": "phr",
+              "m": "có sẵn trong kho"
+            }
           ]
         },
         {
@@ -2604,6 +3167,43 @@ const toeicPart6Data = {
                 "C": "(v) mua sắm",
                 "D": "(v) đăng ký"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "branch location",
+              "pos": "n",
+              "m": "địa điểm chi nhánh"
+            },
+            {
+              "w": "occupy",
+              "pos": "v",
+              "m": "chiếm giữ, thuê sử dụng (mặt bằng)"
+            },
+            {
+              "w": "house",
+              "pos": "v",
+              "m": "là nơi đặt, chứa (cơ sở, cửa hàng)"
+            },
+            {
+              "w": "have one's eyes on",
+              "pos": "phr",
+              "m": "để mắt tới, nhắm tới"
+            },
+            {
+              "w": "jump on the opportunity",
+              "pos": "phr",
+              "m": "nắm bắt ngay cơ hội"
+            },
+            {
+              "w": "pride oneself on",
+              "pos": "phr",
+              "m": "tự hào về"
+            },
+            {
+              "w": "applicant",
+              "pos": "n",
+              "m": "ứng viên, người nộp đơn"
             }
           ]
         },
@@ -2704,6 +3304,48 @@ const toeicPart6Data = {
                 "C": "Tropick Textiles sẽ kỷ niệm 100 năm thành lập vào năm nay.",
                 "D": "Chi phí sản xuất của Tropick Textiles gần đây đang tăng lên."
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "environmentally friendly",
+              "pos": "adj",
+              "m": "thân thiện với môi trường"
+            },
+            {
+              "w": "alternative",
+              "pos": "n",
+              "m": "sự thay thế, lựa chọn thay thế"
+            },
+            {
+              "w": "discard",
+              "pos": "v",
+              "m": "vứt bỏ, loại bỏ"
+            },
+            {
+              "w": "dispose of",
+              "pos": "phr",
+              "m": "xử lý, thải bỏ"
+            },
+            {
+              "w": "landfill",
+              "pos": "n",
+              "m": "bãi chôn lấp rác"
+            },
+            {
+              "w": "convert into",
+              "pos": "phr",
+              "m": "chuyển hóa thành, biến đổi thành"
+            },
+            {
+              "w": "durable",
+              "pos": "adj",
+              "m": "bền bỉ, lâu hỏng"
+            },
+            {
+              "w": "substitute",
+              "pos": "n",
+              "m": "vật thay thế, sản phẩm thay thế"
             }
           ]
         }
@@ -2811,6 +3453,43 @@ const toeicPart6Data = {
                 "D": "(hiện tại tiếp diễn) sẽ tham dự"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "open position",
+              "pos": "n",
+              "m": "vị trí đang tuyển dụng"
+            },
+            {
+              "w": "hiring event",
+              "pos": "n",
+              "m": "sự kiện tuyển dụng"
+            },
+            {
+              "w": "additionally",
+              "pos": "adv",
+              "m": "ngoài ra, thêm vào đó"
+            },
+            {
+              "w": "under construction",
+              "pos": "phr",
+              "m": "đang được thi công, xây dựng"
+            },
+            {
+              "w": "grand opening",
+              "pos": "n",
+              "m": "lễ khai trương"
+            },
+            {
+              "w": "be scheduled for",
+              "pos": "phr",
+              "m": "được lên lịch vào (thời điểm)"
+            },
+            {
+              "w": "résumé",
+              "pos": "n",
+              "m": "sơ yếu lý lịch, CV"
+            }
           ]
         },
         {
@@ -2908,6 +3587,43 @@ const toeicPart6Data = {
                 "C": "(v) làm giảm",
                 "D": "(adj) có thể bị giảm bớt"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "effectiveness",
+              "pos": "n",
+              "m": "tính hiệu quả"
+            },
+            {
+              "w": "prime",
+              "pos": "v",
+              "m": "kích hoạt, xả mồi (lõi lọc trước khi dùng)"
+            },
+            {
+              "w": "tap water",
+              "pos": "n",
+              "m": "nước máy"
+            },
+            {
+              "w": "screw",
+              "pos": "v",
+              "m": "vặn, xoáy chặt"
+            },
+            {
+              "w": "clockwise",
+              "pos": "adv",
+              "m": "theo chiều kim đồng hồ"
+            },
+            {
+              "w": "diminished",
+              "pos": "adj",
+              "m": "bị suy giảm, yếu đi"
+            },
+            {
+              "w": "clogged",
+              "pos": "adj",
+              "m": "bị tắc nghẽn"
             }
           ]
         },
@@ -3007,6 +3723,43 @@ const toeicPart6Data = {
                 "D": "(n) tính có trách nhiệm"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "merchandise",
+              "pos": "n",
+              "m": "hàng hóa, sản phẩm"
+            },
+            {
+              "w": "guarantee",
+              "pos": "v",
+              "m": "đảm bảo, cam kết"
+            },
+            {
+              "w": "catalog",
+              "pos": "n",
+              "m": "danh mục sản phẩm"
+            },
+            {
+              "w": "authorization code",
+              "pos": "n",
+              "m": "mã xác nhận, mã cho phép (trả hàng)"
+            },
+            {
+              "w": "invoice number",
+              "pos": "n",
+              "m": "số hóa đơn"
+            },
+            {
+              "w": "package insert",
+              "pos": "n",
+              "m": "tờ thông tin kèm trong gói hàng"
+            },
+            {
+              "w": "postage",
+              "pos": "n",
+              "m": "cước phí bưu điện"
+            }
           ]
         },
         {
@@ -3104,6 +3857,48 @@ const toeicPart6Data = {
                 "C": "Vui lòng cố gắng hết sức để đăng ký tham gia.",
                 "D": "Chương trình năm ngoái đã bị hủy bỏ."
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "safety measure",
+              "pos": "n",
+              "m": "biện pháp an toàn"
+            },
+            {
+              "w": "scam",
+              "pos": "n",
+              "m": "chiêu trò lừa đảo"
+            },
+            {
+              "w": "cyberattack",
+              "pos": "n",
+              "m": "cuộc tấn công mạng"
+            },
+            {
+              "w": "arise",
+              "pos": "v",
+              "m": "nảy sinh, phát sinh"
+            },
+            {
+              "w": "accommodate",
+              "pos": "v",
+              "m": "đáp ứng, sắp xếp phù hợp cho"
+            },
+            {
+              "w": "conduct",
+              "pos": "v",
+              "m": "tổ chức, tiến hành (hội thảo)"
+            },
+            {
+              "w": "intranet",
+              "pos": "n",
+              "m": "mạng nội bộ"
+            },
+            {
+              "w": "supervisor",
+              "pos": "n",
+              "m": "người giám sát, quản lý trực tiếp"
             }
           ]
         }
@@ -3210,6 +4005,43 @@ const toeicPart6Data = {
                 "D": "tại thời điểm đó (cụm trạng ngữ)"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "qualified",
+              "pos": "adj",
+              "m": "có đủ trình độ, có chuyên môn"
+            },
+            {
+              "w": "tailor",
+              "pos": "v",
+              "m": "điều chỉnh cho phù hợp (với nhu cầu)"
+            },
+            {
+              "w": "fine-tune",
+              "pos": "v",
+              "m": "tinh chỉnh, trau dồi thêm"
+            },
+            {
+              "w": "customized",
+              "pos": "adj",
+              "m": "được thiết kế riêng theo yêu cầu"
+            },
+            {
+              "w": "overcome",
+              "pos": "v",
+              "m": "vượt qua (thử thách, khó khăn)"
+            },
+            {
+              "w": "discouraged",
+              "pos": "adj",
+              "m": "nản lòng, chán nản"
+            },
+            {
+              "w": "boost",
+              "pos": "v",
+              "m": "tăng cường, thúc đẩy (sự tự tin)"
+            }
           ]
         },
         {
@@ -3308,6 +4140,43 @@ const toeicPart6Data = {
                 "C": "Có thể tìm thấy các căn hộ đầy đủ nội thất trên mạng.",
                 "D": "Toàn bộ vật liệu đóng gói sẽ được thu dọn sạch sẽ."
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "approximately",
+              "pos": "adv",
+              "m": "xấp xỉ, khoảng chừng"
+            },
+            {
+              "w": "warehouse",
+              "pos": "n",
+              "m": "nhà kho, kho hàng"
+            },
+            {
+              "w": "residence",
+              "pos": "n",
+              "m": "nơi cư trú, nhà ở"
+            },
+            {
+              "w": "availability",
+              "pos": "n",
+              "m": "thời gian rảnh, sự có mặt (để nhận hàng)"
+            },
+            {
+              "w": "carrier",
+              "pos": "n",
+              "m": "đơn vị vận chuyển"
+            },
+            {
+              "w": "packing materials",
+              "pos": "phr",
+              "m": "vật liệu đóng gói"
+            },
+            {
+              "w": "assembly",
+              "pos": "n",
+              "m": "việc lắp ráp"
             }
           ]
         },
@@ -3408,6 +4277,43 @@ const toeicPart6Data = {
                 "C": "không có (giới từ)",
                 "D": "tiếp theo / kế bên (tính từ / trạng từ)"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "process",
+              "pos": "v",
+              "m": "xử lý (yêu cầu, đơn hàng)"
+            },
+            {
+              "w": "subscription",
+              "pos": "n",
+              "m": "gói đăng ký đặt mua định kỳ"
+            },
+            {
+              "w": "print edition",
+              "pos": "phr",
+              "m": "ấn bản in"
+            },
+            {
+              "w": "publication",
+              "pos": "n",
+              "m": "ấn phẩm"
+            },
+            {
+              "w": "journal",
+              "pos": "n",
+              "m": "tạp chí chuyên ngành"
+            },
+            {
+              "w": "annual rate",
+              "pos": "phr",
+              "m": "mức giá hằng năm"
+            },
+            {
+              "w": "upon checkout",
+              "pos": "phr",
+              "m": "khi thanh toán"
             }
           ]
         },
@@ -3510,6 +4416,43 @@ const toeicPart6Data = {
                 "C": "được sửa chữa (quá khứ phân từ V3/ed)",
                 "D": "bị tháo rời / loại bỏ (quá khứ phân từ V3/ed)"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "commercial",
+              "pos": "adj",
+              "m": "thuộc thương mại, quy mô kinh doanh"
+            },
+            {
+              "w": "thermometer",
+              "pos": "n",
+              "m": "nhiệt kế"
+            },
+            {
+              "w": "bacteria",
+              "pos": "n",
+              "m": "vi khuẩn"
+            },
+            {
+              "w": "refrigerated",
+              "pos": "adj",
+              "m": "được bảo quản lạnh"
+            },
+            {
+              "w": "in compliance",
+              "pos": "phr",
+              "m": "tuân thủ đúng quy định"
+            },
+            {
+              "w": "placement",
+              "pos": "n",
+              "m": "vị trí đặt, sự bố trí"
+            },
+            {
+              "w": "appropriate",
+              "pos": "adj",
+              "m": "phù hợp, thích hợp"
             }
           ]
         }
@@ -3616,6 +4559,43 @@ const toeicPart6Data = {
                 "D": "thú vị / hấp dẫn (tính từ đuôi -ing)"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "credentials",
+              "pos": "n",
+              "m": "bằng cấp, chứng chỉ và năng lực"
+            },
+            {
+              "w": "enthusiasm",
+              "pos": "n",
+              "m": "sự nhiệt huyết, nhiệt tình"
+            },
+            {
+              "w": "move ahead with",
+              "pos": "phr",
+              "m": "tiếp tục tiến hành với (ứng viên khác)"
+            },
+            {
+              "w": "candidate",
+              "pos": "n",
+              "m": "ứng viên"
+            },
+            {
+              "w": "logistics coordinator",
+              "pos": "phr",
+              "m": "điều phối viên hậu cần"
+            },
+            {
+              "w": "skill set",
+              "pos": "phr",
+              "m": "bộ kỹ năng"
+            },
+            {
+              "w": "pay rate",
+              "pos": "phr",
+              "m": "mức lương"
+            }
           ]
         },
         {
@@ -3713,6 +4693,38 @@ const toeicPart6Data = {
                 "C": "sau / tiếp theo sau (giới từ)",
                 "D": "trong suốt (giới từ)"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "horticulture",
+              "pos": "n",
+              "m": "nghề làm vườn, ngành trồng trọt"
+            },
+            {
+              "w": "host",
+              "pos": "v",
+              "m": "tổ chức, đăng cai (sự kiện)"
+            },
+            {
+              "w": "herb",
+              "pos": "n",
+              "m": "cây gia vị, thảo mộc"
+            },
+            {
+              "w": "selection",
+              "pos": "n",
+              "m": "bộ sưu tập mặt hàng, sự lựa chọn"
+            },
+            {
+              "w": "available for purchase",
+              "pos": "phr",
+              "m": "có sẵn để mua"
+            },
+            {
+              "w": "demonstration",
+              "pos": "n",
+              "m": "buổi hướng dẫn thực hành, trình diễn"
             }
           ]
         },
@@ -3814,6 +4826,43 @@ const toeicPart6Data = {
                 "D": "do đó / vì vậy (trạng từ liên kết)"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "maintenance",
+              "pos": "n",
+              "m": "công tác bảo trì, sửa chữa"
+            },
+            {
+              "w": "lane",
+              "pos": "n",
+              "m": "làn đường"
+            },
+            {
+              "w": "enclosed",
+              "pos": "adj",
+              "m": "được đính kèm (trong thư)"
+            },
+            {
+              "w": "affected",
+              "pos": "adj",
+              "m": "bị ảnh hưởng"
+            },
+            {
+              "w": "alternate route",
+              "pos": "phr",
+              "m": "tuyến đường thay thế"
+            },
+            {
+              "w": "cooperation",
+              "pos": "n",
+              "m": "sự hợp tác"
+            },
+            {
+              "w": "enclosure",
+              "pos": "n",
+              "m": "tài liệu đính kèm"
+            }
           ]
         },
         {
@@ -3913,6 +4962,43 @@ const toeicPart6Data = {
                 "C": "người đã thấy (mệnh đề quan hệ quá khứ)",
                 "D": "bằng cách nhìn thấy (giới từ + V-ing)"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "planetarium",
+              "pos": "n",
+              "m": "cung thiên văn"
+            },
+            {
+              "w": "underway",
+              "pos": "adj",
+              "m": "đang được tiến hành, đang thi công"
+            },
+            {
+              "w": "facility",
+              "pos": "n",
+              "m": "cơ sở vật chất, công trình"
+            },
+            {
+              "w": "complex",
+              "pos": "n",
+              "m": "khu phức hợp"
+            },
+            {
+              "w": "projection",
+              "pos": "n",
+              "m": "hình ảnh chiếu, phép chiếu"
+            },
+            {
+              "w": "exhibit",
+              "pos": "n",
+              "m": "cuộc triển lãm, vật trưng bày"
+            },
+            {
+              "w": "interactive",
+              "pos": "adj",
+              "m": "có tính tương tác"
             }
           ]
         }
@@ -4019,6 +5105,38 @@ const toeicPart6Data = {
                 "D": "Cô Lewis làm việc tại văn phòng vào các ngày trong tuần từ 9 giờ sáng đến 5 giờ chiều."
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "accounting",
+              "pos": "n",
+              "m": "kế toán, công ty kế toán"
+            },
+            {
+              "w": "out of the office",
+              "pos": "phr",
+              "m": "vắng mặt tại văn phòng, đi công tác/nghỉ phép"
+            },
+            {
+              "w": "respond",
+              "pos": "v",
+              "m": "phản hồi, trả lời"
+            },
+            {
+              "w": "immediate assistance",
+              "pos": "phr",
+              "m": "sự hỗ trợ khẩn cấp/ngay lập tức"
+            },
+            {
+              "w": "administrative assistant",
+              "pos": "phr",
+              "m": "trợ lý hành chính"
+            },
+            {
+              "w": "weekday",
+              "pos": "n",
+              "m": "ngày trong tuần (thứ Hai đến thứ Sáu)"
+            }
           ]
         },
         {
@@ -4116,6 +5234,43 @@ const toeicPart6Data = {
                 "D": "rộng lớn nhất (tính từ so sánh nhất)"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "announce",
+              "pos": "v",
+              "m": "thông báo"
+            },
+            {
+              "w": "expand",
+              "pos": "v",
+              "m": "mở rộng"
+            },
+            {
+              "w": "offerings",
+              "pos": "n",
+              "m": "các sản phẩm/dịch vụ cung cấp"
+            },
+            {
+              "w": "significantly",
+              "pos": "adv",
+              "m": "đáng kể"
+            },
+            {
+              "w": "keep up with demand",
+              "pos": "phr",
+              "m": "đáp ứng kịp nhu cầu"
+            },
+            {
+              "w": "historic district",
+              "pos": "phr",
+              "m": "khu phố cổ, khu di tích lịch sử"
+            },
+            {
+              "w": "substantially",
+              "pos": "adv",
+              "m": "đáng kể, nhiều (về quy mô)"
+            }
           ]
         },
         {
@@ -4212,6 +5367,43 @@ const toeicPart6Data = {
                 "C": "tên gọi (n số nhiều)",
                 "D": "các quy trình / nề nếp thường ngày (n số nhiều)"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "host",
+              "pos": "v",
+              "m": "đăng cai, tổ chức (sự kiện/hội nghị)"
+            },
+            {
+              "w": "temporary staff",
+              "pos": "phr",
+              "m": "nhân viên thời vụ, nhân viên tạm thời"
+            },
+            {
+              "w": "meet demands",
+              "pos": "phr",
+              "m": "đáp ứng nhu cầu"
+            },
+            {
+              "w": "routine",
+              "pos": "n",
+              "m": "quy trình làm việc thường ngày"
+            },
+            {
+              "w": "operation",
+              "pos": "n",
+              "m": "hoạt động vận hành"
+            },
+            {
+              "w": "run smoothly",
+              "pos": "phr",
+              "m": "diễn ra suôn sẻ, vận hành trơn tru"
+            },
+            {
+              "w": "take place",
+              "pos": "phr",
+              "m": "diễn ra"
             }
           ]
         },
@@ -4311,6 +5503,43 @@ const toeicPart6Data = {
                 "C": "đã có thể tiếp tục (điều kiện loại 3)",
                 "D": "sẽ tiếp tục (tương lai đơn)"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "headquarters",
+              "pos": "n",
+              "m": "trụ sở chính"
+            },
+            {
+              "w": "base of operations",
+              "pos": "phr",
+              "m": "cơ sở hoạt động chính, trung tâm điều hành"
+            },
+            {
+              "w": "relocation",
+              "pos": "n",
+              "m": "việc di dời địa điểm, chuyển trụ sở"
+            },
+            {
+              "w": "strategic",
+              "pos": "adj",
+              "m": "mang tính chiến lược"
+            },
+            {
+              "w": "acquire",
+              "pos": "v",
+              "m": "mua lại, thâu tóm (tòa nhà/tài sản)"
+            },
+            {
+              "w": "ongoing commitment",
+              "pos": "phr",
+              "m": "cam kết lâu dài, liên tục"
+            },
+            {
+              "w": "stakeholder",
+              "pos": "n",
+              "m": "bên liên quan"
             }
           ]
         }
@@ -4416,6 +5645,43 @@ const toeicPart6Data = {
                 "D": "Thời gian hoãn chuyến bay sẽ ở mức tối thiểu."
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "take advantage of",
+              "pos": "phr",
+              "m": "tận dụng"
+            },
+            {
+              "w": "annual fee",
+              "pos": "phr",
+              "m": "phí thường niên"
+            },
+            {
+              "w": "seat upgrade",
+              "pos": "phr",
+              "m": "việc nâng hạng ghế"
+            },
+            {
+              "w": "exclusive",
+              "pos": "adj",
+              "m": "độc quyền, dành riêng"
+            },
+            {
+              "w": "priority boarding",
+              "pos": "phr",
+              "m": "lên máy bay ưu tiên"
+            },
+            {
+              "w": "flight attendant",
+              "pos": "n",
+              "m": "tiếp viên hàng không"
+            },
+            {
+              "w": "application",
+              "pos": "n",
+              "m": "đơn đăng ký"
+            }
           ]
         },
         {
@@ -4514,6 +5780,43 @@ const toeicPart6Data = {
                 "D": "tổ chức / chứa đựng (V)"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "coordinate",
+              "pos": "v",
+              "m": "điều phối, sắp xếp"
+            },
+            {
+              "w": "media relations",
+              "pos": "phr",
+              "m": "quan hệ truyền thông, báo chí"
+            },
+            {
+              "w": "production assistant",
+              "pos": "n",
+              "m": "trợ lý sản xuất"
+            },
+            {
+              "w": "retirement",
+              "pos": "n",
+              "m": "sự nghỉ hưu"
+            },
+            {
+              "w": "air",
+              "pos": "v",
+              "m": "phát sóng"
+            },
+            {
+              "w": "feature",
+              "pos": "v",
+              "m": "có sự góp mặt của, giới thiệu"
+            },
+            {
+              "w": "programming",
+              "pos": "n",
+              "m": "chương trình phát sóng"
+            }
           ]
         },
         {
@@ -4611,6 +5914,48 @@ const toeicPart6Data = {
                 "D": "Chúng tôi là nhà bán lẻ địa phương duy nhất cung cấp dịch vụ tùy chỉnh."
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "eager",
+              "pos": "adj",
+              "m": "mong muốn, sẵn lòng"
+            },
+            {
+              "w": "fulfill",
+              "pos": "v",
+              "m": "thực hiện, hoàn thành (yêu cầu/đơn hàng)"
+            },
+            {
+              "w": "personalisation",
+              "pos": "n",
+              "m": "việc cá nhân hóa (theo yêu cầu riêng)"
+            },
+            {
+              "w": "on leave",
+              "pos": "phr",
+              "m": "đang nghỉ phép"
+            },
+            {
+              "w": "absence",
+              "pos": "n",
+              "m": "sự vắng mặt"
+            },
+            {
+              "w": "compensate",
+              "pos": "v",
+              "m": "đền bù, bù đắp"
+            },
+            {
+              "w": "opt for",
+              "pos": "phr",
+              "m": "lựa chọn"
+            },
+            {
+              "w": "strive for",
+              "pos": "phr",
+              "m": "nỗ lực hướng tới"
+            }
           ]
         },
         {
@@ -4706,6 +6051,43 @@ const toeicPart6Data = {
                 "C": "ngăn chặn / cản trở (V)",
                 "D": "đạt được (V)"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "hybrid",
+              "pos": "adj",
+              "m": "kết hợp, lai"
+            },
+            {
+              "w": "consist of",
+              "pos": "phr",
+              "m": "bao gồm"
+            },
+            {
+              "w": "renewable power",
+              "pos": "phr",
+              "m": "năng lượng tái tạo"
+            },
+            {
+              "w": "long-term",
+              "pos": "adj",
+              "m": "dài hạn, lâu dài"
+            },
+            {
+              "w": "objective",
+              "pos": "n",
+              "m": "mục tiêu"
+            },
+            {
+              "w": "capacity",
+              "pos": "n",
+              "m": "công suất"
+            },
+            {
+              "w": "carbon-reduction target",
+              "pos": "phr",
+              "m": "mục tiêu giảm phát thải carbon"
             }
           ]
         }
@@ -4814,6 +6196,43 @@ const toeicPart6Data = {
                 "D": "đã có thể biểu diễn (khiếm khuyết hoàn thành)"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "festivities",
+              "pos": "n",
+              "m": "các hoạt động lễ hội, kỷ niệm"
+            },
+            {
+              "w": "admission",
+              "pos": "n",
+              "m": "phí vào cửa, sự cho phép vào cửa"
+            },
+            {
+              "w": "imposing",
+              "pos": "adj",
+              "m": "uy nghi, bề thế"
+            },
+            {
+              "w": "abandoned",
+              "pos": "adj",
+              "m": "bị bỏ hoang"
+            },
+            {
+              "w": "subsequently",
+              "pos": "adv",
+              "m": "sau đó, tiếp theo"
+            },
+            {
+              "w": "restore",
+              "pos": "v",
+              "m": "khôi phục, trùng tu"
+            },
+            {
+              "w": "on display",
+              "pos": "phr",
+              "m": "được trưng bày"
+            }
           ]
         },
         {
@@ -4912,6 +6331,43 @@ const toeicPart6Data = {
                 "D": "Hãy liên hệ với bộ phận hỗ trợ IT."
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "internal",
+              "pos": "adj",
+              "m": "nội bộ"
+            },
+            {
+              "w": "payroll database",
+              "pos": "phr",
+              "m": "cơ sở dữ liệu bảng lương"
+            },
+            {
+              "w": "corrupted",
+              "pos": "adj",
+              "m": "bị hỏng, bị lỗi (dữ liệu)"
+            },
+            {
+              "w": "properly",
+              "pos": "adv",
+              "m": "đúng cách, ổn định"
+            },
+            {
+              "w": "address",
+              "pos": "v",
+              "m": "giải quyết, xử lý (vấn đề)"
+            },
+            {
+              "w": "anticipate",
+              "pos": "v",
+              "m": "dự kiến, kỳ vọng"
+            },
+            {
+              "w": "fully functional",
+              "pos": "phr",
+              "m": "hoạt động hoàn toàn bình thường"
+            }
           ]
         },
         {
@@ -5009,6 +6465,48 @@ const toeicPart6Data = {
                 "D": "việc gửi (V-ing / danh động từ)"
               }
             }
+          ],
+          "vocab": [
+            {
+              "w": "dependable",
+              "pos": "adj",
+              "m": "đáng tin cậy, ổn định"
+            },
+            {
+              "w": "maintenance crew",
+              "pos": "phr",
+              "m": "đội ngũ bảo trì"
+            },
+            {
+              "w": "upgrade",
+              "pos": "v",
+              "m": "nâng cấp"
+            },
+            {
+              "w": "shut off",
+              "pos": "phr",
+              "m": "ngắt, cắt (điện)"
+            },
+            {
+              "w": "approximately",
+              "pos": "adv",
+              "m": "xấp xỉ, khoảng"
+            },
+            {
+              "w": "temporary inconvenience",
+              "pos": "phr",
+              "m": "sự bất tiện tạm thời"
+            },
+            {
+              "w": "disruption",
+              "pos": "n",
+              "m": "sự gián đoạn"
+            },
+            {
+              "w": "minimize",
+              "pos": "v",
+              "m": "giảm thiểu"
+            }
           ]
         },
         {
@@ -5103,6 +6601,43 @@ const toeicPart6Data = {
                 "C": "sự phát minh (n)",
                 "D": "sự xóa bỏ (n)"
               }
+            }
+          ],
+          "vocab": [
+            {
+              "w": "roll out",
+              "pos": "phr",
+              "m": "triển khai, ra mắt (dịch vụ/hệ thống)"
+            },
+            {
+              "w": "at your convenience",
+              "pos": "phr",
+              "m": "vào lúc thuận tiện cho bạn"
+            },
+            {
+              "w": "enroll",
+              "pos": "v",
+              "m": "đăng ký, tham gia"
+            },
+            {
+              "w": "medical records",
+              "pos": "phr",
+              "m": "hồ sơ bệnh án"
+            },
+            {
+              "w": "prescription",
+              "pos": "n",
+              "m": "đơn thuốc"
+            },
+            {
+              "w": "privacy",
+              "pos": "n",
+              "m": "quyền riêng tư"
+            },
+            {
+              "w": "registration process",
+              "pos": "phr",
+              "m": "quy trình đăng ký"
             }
           ]
         }

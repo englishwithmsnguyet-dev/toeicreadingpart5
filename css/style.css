@@ -2744,6 +2744,99 @@ body.light-theme .p6-w:hover {
     font-weight: 500;
 }
 
+/* Part 06 Useful Vocabulary List (revealed only after all 4 answers in passage are chosen) */
+.p6-vocab-box {
+    margin-top: 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(87, 144, 171, 0.35);
+    background: rgba(87, 144, 171, 0.08);
+    overflow: hidden;
+}
+
+body.light-theme .p6-vocab-box {
+    background: #f6fafd;
+    border-color: #c8dbe8;
+}
+
+.p6-vocab-box summary {
+    padding: 11px 16px;
+    font-weight: 800;
+    font-size: 0.94rem;
+    color: var(--color-cyan);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    user-select: none;
+}
+
+body.light-theme .p6-vocab-box summary {
+    color: #064469;
+    background: #eaf3f9;
+    border-bottom: 1px solid #d5e4ef;
+}
+
+.p6-vocab-box summary::-webkit-details-marker {
+    display: none;
+}
+
+.p6-passage-vocab-list {
+    display: flex;
+    flex-direction: column;
+    padding: 4px 14px 10px 14px;
+}
+
+.p6-pv-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 9px 4px;
+    border-bottom: 1px dashed rgba(156, 205, 219, 0.25);
+    text-align: left;
+}
+
+body.light-theme .p6-pv-row {
+    border-bottom-color: #dbe6f0;
+}
+
+.p6-pv-row:last-child {
+    border-bottom: none;
+}
+
+.p6-pv-word {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+    font-weight: 700;
+    color: var(--text-primary);
+    flex-shrink: 0;
+}
+
+.p6-pv-pos {
+    display: inline-block;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: rgba(87, 144, 171, 0.18);
+    color: #9CCDDB;
+    font-size: 0.74rem;
+    font-weight: 700;
+}
+
+body.light-theme .p6-pv-pos {
+    background: #dcebf5;
+    color: #064469;
+}
+
+.p6-pv-meaning {
+    color: var(--text-secondary);
+    font-size: 0.93rem;
+    line-height: 1.5;
+    text-align: right;
+}
+
 .p6-blank {
     display: inline-flex;
     align-items: baseline;

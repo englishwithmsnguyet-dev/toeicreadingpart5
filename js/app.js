@@ -1016,6 +1016,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 ? p.questions.find(q => q.num === state.activeClueQ)
                 : null;
             const hasAnyRevealed = p.questions.some(q => state.answers[q.num]);
+            const allDoneInPassage = p.questions.every(q => state.answers[q.num]);
 
             const tabsHtml = testData.passages.map((ps, idx) => {
                 const doneInP = ps.questions.filter(q => state.answers[q.num]).length;
@@ -1067,6 +1068,22 @@ document.addEventListener('DOMContentLoaded', () => {
                 ? `<div class="p6-clue-banner"><span><i class="fa-solid fa-highlighter"></i> Đang gạch chân &amp; tô sáng manh mối cho <strong>Câu ${activeClueObj.num}</strong></span><button type="button" class="p6-clue-clear-btn" id="p6ClearClueBtn">Ẩn đánh dấu</button></div>`
                 : '';
 
+            const vocabBoxHtml = (allDoneInPassage && p.vocab && p.vocab.length)
+                ? `<details class="p6-vocab-box" open>
+                        <summary><i class="fa-solid fa-bookmark"></i> Từ vựng hữu ích trong đoạn văn (${p.vocab.length} mục)</summary>
+                        <div class="p6-passage-vocab-list">
+                            ${p.vocab.map(v => `
+                                <div class="p6-pv-row">
+                                    <span class="p6-pv-word">
+                                        <span class="p6-speak" data-speak="${v.w}" role="button" tabindex="0" title="Nghe phát âm chuẩn">${v.w}<i class="fa-solid fa-volume-high p6-speak-ico"></i></span>
+                                        <span class="p6-pv-pos">${v.pos}</span>
+                                    </span>
+                                    <span class="p6-pv-meaning">${v.m}</span>
+                                </div>`).join('')}
+                        </div>
+                    </details>`
+                : '';
+
             partInfoContent.innerHTML = `
                 <div class="chapter-header">
                     <div class="chapter-title-group">
@@ -1095,6 +1112,7 @@ document.addEventListener('DOMContentLoaded', () => {
                             <summary><i class="fa-solid fa-language"></i> Xem dịch nghĩa toàn đoạn văn</summary>
                             <div class="p6-translation-text">${p.translation}</div>
                         </details>
+                        ${vocabBoxHtml}
                     </div>
 
                     <div class="p6-questions-col">${questionsHtml}</div>
