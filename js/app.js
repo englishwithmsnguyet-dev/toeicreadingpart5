@@ -1118,7 +1118,7 @@ document.addEventListener('DOMContentLoaded', () => {
                             <span class="p6-q-num">Câu ${q.num}</span>
                             <div class="p6-q-header-right">
                                 ${clueBtnHtml}
-                                <span class="p6-q-type">${q.type}</span>
+                                ${saved ? `<span class="p6-q-type">${q.type}</span>` : ''}
                             </div>
                         </div>
                         <div class="p6-options-grid">${optsHtml}</div>
