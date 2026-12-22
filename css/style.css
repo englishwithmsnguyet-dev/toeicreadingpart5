@@ -2742,6 +2742,26 @@ body.light-theme .p6-table-wrap {
     border-bottom: 1.5px solid var(--border-color);
 }
 
+.p6-table th + th,
+.p6-table td + td {
+    border-left: 1px solid rgba(156, 205, 219, 0.22);
+}
+
+body.light-theme .p6-table th + th,
+body.light-theme .p6-table td + td {
+    border-left-color: #dce5ee;
+}
+
+.p6-table-paired th:nth-child(3),
+.p6-table-paired td:nth-child(3) {
+    border-left: 2.5px solid rgba(156, 205, 219, 0.55);
+}
+
+body.light-theme .p6-table-paired th:nth-child(3),
+body.light-theme .p6-table-paired td:nth-child(3) {
+    border-left: 2.5px solid #9CCDDB;
+}
+
 body.light-theme .p6-table th {
     background: #eef4f8;
     color: #072D44;
