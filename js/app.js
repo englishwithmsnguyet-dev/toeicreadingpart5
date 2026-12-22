@@ -825,12 +825,63 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
 
+        function highlightPassageClues(containers, clues) {
+            if (!clues || !clues.length) return 0;
+            const clueToRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]").replace(/\s+/g, '\\s+');
+            const sorted = [...clues].sort((a, b) => b.length - a.length);
+            const pattern = new RegExp(`(?<![A-Za-z0-9])(${sorted.map(clueToRe).join('|')})(?![A-Za-z0-9])`, 'gi');
+            let count = 0;
+
+            containers.forEach(root => {
+                if (!root) return;
+                const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+                    acceptNode(node) {
+                        if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+                        if (node.parentElement && node.parentElement.closest('.p6-blank, .p6-clue-hl')) return NodeFilter.FILTER_REJECT;
+                        return NodeFilter.FILTER_ACCEPT;
+                    }
+                });
+                const textNodes = [];
+                let cur;
+                while ((cur = walker.nextNode())) textNodes.push(cur);
+
+                textNodes.forEach(node => {
+                    const txt = node.nodeValue;
+                    pattern.lastIndex = 0;
+                    if (!pattern.test(txt)) return;
+                    pattern.lastIndex = 0;
+                    const frag = document.createDocumentFragment();
+                    let lastIdx = 0;
+                    let m;
+                    while ((m = pattern.exec(txt)) !== null) {
+                        if (m.index > lastIdx) {
+                            frag.appendChild(document.createTextNode(txt.slice(lastIdx, m.index)));
+                        }
+                        const mark = document.createElement('mark');
+                        mark.className = 'p6-clue-hl';
+                        mark.textContent = m[0];
+                        frag.appendChild(mark);
+                        count++;
+                        lastIdx = m.index + m[0].length;
+                    }
+                    if (lastIdx < txt.length) {
+                        frag.appendChild(document.createTextNode(txt.slice(lastIdx)));
+                    }
+                    node.parentNode.replaceChild(frag, node);
+                });
+            });
+            return count;
+        }
+
         function renderPart6Passage(preserveScroll = false) {
             const prevQScroll = preserveScroll ? (partInfoContent.querySelector('.p6-questions-col')?.scrollTop || 0) : 0;
             const prevDocScroll = preserveScroll ? (partInfoContent.querySelector('.p6-doc-card')?.scrollTop || 0) : 0;
             const p = testData.passages[state.passageIdx];
             const answeredCount = Object.keys(state.answers).length;
             const correctCount = Object.values(state.answers).filter(v => v.isCorrect).length;
+            const activeClueObj = (state.activeClueQ && state.answers[state.activeClueQ])
+                ? p.questions.find(q => q.num === state.activeClueQ)
+                : null;
 
             const tabsHtml = testData.passages.map((ps, idx) => {
                 const doneInP = ps.questions.filter(q => state.answers[q.num]).length;
@@ -840,6 +891,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const questionsHtml = p.questions.map(q => {
                 const saved = state.answers[q.num];
+                const isClueActive = activeClueObj && activeClueObj.num === q.num;
                 const optsHtml = Object.entries(q.options).map(([letter, text]) => {
                     let cls = '';
                     if (saved) {
@@ -853,16 +905,27 @@ document.addEventListener('DOMContentLoaded', () => {
                         </button>`;
                 }).join('');
 
+                const clueBtnHtml = (saved && q.clues && q.clues.length)
+                    ? `<button type="button" class="p6-clue-btn ${isClueActive ? 'active' : ''}" data-clue-q="${q.num}" title="Gạch chân manh mối câu này trong bài đọc"><i class="fa-solid fa-highlighter"></i> ${isClueActive ? 'Đang soi manh mối' : 'Soi manh mối'}</button>`
+                    : '';
+
                 return `
-                    <div class="p6-q-card" id="p6-q-card-${q.num}">
+                    <div class="p6-q-card ${isClueActive ? 'clue-focused' : ''}" id="p6-q-card-${q.num}">
                         <div class="p6-q-header">
                             <span class="p6-q-num">Câu ${q.num}</span>
-                            <span class="p6-q-type">${q.type}</span>
+                            <div class="p6-q-header-right">
+                                ${clueBtnHtml}
+                                <span class="p6-q-type">${q.type}</span>
+                            </div>
                         </div>
                         <div class="p6-options-grid">${optsHtml}</div>
                         <div class="p6-q-explain ${saved ? 'visible' : ''}">${q.explanation}</div>
                     </div>`;
             }).join('');
+
+            const clueBannerHtml = activeClueObj
+                ? `<div class="p6-clue-banner"><span><i class="fa-solid fa-highlighter"></i> Đang gạch chân &amp; tô sáng manh mối cho <strong>Câu ${activeClueObj.num}</strong></span><button type="button" class="p6-clue-clear-btn" id="p6ClearClueBtn">Ẩn đánh dấu</button></div>`
+                : '';
 
             partInfoContent.innerHTML = `
                 <div class="chapter-header">
@@ -884,7 +947,8 @@ document.addEventListener('DOMContentLoaded', () => {
                             <span class="slide-badge-cyan" style="margin-bottom: 0;"><i class="fa-solid fa-file-lines"></i> ${p.docType}</span>
                             <span style="font-size: 0.88rem; font-weight: 700; color: var(--text-muted);">${p.range}</span>
                         </div>
-                        <div class="p6-doc-header">${p.header}</div>
+                        ${clueBannerHtml}
+                        <div class="p6-doc-header" id="p6DocHeader">${p.header}</div>
                         <div class="p6-doc-body" id="p6DocBody">${p.bodyHtml}</div>
                         <details class="p6-translation-box">
                             <summary><i class="fa-solid fa-language"></i> Xem dịch nghĩa toàn đoạn văn</summary>
@@ -923,6 +987,10 @@ document.addEventListener('DOMContentLoaded', () => {
                     blankEl.innerHTML = `<span class="p6-blank-num">${q.num}</span><span class="p6-blank-dashes">_ _ _ _</span>`;
                 }
                 blankEl.addEventListener('click', () => {
+                    if (state.answers[q.num]) {
+                        state.activeClueQ = q.num;
+                        renderPart6Passage(true);
+                    }
                     const targetCard = document.getElementById(`p6-q-card-${q.num}`);
                     const qCol = partInfoContent.querySelector('.p6-questions-col');
                     if (targetCard && qCol) {
@@ -932,6 +1000,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 });
             });
 
+            // Highlight & underline clues for the active answered question
+            if (activeClueObj && activeClueObj.clues && activeClueObj.clues.length) {
+                const docHeaderEl = document.getElementById('p6DocHeader');
+                const docBodyEl = document.getElementById('p6DocBody');
+                highlightPassageClues([docHeaderEl, docBodyEl], activeClueObj.clues);
+            }
+
             if (preserveScroll) {
                 const newQCol = partInfoContent.querySelector('.p6-questions-col');
                 const newDocCard = partInfoContent.querySelector('.p6-doc-card');
@@ -939,10 +1014,42 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (newDocCard) newDocCard.scrollTop = prevDocScroll;
             }
 
+            // Smoothly scroll first clue into view inside passage card if out of sight
+            if (activeClueObj) {
+                const firstClue = partInfoContent.querySelector('.p6-doc-card .p6-clue-hl');
+                const docCard = partInfoContent.querySelector('.p6-doc-card');
+                if (firstClue && docCard) {
+                    const cRect = docCard.getBoundingClientRect();
+                    const mRect = firstClue.getBoundingClientRect();
+                    if (mRect.top < cRect.top + 40 || mRect.bottom > cRect.bottom - 20) {
+                        const targetTop = mRect.top - cRect.top + docCard.scrollTop - 72;
+                        docCard.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
+                    }
+                }
+            }
+
+            // Clue toggle buttons on answered questions
+            partInfoContent.querySelectorAll('.p6-clue-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const qNum = parseInt(btn.getAttribute('data-clue-q'));
+                    state.activeClueQ = (state.activeClueQ === qNum) ? null : qNum;
+                    renderPart6Passage(true);
+                });
+            });
+
+            const clearClueBtn = document.getElementById('p6ClearClueBtn');
+            if (clearClueBtn) {
+                clearClueBtn.addEventListener('click', () => {
+                    state.activeClueQ = null;
+                    renderPart6Passage(true);
+                });
+            }
+
             // Tab switching
             partInfoContent.querySelectorAll('.p6-passage-tab').forEach(btn => {
                 btn.addEventListener('click', () => {
                     state.passageIdx = parseInt(btn.getAttribute('data-pidx'));
+                    state.activeClueQ = null;
                     if (Object.keys(state.answers).length > 0) persistPart6State();
                     renderPart6Passage();
                 });
@@ -951,6 +1058,7 @@ document.addEventListener('DOMContentLoaded', () => {
             document.getElementById('p6PrevPassage').addEventListener('click', () => {
                 if (state.passageIdx > 0) {
                     state.passageIdx--;
+                    state.activeClueQ = null;
                     if (Object.keys(state.answers).length > 0) persistPart6State();
                     renderPart6Passage();
                 }
@@ -959,6 +1067,7 @@ document.addEventListener('DOMContentLoaded', () => {
             document.getElementById('p6NextPassage').addEventListener('click', () => {
                 if (state.passageIdx < testData.passages.length - 1) {
                     state.passageIdx++;
+                    state.activeClueQ = null;
                     if (Object.keys(state.answers).length > 0) persistPart6State();
                     renderPart6Passage();
                 }
@@ -968,6 +1077,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 state.answers = {};
                 state.reported = false;
                 state.passageIdx = 0;
+                state.activeClueQ = null;
                 persistPart6State();
                 renderPart6Passage();
             });
@@ -981,6 +1091,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     const qObj = p.questions.find(item => item.num === qNum);
                     const isCorrect = choice === qObj.answer;
                     state.answers[qNum] = { choice, isCorrect };
+                    state.activeClueQ = qNum;
 
                     if (isCorrect) {
                         playSound('correct');

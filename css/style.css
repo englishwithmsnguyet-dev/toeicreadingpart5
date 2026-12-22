@@ -2440,7 +2440,8 @@ body.light-theme .p6-passage-tab {
     background: #f6f9fc;
 }
 
-.p6-passage-tab.active {
+.p6-passage-tab.active,
+body.light-theme .p6-passage-tab.active {
     background: linear-gradient(135deg, #064469, #5790AB);
     color: #ffffff;
     border-color: #064469;
@@ -2519,6 +2520,106 @@ body.light-theme .p6-doc-header {
     line-height: 1.9;
     color: var(--text-primary);
     text-align: justify;
+}
+
+/* Part 06 Passage Supporting Clue Highlight & Underline */
+.p6-clue-hl {
+    background: rgba(245, 158, 11, 0.28);
+    color: inherit;
+    border-bottom: 2.5px solid #f59e0b;
+    border-radius: 4px;
+    padding: 1px 3px 0 3px;
+    font-weight: 600;
+    animation: p6CluePulse 0.45s ease-out;
+}
+
+body.light-theme .p6-clue-hl {
+    background: #fef3c7;
+    color: #072D44;
+    border-bottom: 2.5px solid #d97706;
+}
+
+@keyframes p6CluePulse {
+    0% { background: rgba(245, 158, 11, 0.58); }
+    100% { background: rgba(245, 158, 11, 0.28); }
+}
+
+.p6-clue-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 14px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    background: rgba(245, 158, 11, 0.14);
+    border: 1px solid rgba(245, 158, 11, 0.4);
+    color: #fde68a;
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+body.light-theme .p6-clue-banner {
+    background: #fffbeb;
+    border-color: #f59e0b;
+    color: #92400e;
+}
+
+.p6-clue-clear-btn {
+    background: transparent;
+    border: 1px solid currentColor;
+    color: inherit;
+    border-radius: 7px;
+    padding: 3px 10px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    opacity: 0.85;
+    transition: opacity 0.15s ease;
+}
+
+.p6-clue-clear-btn:hover {
+    opacity: 1;
+}
+
+.p6-q-header-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.p6-clue-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid rgba(245, 158, 11, 0.45);
+    background: rgba(245, 158, 11, 0.12);
+    color: #fbbf24;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+
+body.light-theme .p6-clue-btn {
+    background: #fffbeb;
+    border-color: #f59e0b;
+    color: #b45309;
+}
+
+.p6-clue-btn.active,
+body.light-theme .p6-clue-btn.active {
+    background: #d97706;
+    border-color: #b45309;
+    color: #ffffff;
+}
+
+.p6-q-card.clue-focused {
+    border-color: #f59e0b;
+    box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.22);
 }
 
 .p6-blank {
