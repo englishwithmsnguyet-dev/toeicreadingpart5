@@ -2622,6 +2622,87 @@ body.light-theme .p6-clue-btn.active {
     box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.22);
 }
 
+/* Part 06 Hover Word Dictionary (active after answer reveal) */
+.p6-w {
+    border-radius: 3px;
+    transition: background 0.12s ease, color 0.12s ease;
+    cursor: help;
+}
+
+.p6-w:hover {
+    background: rgba(87, 144, 171, 0.28);
+    text-decoration: underline dotted #5790AB;
+    text-underline-offset: 3px;
+}
+
+body.light-theme .p6-w:hover {
+    background: #dbeeff;
+    color: #064469;
+    text-decoration-color: #064469;
+}
+
+.p6-dict-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin: 0 0 10px 0;
+}
+
+.p6-word-tooltip {
+    position: fixed;
+    z-index: 99999;
+    pointer-events: none;
+    max-width: 300px;
+    padding: 9px 13px;
+    border-radius: 11px;
+    background: #072D44;
+    color: #f8fafc;
+    border: 1px solid rgba(156, 205, 219, 0.45);
+    box-shadow: 0 10px 26px rgba(7, 45, 68, 0.34);
+    font-size: 0.92rem;
+    line-height: 1.45;
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 0.12s ease, transform 0.12s ease;
+}
+
+.p6-word-tooltip.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.p6-wt-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 4px;
+}
+
+.p6-wt-word {
+    font-weight: 800;
+    font-size: 0.98rem;
+    color: #ffffff;
+}
+
+.p6-wt-pos {
+    display: inline-block;
+    padding: 1px 8px;
+    border-radius: 999px;
+    background: rgba(156, 205, 219, 0.22);
+    color: #9CCDDB;
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+.p6-wt-meaning {
+    color: #e2e8f0;
+    font-weight: 500;
+}
+
 .p6-blank {
     display: inline-flex;
     align-items: baseline;

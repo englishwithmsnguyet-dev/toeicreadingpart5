@@ -721,6 +721,8 @@ document.addEventListener('DOMContentLoaded', () => {
     function showPartSectionView(sectionKey) {
         const info = PART_SECTIONS[sectionKey];
         if (!info) return;
+        const partNum = sectionKey.startsWith('part6-') ? 6 : (sectionKey.startsWith('part7-') ? 7 : 5);
+        if (requirePartUnlocked(partNum, () => showPartSectionView(sectionKey))) return;
         currentChapter = null;
         activePart6Topic = null;
         currentTestIndex = null;
@@ -750,6 +752,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function showPart6TopicView(topicId) {
+        if (requirePartUnlocked(6, () => showPart6TopicView(topicId))) return;
         if (typeof toeicPart6Data === 'undefined') return;
         const topicIdx = toeicPart6Data.topics.findIndex(t => t.id === topicId);
         if (topicIdx === -1) return;
@@ -783,6 +786,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function showPart6TestView(testId) {
+        if (requirePartUnlocked(6, () => showPart6TestView(testId))) return;
         if (typeof toeicPart6Data === 'undefined') return;
         const testData = toeicPart6Data.tests.find(t => t.id === testId);
         if (!testData) return;
@@ -823,6 +827,135 @@ document.addEventListener('DOMContentLoaded', () => {
                 completed: doneNow,
                 bestScore: Math.max((prev && prev.bestScore) || 0, doneNow ? scoreNow : 0)
             });
+        }
+
+        function lookupPart6Word(raw) {
+            const dict = window.toeicPart6Dict;
+            if (!dict || !raw) return null;
+            const w = raw.toLowerCase();
+            if (dict[w]) return { key: w, entry: dict[w] };
+            // Simple inflection fallback if exact form wasn't listed
+            const tries = [];
+            if (w.endsWith('ies') && w.length > 4) tries.push(w.slice(0, -3) + 'y');
+            if (w.endsWith('es') && w.length > 3) tries.push(w.slice(0, -2), w.slice(0, -1));
+            if (w.endsWith('s') && w.length > 3) tries.push(w.slice(0, -1));
+            if (w.endsWith('ied') && w.length > 4) tries.push(w.slice(0, -3) + 'y');
+            if (w.endsWith('ed') && w.length > 4) tries.push(w.slice(0, -2), w.slice(0, -1));
+            if (w.endsWith('ing') && w.length > 5) tries.push(w.slice(0, -3), w.slice(0, -3) + 'e');
+            for (const cand of tries) {
+                if (dict[cand]) return { key: cand, entry: dict[cand] };
+            }
+            return null;
+        }
+
+        function formatPosLabel(pos) {
+            const map = {
+                'n': 'Danh từ (n)',
+                'v': 'Động từ (v)',
+                'adj': 'Tính từ (adj)',
+                'adv': 'Trạng từ (adv)',
+                'prep': 'Giới từ (prep)',
+                'conj': 'Liên từ (conj)',
+                'pron': 'Đại từ (pron)',
+                'det': 'Từ hạn định (det)',
+                'modal': 'Động từ khiếm khuyết',
+                'v-ing': 'Động từ (V-ing)',
+                'v-ed': 'Động từ (V2/ed)',
+                'v3/ed': 'Động từ (V3/ed)',
+                'abbr': 'Viết tắt'
+            };
+            const parts = String(pos || '').split('/').map(s => s.trim().toLowerCase());
+            if (parts.length === 1 && map[parts[0]]) return map[parts[0]];
+            return parts.map(p => map[p] ? map[p].replace(/\s*\([^)]+\)/, '') : p).join(' / ') + ` (${pos})`;
+        }
+
+        function wrapHoverWords(containers) {
+            if (!window.toeicPart6Dict) return;
+            const wordRe = /[A-Za-z]+(?:-[A-Za-z]+)*/g;
+            containers.forEach(root => {
+                if (!root) return;
+                const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+                    acceptNode(node) {
+                        if (!node.nodeValue || !/[A-Za-z]{2}/.test(node.nodeValue)) return NodeFilter.FILTER_REJECT;
+                        if (node.parentElement && node.parentElement.closest('.p6-w, .p6-blank-num, .p6-blank-dashes, .p6-opt-letter')) return NodeFilter.FILTER_REJECT;
+                        return NodeFilter.FILTER_ACCEPT;
+                    }
+                });
+                const nodes = [];
+                let cur;
+                while ((cur = walker.nextNode())) nodes.push(cur);
+
+                nodes.forEach(node => {
+                    const txt = node.nodeValue;
+                    wordRe.lastIndex = 0;
+                    let m, lastIdx = 0, changed = false;
+                    const frag = document.createDocumentFragment();
+                    while ((m = wordRe.exec(txt)) !== null) {
+                        const hit = m[0].length >= 2 ? lookupPart6Word(m[0]) : null;
+                        if (!hit) continue;
+                        changed = true;
+                        if (m.index > lastIdx) frag.appendChild(document.createTextNode(txt.slice(lastIdx, m.index)));
+                        const span = document.createElement('span');
+                        span.className = 'p6-w';
+                        span.setAttribute('data-w', hit.key);
+                        span.textContent = m[0];
+                        frag.appendChild(span);
+                        lastIdx = m.index + m[0].length;
+                    }
+                    if (!changed) return;
+                    if (lastIdx < txt.length) frag.appendChild(document.createTextNode(txt.slice(lastIdx)));
+                    node.parentNode.replaceChild(frag, node);
+                });
+            });
+        }
+
+        function ensurePart6TooltipBound() {
+            let tip = document.getElementById('p6WordTooltip');
+            if (!tip) {
+                tip = document.createElement('div');
+                tip.id = 'p6WordTooltip';
+                tip.className = 'p6-word-tooltip';
+                tip.setAttribute('aria-hidden', 'true');
+                document.body.appendChild(tip);
+            }
+            if (partInfoContent.dataset.p6TipBound) return;
+            partInfoContent.dataset.p6TipBound = '1';
+
+            let activeTarget = null;
+            function hideTip() {
+                activeTarget = null;
+                tip.classList.remove('visible');
+            }
+
+            partInfoContent.addEventListener('mouseover', (e) => {
+                const el = e.target.closest('.p6-w');
+                if (!el || !partInfoContent.contains(el)) return;
+                if (el === activeTarget) return;
+                const key = el.getAttribute('data-w');
+                const entry = window.toeicPart6Dict && window.toeicPart6Dict[key];
+                if (!entry) return;
+                activeTarget = el;
+                tip.innerHTML = `<div class="p6-wt-top"><span class="p6-wt-word">${el.textContent}</span><span class="p6-wt-pos">${formatPosLabel(entry[0])}</span></div><div class="p6-wt-meaning">${entry[1]}</div>`;
+                tip.classList.add('visible');
+
+                const rect = el.getBoundingClientRect();
+                const tipRect = tip.getBoundingClientRect();
+                let left = rect.left + (rect.width - tipRect.width) / 2;
+                left = Math.max(12, Math.min(left, window.innerWidth - tipRect.width - 12));
+                let top = rect.top - tipRect.height - 10;
+                if (top < 12) top = rect.bottom + 10;
+                tip.style.left = `${Math.round(left)}px`;
+                tip.style.top = `${Math.round(top)}px`;
+            });
+
+            partInfoContent.addEventListener('mouseout', (e) => {
+                if (!activeTarget) return;
+                if (!e.relatedTarget || !activeTarget.contains(e.relatedTarget)) {
+                    hideTip();
+                }
+            });
+
+            window.addEventListener('scroll', hideTip, true);
         }
 
         function highlightPassageClues(containers, clues) {
@@ -882,6 +1015,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const activeClueObj = (state.activeClueQ && state.answers[state.activeClueQ])
                 ? p.questions.find(q => q.num === state.activeClueQ)
                 : null;
+            const hasAnyRevealed = p.questions.some(q => state.answers[q.num]);
 
             const tabsHtml = testData.passages.map((ps, idx) => {
                 const doneInP = ps.questions.filter(q => state.answers[q.num]).length;
@@ -910,7 +1044,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     : '';
 
                 return `
-                    <div class="p6-q-card ${isClueActive ? 'clue-focused' : ''}" id="p6-q-card-${q.num}">
+                    <div class="p6-q-card ${isClueActive ? 'clue-focused' : ''} ${saved ? 'is-answered' : ''}" id="p6-q-card-${q.num}">
                         <div class="p6-q-header">
                             <span class="p6-q-num">Câu ${q.num}</span>
                             <div class="p6-q-header-right">
@@ -948,6 +1082,7 @@ document.addEventListener('DOMContentLoaded', () => {
                             <span style="font-size: 0.88rem; font-weight: 700; color: var(--text-muted);">${p.range}</span>
                         </div>
                         ${clueBannerHtml}
+                        ${hasAnyRevealed ? '<div class="p6-dict-hint"><i class="fa-solid fa-book-open-reader"></i> Rê chuột vào bất kỳ từ tiếng Anh nào để xem từ loại &amp; nghĩa</div>' : ''}
                         <div class="p6-doc-header" id="p6DocHeader">${p.header}</div>
                         <div class="p6-doc-body" id="p6DocBody">${p.bodyHtml}</div>
                         <details class="p6-translation-box">
@@ -1005,6 +1140,17 @@ document.addEventListener('DOMContentLoaded', () => {
                 const docHeaderEl = document.getElementById('p6DocHeader');
                 const docBodyEl = document.getElementById('p6DocBody');
                 highlightPassageClues([docHeaderEl, docBodyEl], activeClueObj.clues);
+            }
+
+            // Enable hover word dictionary ONLY after at least 1 answer in this passage is revealed
+            if (hasAnyRevealed) {
+                const hoverRoots = [
+                    document.getElementById('p6DocHeader'),
+                    document.getElementById('p6DocBody'),
+                    ...partInfoContent.querySelectorAll('.p6-q-card.is-answered .p6-options-grid')
+                ];
+                wrapHoverWords(hoverRoots);
+                ensurePart6TooltipBound();
             }
 
             if (preserveScroll) {
@@ -1124,6 +1270,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     let pendingChapterId = null;
     let pendingTestId = null;
+    let pendingPartUnlock = null;
 
     function normalizeVietnameseName(str) {
         if (!str) return '';
@@ -1137,9 +1284,41 @@ document.addEventListener('DOMContentLoaded', () => {
             .trim();
     }
 
+    function getActiveStudentName() {
+        const direct = localStorage.getItem('studentName') || sessionStorage.getItem('studentName') || '';
+        if (direct) return direct;
+        try {
+            const sso = JSON.parse(localStorage.getItem('vstep_elearning_sso_v1') || 'null');
+            if (sso && sso.studentName) return String(sso.studentName);
+        } catch (_) {}
+        return '';
+    }
+
     function isThuTrangStudent(name) {
-        const norm = normalizeVietnameseName(name);
-        return norm === 'pham thi thu trang' || norm === 'thu trang';
+        const norm = normalizeVietnameseName(name || getActiveStudentName());
+        if (!norm) return false;
+        return norm === 'pham thi thu trang' || norm === 'pham thu trang' || norm === 'thu trang' || (norm.includes('thu trang') && norm.includes('pham'));
+    }
+
+    function isPartLocked(partNum) {
+        if (partNum !== 6 && partNum !== 7) return false;
+        if ((localStorage.getItem('studentClass') || '').toUpperCase() === 'GV') return false;
+        try {
+            if (sessionStorage.getItem(`reading_part${partNum}_unlocked`) === 'true') return false;
+        } catch (_) {}
+        return isThuTrangStudent();
+    }
+
+    function requirePartUnlocked(partNum, onUnlocked) {
+        if (!isPartLocked(partNum)) return false;
+        pendingChapterId = null;
+        pendingTestId = null;
+        pendingPartUnlock = { partNum, onUnlocked };
+        showPasswordModal(
+            `PART 0${partNum} ĐANG TẠM KHÓA`,
+            `Nội dung Part 0${partNum} hiện chưa mở cho tài khoản của bạn. Vui lòng hoàn thành Part 05 hoặc liên hệ Miss Nguyệt để mở khóa!`
+        );
+        return true;
     }
 
     function isCatyOrNhiStudent(name) {
@@ -1213,6 +1392,28 @@ document.addEventListener('DOMContentLoaded', () => {
             item.style.display = 'flex';
             item.style.alignItems = 'center';
             item.style.justifyContent = 'space-between';
+        });
+
+        // Lock Part 06 & Part 07 in sidebar for Phạm Thị Thu Trang
+        [6, 7].forEach(partNum => {
+            const group = document.querySelector(`.part-group[data-part="${partNum}"]`);
+            if (!group) return;
+            const headerBtn = group.querySelector('.part-group-header');
+            const leftBox = headerBtn ? headerBtn.querySelector('.part-header-left') : null;
+            const existingLock = headerBtn ? headerBtn.querySelector('.part-lock-badge') : null;
+            if (existingLock) existingLock.remove();
+
+            if (isPartLocked(partNum)) {
+                group.classList.remove('open');
+                if (headerBtn) headerBtn.setAttribute('aria-expanded', 'false');
+                if (leftBox) {
+                    const badge = document.createElement('span');
+                    badge.className = 'part-lock-badge';
+                    badge.style.cssText = 'color: var(--color-gold); font-size: 0.82rem; margin-left: 4px;';
+                    badge.innerHTML = '<i class="fa-solid fa-lock"></i>';
+                    leftBox.appendChild(badge);
+                }
+            }
         });
     }
 
@@ -1345,6 +1546,13 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.part-group-header').forEach(btn => {
         btn.addEventListener('click', () => {
             const group = btn.closest('.part-group');
+            const partNum = parseInt(group.getAttribute('data-part'));
+            if (requirePartUnlocked(partNum, () => {
+                group.classList.add('open');
+                btn.setAttribute('aria-expanded', 'true');
+            })) {
+                return;
+            }
             const isOpen = group.classList.toggle('open');
             btn.setAttribute('aria-expanded', String(isOpen));
         });
@@ -2371,8 +2579,15 @@ document.addEventListener('DOMContentLoaded', () => {
         try {
             sessionStorage.setItem('studentName', name);
             sessionStorage.setItem('studentClass', classCheck.classCode);
+            if (!classCheck.isTeacher) {
+                sessionStorage.removeItem('reading_part6_unlocked');
+                sessionStorage.removeItem('reading_part7_unlocked');
+            }
         } catch (_) {}
         updateLockStatusInSidebar();
+        if (isPartLocked(6) && (activePart6Topic !== null || (partInfoView.classList.contains('active') && chapterView.classList.contains('active') === false))) {
+            showHomeView();
+        }
         if (window.FlowerGarden && typeof window.FlowerGarden.checkAccountChange === 'function') {
             window.FlowerGarden.checkAccountChange();
         }
@@ -2458,7 +2673,14 @@ document.addEventListener('DOMContentLoaded', () => {
     confirmUnlockBtn.addEventListener('click', () => {
         const pass = chapterPasswordInput.value.trim();
         if (pass === 'missnguyet2026') {
-            if (pendingChapterId) {
+            if (pendingPartUnlock) {
+                const { partNum, onUnlocked } = pendingPartUnlock;
+                try { sessionStorage.setItem(`reading_part${partNum}_unlocked`, 'true'); } catch (_) {}
+                pendingPartUnlock = null;
+                hidePasswordModal();
+                updateLockStatusInSidebar();
+                if (typeof onUnlocked === 'function') onUnlocked();
+            } else if (pendingChapterId) {
                 localStorage.setItem(`chapter_${pendingChapterId}_unlocked`, 'true');
                 hidePasswordModal();
                 showChapterView(pendingChapterId);
@@ -2492,6 +2714,7 @@ document.addEventListener('DOMContentLoaded', () => {
         hidePasswordModal();
         pendingChapterId = null;
         pendingTestId = null;
+        pendingPartUnlock = null;
     });
 
     // Clear student name & class on reload to force re-entry (F5)
@@ -2500,6 +2723,8 @@ document.addEventListener('DOMContentLoaded', () => {
     try {
         sessionStorage.removeItem('studentName');
         sessionStorage.removeItem('studentClass');
+        sessionStorage.removeItem('reading_part6_unlocked');
+        sessionStorage.removeItem('reading_part7_unlocked');
     } catch (_) {}
 
     // Run name checking, progress UI and sidebar locks on initialize
