@@ -652,7 +652,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="welcome-stats" style="margin: 24px 0;">
                     <div class="stat-card"><div class="stat-value">30</div><div class="stat-label">Câu hỏi thi thật</div></div>
                     <div class="stat-card"><div class="stat-value">13</div><div class="stat-label">Chủ điểm trọng tâm</div></div>
-                    <div class="stat-card"><div class="stat-value">9</div><div class="stat-label">Đề Ôn tập & ETS 2026</div></div>
+                    <div class="stat-card"><div class="stat-value">14</div><div class="stat-label">Đề Ôn tập & ETS 2024</div></div>
                 </div>
                 <div class="slide-callout callout-gold">
                     <span class="slide-badge-purple"><i class="fa-solid fa-bolt"></i> Chiến thuật vàng</span>
@@ -1448,7 +1448,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function getMaxDefaultUnlockedTest() {
-        return 9;
+        return 14;
     }
 
     function updateLockStatusInSidebar() {
@@ -1537,7 +1537,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const isUnlocked = testId <= maxUnlockedTest || localStorage.getItem(`test_${testId}_unlocked`) === 'true';
         if (!isUnlocked) {
             pendingTestId = testId;
-            const testName = testId <= 4 ? `BÀI ÔN TẬP 0${testId}` : `ETS 2026 - TEST 0${testId - 4}`;
+            const testName = testId <= 4 ? `BÀI ÔN TẬP 0${testId}` : `ETS 2024 – TEST ${String(testId - 4).padStart(2, '0')}`;
             showPasswordModal("ĐỀ THI BỊ KHÓA", `${testName} yêu cầu mật khẩu truy cập từ Miss Nguyệt.`);
             return;
         }
@@ -1566,7 +1566,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (testId <= 4) {
             chapterSub.textContent = "PART 05 • LUYỆN TẬP (ÔN TẬP)";
         } else {
-            chapterSub.textContent = "PART 05 • LUYỆN TẬP (ETS 2026)";
+            chapterSub.textContent = "PART 05 • LUYỆN TẬP (ETS 2024)";
         }
         chapterTitle.textContent = testData.title;
         
@@ -2259,7 +2259,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (quizMode === 'test') {
             const test = toeicTestsData[currentTestIndex];
             db = test ? (test.questions || []) : [];
-            titleLabel = test ? test.title : "ETS 2026 Test";
+            titleLabel = test ? test.title : "ETS 2024 Test";
         } else {
             const chapter = getActiveChapterObj();
             db = quizMode === 'homework' ? (chapter.homework || []) : (chapter.questions || []);
