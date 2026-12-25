@@ -1417,10 +1417,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function isPartLocked(partNum) {
         if (partNum !== 6 && partNum !== 7) return false;
-        if ((localStorage.getItem('studentClass') || '').toUpperCase() === 'GV') return false;
+        if ((localStorage.getItem('studentClass') || sessionStorage.getItem('studentClass') || '').toUpperCase() === 'GV') return false;
         try {
+            const sso = JSON.parse(localStorage.getItem('vstep_elearning_sso_v1') || 'null');
+            if (sso && (sso.isTeacher || String(sso.classCode || '').toUpperCase() === 'GV')) return false;
             if (sessionStorage.getItem(`reading_part${partNum}_unlocked`) === 'true') return false;
         } catch (_) {}
+        // Part 06 is only open by default for Nhi and Caty
+        if (partNum === 6) return !isCatyOrNhiStudent(getActiveStudentName());
         return isThuTrangStudent();
     }
 
