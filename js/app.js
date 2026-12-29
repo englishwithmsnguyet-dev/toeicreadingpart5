@@ -1415,6 +1415,51 @@ document.addEventListener('DOMContentLoaded', () => {
         return norm === 'pham thi thu trang' || norm === 'pham thu trang' || norm === 'thu trang' || (norm.includes('thu trang') && norm.includes('pham'));
     }
 
+    function _getStudentToeicGroup(name) {
+        const norm = normalizeVietnameseName(name || getActiveStudentName());
+        if (!norm) return '';
+        if (norm.includes('caty') || norm.includes('yen nhi') || norm === 'nhi') return 'TOEIC-G1';
+        if (isThuTrangStudent(norm)) return 'TOEIC-G2';
+        if (norm.includes('hong phan')) return 'TOEIC-G3';
+        return '';
+    }
+
+    function _getCachedToeicReadingUnlock(grp) {
+        try {
+            const raw = JSON.parse(localStorage.getItem('vstep_remote_unlock_toeicreadingpart5_v1') || 'null');
+            if (raw && raw.groupCode === grp && raw.cfg && typeof raw.cfg === 'object') return raw.cfg;
+        } catch (_) {}
+        return null;
+    }
+
+    async function refreshRemoteToeicReadingUnlock() {
+        if (window._trUnlockInFlight) return;
+        const grp = _getStudentToeicGroup();
+        if (!grp) return;
+        let sso = null;
+        try { sso = JSON.parse(localStorage.getItem('vstep_elearning_sso_v1') || 'null'); } catch (_) {}
+        if (!sso || sso.isTeacher || sso.isDemo || !sso.classCode || !sso.classPassword || !sso.studentName || !sso.email) return;
+        const apiUrl = 'https://script.google.com/macros/s/AKfycbyV8efK2p2EuHl24OVW3njDJfAl12OOsArvvxgXVX0du1aM1_EbmtkUrkac9d9uZLmL/exec';
+        window._trUnlockInFlight = true;
+        try {
+            const resp = await fetch(`${apiUrl}?action=student_profile&classCode=${encodeURIComponent(sso.classCode)}&classPassword=${encodeURIComponent(sso.classPassword)}&studentName=${encodeURIComponent(sso.studentName)}&email=${encodeURIComponent(sso.email)}&_t=${Date.now()}`, { cache: 'no-store' });
+            const res = await resp.json();
+            if (res && res.ok && Array.isArray(res.assignments)) {
+                const rec = res.assignments.find(a => {
+                    if (!a || a.siteId !== '__UNLOCK_CFG__' || a.siteName !== 'toeicreadingpart5') return false;
+                    try { const c = JSON.parse(a.instructions || '{}'); return c && c.g === grp; } catch (_) { return false; }
+                });
+                if (rec && rec.instructions) {
+                    const cfg = JSON.parse(rec.instructions);
+                    localStorage.setItem('vstep_remote_unlock_toeicreadingpart5_v1', JSON.stringify({ groupCode: grp, cfg, updatedAt: Date.now() }));
+                    if (typeof updateLockStatusInSidebar === 'function') updateLockStatusInSidebar();
+                }
+            }
+        } catch (_) {} finally { window._trUnlockInFlight = false; }
+    }
+    setTimeout(refreshRemoteToeicReadingUnlock, 800);
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refreshRemoteToeicReadingUnlock(); });
+
     function isPartLocked(partNum) {
         if (partNum !== 6 && partNum !== 7) return false;
         if ((localStorage.getItem('studentClass') || sessionStorage.getItem('studentClass') || '').toUpperCase() === 'GV') return false;
@@ -1423,6 +1468,14 @@ document.addEventListener('DOMContentLoaded', () => {
             if (sso && (sso.isTeacher || String(sso.classCode || '').toUpperCase() === 'GV')) return false;
             if (sessionStorage.getItem(`reading_part${partNum}_unlocked`) === 'true') return false;
         } catch (_) {}
+        const grp = _getStudentToeicGroup();
+        if (grp) {
+            const rc = _getCachedToeicReadingUnlock(grp);
+            if (rc) {
+                if (partNum === 6 && typeof rc.p6 === 'boolean') return !rc.p6;
+                if (partNum === 7 && typeof rc.p7 === 'boolean') return !rc.p7;
+            }
+        }
         // Part 06 is only open by default for Nhi and Caty
         if (partNum === 6) return !isCatyOrNhiStudent(getActiveStudentName());
         return isThuTrangStudent();
