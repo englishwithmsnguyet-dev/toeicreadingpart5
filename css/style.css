@@ -3953,5 +3953,13 @@ body.light-theme .p6-q-explain {
     .progress-actions-grid { grid-template-columns: 1fr; }
 }
 
+/* Move floating teacher dock (Mode LIVE & Quản Lý) to bottom-right so it doesn't cover sidebar Part 07 */
+#vsm-teacher-dock {
+    left: auto !important;
+    right: 14px !important;
+    bottom: 14px !important;
+    justify-content: flex-end !important;
+}
+
 
 
