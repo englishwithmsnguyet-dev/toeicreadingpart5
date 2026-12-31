@@ -2738,7 +2738,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (sidebarStudentRole) {
             sidebarStudentRole.textContent = isTeacher ? 'Giáo viên • GV' : `Học viên • ${classCode}`;
         }
-        profileAvatar.textContent = name.trim().charAt(0).toUpperCase();
+        profileAvatar.innerHTML = '<i class="fa-solid fa-user-graduate" style="font-size: 1rem;"></i>';
     }
 
     function checkStudentName() {
