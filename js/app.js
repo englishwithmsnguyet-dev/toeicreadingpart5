@@ -662,6 +662,13 @@ document.addEventListener('DOMContentLoaded', () => {
                         • <strong>Bước 3:</strong> Dành tối đa <strong>10–12 phút</strong> cho toàn bộ Part 5 để giữ thời gian cho Part 6 & Part 7.
                     </div>
                 </div>
+                <div class="slide-callout" style="margin-top: 20px;">
+                    <span class="slide-badge-cyan"><i class="fa-regular fa-image"></i> Đề thi thật minh họa — Part 5 (Câu 101–108)</span>
+                    <figure class="p6-doctype-figure" style="max-width: 860px;">
+                        <img src="images/overview/part5_sample.jpg" alt="Đề thi thật minh họa Part 5 (ETS 2024 - Test 01, câu 101–108)" class="p6-doctype-img" loading="lazy">
+                        <figcaption>Mẫu đề thi thật Part 5: mỗi câu gồm 1 chỗ trống và 4 phương án A, B, C, D (trích ETS 2024 – Test 01, câu 101–108).</figcaption>
+                    </figure>
+                </div>
                 <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
                     <button class="btn btn-primary" onclick="document.querySelector('.submenu-item[data-id=&quot;1&quot;]').click()"><i class="fa-solid fa-book-open"></i> HỌC CHỦ ĐIỂM 01</button>
                     <button class="btn btn-secondary" onclick="document.querySelector('.test-item[data-test-id=&quot;1&quot;]').click()"><i class="fa-solid fa-pen-to-square"></i> LÀM BÀI ÔN TẬP 01</button>
@@ -693,6 +700,37 @@ document.addEventListener('DOMContentLoaded', () => {
                         • <strong>Main Idea / Purpose:</strong> Mục đích bài viết, đối tượng người đọc.<br>
                         • <strong>Detail & NOT / TRUE:</strong> Tìm thông tin chi tiết và kỹ năng loại trừ (Scanning & Paraphrasing).<br>
                         • <strong>Inference, Synonym & Sentence Insertion:</strong> Suy luận logic, từ đồng nghĩa và chèn câu vào đoạn.
+                    </div>
+                </div>
+                <div class="slide-callout" style="margin-top: 20px;">
+                    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
+                        <span class="slide-badge-cyan" style="margin-bottom: 0;"><i class="fa-regular fa-image"></i> Đề thi thật minh họa — Part 7 (Đơn • Kép • Ba)</span>
+                        <span style="font-size: var(--fs-badge); color: var(--text-muted); font-style: italic;"><i class="fa-solid fa-hand-pointer"></i> Bấm từng thẻ để xem mẫu</span>
+                    </div>
+                    <div class="pos-tag-group p6-doctype-tabs" style="margin-top: 12px;">
+                        <button type="button" class="pos-tag p6-doctype-tab active" data-doc-tab="p7-single"><i class="fa-solid fa-file-lines"></i> 1. Đoạn đơn (147–148)</button>
+                        <button type="button" class="pos-tag p6-doctype-tab" data-doc-tab="p7-double"><i class="fa-solid fa-copy"></i> 2. Đoạn kép (181–185)</button>
+                        <button type="button" class="pos-tag p6-doctype-tab" data-doc-tab="p7-triple"><i class="fa-solid fa-layer-group"></i> 3. Đoạn ba (186–190)</button>
+                    </div>
+                    <div class="p6-doctype-preview">
+                        <div class="p6-doctype-pane active" data-doc-pane="p7-single">
+                            <figure class="p6-doctype-figure" style="max-width: 860px; margin-top: 0;">
+                                <img src="images/overview/part7_single.jpg" alt="Đề thi thật minh họa Part 7 Đoạn đơn (ETS 2024 - Test 01, câu 147–148)" class="p6-doctype-img" loading="lazy">
+                                <figcaption>Đoạn đơn (Single Passage): 10 đoạn, 2–4 câu/đoạn (trích ETS 2024 – Test 01, câu 147–148).</figcaption>
+                            </figure>
+                        </div>
+                        <div class="p6-doctype-pane" data-doc-pane="p7-double">
+                            <figure class="p6-doctype-figure" style="max-width: 100%; margin-top: 0;">
+                                <img src="images/overview/part7_double.jpg" alt="Đề thi thật minh họa Part 7 Đoạn kép (ETS 2024 - Test 01, câu 181–185)" class="p6-doctype-img" loading="lazy">
+                                <figcaption>Đoạn kép (Double Passage): 2 bộ, 5 câu/bộ — ghép 2 văn bản liên quan (trích ETS 2024 – Test 01, câu 181–185: E-mail + Vé phà).</figcaption>
+                            </figure>
+                        </div>
+                        <div class="p6-doctype-pane" data-doc-pane="p7-triple">
+                            <figure class="p6-doctype-figure" style="max-width: 100%; margin-top: 0;">
+                                <img src="images/overview/part7_triple.jpg" alt="Đề thi thật minh họa Part 7 Đoạn ba (ETS 2024 - Test 01, câu 186–190)" class="p6-doctype-img" loading="lazy">
+                                <figcaption>Đoạn ba (Triple Passage): 3 bộ, 5 câu/bộ — ghép 3 văn bản liên quan (trích ETS 2024 – Test 01, câu 186–190: Quảng cáo + Diễn đàn + Dàn ý web).</figcaption>
+                            </figure>
+                        </div>
                     </div>
                 </div>`
         },
